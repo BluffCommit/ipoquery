@@ -1,6 +1,6 @@
 {
  "source": "SEC EDGAR",
- "data_changed": "2026-11-28",
+ "data_changed": "2026-11-29",
  "counts": {
   "effective": 162,
   "filed": 133,
@@ -6318,7 +6318,7 @@
    "form": "F-1",
    "stage": "effective",
    "stalled": false,
-   "unpriced": false,
+   "unpriced": true,
    "first_filed": "2026-10-09",
    "draft_date": "2026-02-12",
    "amendments": 1,
@@ -6618,7 +6618,7 @@
    "form": "S-1",
    "stage": "effective",
    "stalled": false,
-   "unpriced": false,
+   "unpriced": true,
    "first_filed": "2026-05-08",
    "draft_date": "2026-02-06",
    "amendments": 0,
@@ -9453,67 +9453,67 @@
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2148245"
   },
   {
+   "amendments": 0,
    "cik": 2153598,
-   "name": "Frazier Life Sciences Acquisition Corp. II",
-   "tickers": [
-    "FLSC"
-   ],
+   "draft_date": "2026-09-11",
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2153598",
+   "effective_date": "2026-10-13",
    "exchanges": [
     "Nasdaq"
    ],
-   "sic": 6770,
-   "industry": "Blank Checks",
-   "sector": "Finance",
-   "kind": "spac",
-   "location": "CA",
-   "foreign": false,
-   "form": "S-1",
-   "stage": "priced",
-   "stalled": false,
-   "unpriced": false,
-   "first_filed": "2026-09-24",
-   "draft_date": "2026-09-11",
-   "amendments": 0,
-   "marketing": false,
-   "effective_date": "2026-10-13",
-   "listing_date": "2026-10-13",
-   "priced_date": "2026-10-14",
-   "withdrawn_date": null,
-   "last_activity": "2026-10-14",
-   "prior_attempts": 0,
-   "latest": {
-    "form": "424B4",
-    "date": "2026-10-14",
-    "url": "https://www.sec.gov/Archives/edgar/data/2153598/000119312526421735/d411729d424b4.htm"
-   },
    "filings": [
     {
-     "form": "S-1",
      "date": "2026-09-24",
+     "form": "S-1",
      "url": "https://www.sec.gov/Archives/edgar/data/2153598/000119312526399703/d411729ds1.htm"
     },
     {
-     "form": "8-A12B",
      "date": "2026-10-08",
+     "form": "8-A12B",
      "url": "https://www.sec.gov/Archives/edgar/data/2153598/000119312526417909/d183624d8a12b.htm"
     },
     {
-     "form": "CERT",
      "date": "2026-10-13",
+     "form": "CERT",
      "url": "https://www.sec.gov/Archives/edgar/data/2153598/000135445726000983/8A_Cert_FLSC_2153598.pdf"
     },
     {
-     "form": "EFFECT",
      "date": "2026-10-13",
+     "form": "EFFECT",
      "url": "https://www.sec.gov/Archives/edgar/data/2153598/999999999526003227/xslEFFECTX01/primary_doc.xml"
     },
     {
-     "form": "424B4",
      "date": "2026-10-14",
+     "form": "424B4",
      "url": "https://www.sec.gov/Archives/edgar/data/2153598/000119312526421735/d411729d424b4.htm"
     }
    ],
-   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2153598"
+   "first_filed": "2026-09-24",
+   "foreign": false,
+   "form": "S-1",
+   "industry": "Blank Checks",
+   "kind": "spac",
+   "last_activity": "2026-10-14",
+   "latest": {
+    "date": "2026-10-14",
+    "form": "424B4",
+    "url": "https://www.sec.gov/Archives/edgar/data/2153598/000119312526421735/d411729d424b4.htm"
+   },
+   "listing_date": "2026-10-13",
+   "location": "CA",
+   "marketing": false,
+   "name": "Frazier Life Sciences Acquisition Corp. II",
+   "priced_date": "2026-10-14",
+   "prior_attempts": 0,
+   "sector": "Finance",
+   "sic": 6770,
+   "stage": "priced",
+   "stalled": false,
+   "tickers": [
+    "FLSC"
+   ],
+   "unpriced": false,
+   "withdrawn_date": null
   },
   {
    "cik": 1602409,
@@ -43526,7 +43526,7 @@
    "foreign": false,
    "form": "S-1",
    "stage": "amended",
-   "stalled": false,
+   "stalled": true,
    "unpriced": false,
    "first_filed": "2024-10-21",
    "draft_date": "2023-10-10",
@@ -43600,7 +43600,7 @@
    "foreign": true,
    "form": "F-1",
    "stage": "filed",
-   "stalled": false,
+   "stalled": true,
    "unpriced": false,
    "first_filed": "2026-03-03",
    "draft_date": "2025-05-30",

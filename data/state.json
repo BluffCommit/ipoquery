@@ -13067,7 +13067,7 @@
    "sector": "Finance",
    "sic": 6199,
    "stage": "amended",
-   "stalled": false,
+   "stalled": true,
    "tickers": [],
    "unpriced": false,
    "withdrawn_date": null
@@ -23695,7 +23695,7 @@
    "sector": "Consumer and retail",
    "sic": 2000,
    "stage": "filed",
-   "stalled": false,
+   "stalled": true,
    "tickers": [],
    "unpriced": false,
    "withdrawn_date": null
@@ -35819,7 +35819,7 @@
    "tickers": [
     "TRAX"
    ],
-   "unpriced": false,
+   "unpriced": true,
    "withdrawn_date": null
   },
   "2091438": {
@@ -42556,7 +42556,7 @@
    "tickers": [
     "OPAY"
    ],
-   "unpriced": false,
+   "unpriced": true,
    "withdrawn_date": null
   },
   "2103547": {
@@ -57219,7 +57219,7 @@
    "withdrawn_date": "2026-09-16"
   }
  },
- "index_day": "2026-11-28",
+ "index_day": "2026-11-29",
  "quarters_done": [
   "2025Q4",
   "2026Q1",
