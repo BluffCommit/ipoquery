@@ -1,6 +1,6 @@
 {
  "source": "SEC EDGAR",
- "data_changed": "2026-11-29",
+ "data_changed": "2026-11-30",
  "counts": {
   "effective": 162,
   "filed": 133,
@@ -9127,72 +9127,72 @@
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2033315"
   },
   {
+   "amendments": 1,
    "cik": 1997038,
-   "name": "Iambic Therapeutics, Inc.",
-   "tickers": [
-    "IAM"
-   ],
+   "draft_date": "2026-07-24",
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=1997038",
+   "effective_date": "2026-10-14",
    "exchanges": [
     "Nasdaq"
    ],
-   "sic": 2836,
-   "industry": "Biological Products, (No Diagnostic Substances)",
-   "sector": "Biotech and pharma",
-   "kind": "company",
-   "location": "CA",
-   "foreign": false,
-   "form": "S-1",
-   "stage": "priced",
-   "stalled": false,
-   "unpriced": false,
-   "first_filed": "2026-09-21",
-   "draft_date": "2026-07-24",
-   "amendments": 1,
-   "marketing": false,
-   "effective_date": "2026-10-14",
-   "listing_date": "2026-10-14",
-   "priced_date": "2026-10-15",
-   "withdrawn_date": null,
-   "last_activity": "2026-10-15",
-   "prior_attempts": 0,
-   "latest": {
-    "form": "424B4",
-    "date": "2026-10-15",
-    "url": "https://www.sec.gov/Archives/edgar/data/1997038/000119312526422865/iambic_inception_424b4.htm"
-   },
    "filings": [
     {
-     "form": "S-1",
      "date": "2026-09-21",
+     "form": "S-1",
      "url": "https://www.sec.gov/Archives/edgar/data/1997038/000119312526396704/iam-20260921.htm"
     },
     {
-     "form": "S-1/A",
      "date": "2026-10-08",
+     "form": "S-1/A",
      "url": "https://www.sec.gov/Archives/edgar/data/1997038/000119312526417416/iam-20261008.htm"
     },
     {
-     "form": "8-A12B",
      "date": "2026-10-13",
+     "form": "8-A12B",
      "url": "https://www.sec.gov/Archives/edgar/data/1997038/000119312526420387/iambic_8-a12b.htm"
     },
     {
-     "form": "CERT",
      "date": "2026-10-14",
+     "form": "CERT",
      "url": "https://www.sec.gov/Archives/edgar/data/1997038/000135445726000988/8A_Cert_IAM_1997038.pdf"
     },
     {
-     "form": "EFFECT",
      "date": "2026-10-14",
+     "form": "EFFECT",
      "url": "https://www.sec.gov/Archives/edgar/data/1997038/999999999526003244/xslEFFECTX01/primary_doc.xml"
     },
     {
-     "form": "424B4",
      "date": "2026-10-15",
+     "form": "424B4",
      "url": "https://www.sec.gov/Archives/edgar/data/1997038/000119312526422865/iambic_inception_424b4.htm"
     }
    ],
-   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=1997038"
+   "first_filed": "2026-09-21",
+   "foreign": false,
+   "form": "S-1",
+   "industry": "Biological Products, (No Diagnostic Substances)",
+   "kind": "company",
+   "last_activity": "2026-10-15",
+   "latest": {
+    "date": "2026-10-15",
+    "form": "424B4",
+    "url": "https://www.sec.gov/Archives/edgar/data/1997038/000119312526422865/iambic_inception_424b4.htm"
+   },
+   "listing_date": "2026-10-14",
+   "location": "CA",
+   "marketing": false,
+   "name": "Iambic Therapeutics, Inc.",
+   "priced_date": "2026-10-15",
+   "prior_attempts": 0,
+   "sector": "Biotech and pharma",
+   "sic": 2836,
+   "stage": "priced",
+   "stalled": false,
+   "tickers": [
+    "IAM"
+   ],
+   "unpriced": false,
+   "withdrawn_date": null
   },
   {
    "cik": 2120204,
@@ -9280,82 +9280,82 @@
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2155673"
   },
   {
+   "amendments": 3,
    "cik": 2141616,
-   "name": "Amaero Inc.",
-   "tickers": [
-    "AMRO"
-   ],
+   "draft_date": "2026-07-10",
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2141616",
+   "effective_date": "2026-10-14",
    "exchanges": [
     "Nasdaq"
    ],
-   "sic": 3390,
-   "industry": "Miscellaneous Primary Metal Products",
-   "sector": "Industrials",
-   "kind": "company",
-   "location": "TN",
-   "foreign": false,
-   "form": "S-1",
-   "stage": "priced",
-   "stalled": false,
-   "unpriced": false,
-   "first_filed": "2026-08-28",
-   "draft_date": "2026-07-10",
-   "amendments": 3,
-   "marketing": false,
-   "effective_date": "2026-10-14",
-   "listing_date": "2026-09-22",
-   "priced_date": "2026-10-15",
-   "withdrawn_date": null,
-   "last_activity": "2026-10-15",
-   "prior_attempts": 0,
-   "latest": {
-    "form": "424B4",
-    "date": "2026-10-15",
-    "url": "https://www.sec.gov/Archives/edgar/data/2141616/000119312526422334/project_alchemy_-_424b4.htm"
-   },
    "filings": [
     {
-     "form": "S-1",
      "date": "2026-08-28",
+     "form": "S-1",
      "url": "https://www.sec.gov/Archives/edgar/data/2141616/000119312526372368/ck0002141616-20260828.htm"
     },
     {
-     "form": "S-1/A",
      "date": "2026-09-15",
+     "form": "S-1/A",
      "url": "https://www.sec.gov/Archives/edgar/data/2141616/000119312526391284/ck0002141616-20260914.htm"
     },
     {
-     "form": "S-1/A",
      "date": "2026-09-18",
+     "form": "S-1/A",
      "url": "https://www.sec.gov/Archives/edgar/data/2141616/000119312526395150/project_alchemy_-_s-1a_2.htm"
     },
     {
-     "form": "8-A12B",
      "date": "2026-09-22",
+     "form": "8-A12B",
      "url": "https://www.sec.gov/Archives/edgar/data/2141616/000119312526396969/project_alchemy-_form_8a.htm"
     },
     {
-     "form": "CERT",
      "date": "2026-09-22",
+     "form": "CERT",
      "url": "https://www.sec.gov/Archives/edgar/data/2141616/000135445726000898/AMRO_8A_Cert_2141616.pdf"
     },
     {
-     "form": "S-1/A",
      "date": "2026-10-08",
+     "form": "S-1/A",
      "url": "https://www.sec.gov/Archives/edgar/data/2141616/000119312526417950/ck0002141616-20261008.htm"
     },
     {
-     "form": "EFFECT",
      "date": "2026-10-14",
+     "form": "EFFECT",
      "url": "https://www.sec.gov/Archives/edgar/data/2141616/999999999526003239/xslEFFECTX01/primary_doc.xml"
     },
     {
-     "form": "424B4",
      "date": "2026-10-15",
+     "form": "424B4",
      "url": "https://www.sec.gov/Archives/edgar/data/2141616/000119312526422334/project_alchemy_-_424b4.htm"
     }
    ],
-   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2141616"
+   "first_filed": "2026-08-28",
+   "foreign": false,
+   "form": "S-1",
+   "industry": "Miscellaneous Primary Metal Products",
+   "kind": "company",
+   "last_activity": "2026-10-15",
+   "latest": {
+    "date": "2026-10-15",
+    "form": "424B4",
+    "url": "https://www.sec.gov/Archives/edgar/data/2141616/000119312526422334/project_alchemy_-_424b4.htm"
+   },
+   "listing_date": "2026-09-22",
+   "location": "TN",
+   "marketing": false,
+   "name": "Amaero Inc.",
+   "priced_date": "2026-10-15",
+   "prior_attempts": 0,
+   "sector": "Industrials",
+   "sic": 3390,
+   "stage": "priced",
+   "stalled": false,
+   "tickers": [
+    "AMRO"
+   ],
+   "unpriced": false,
+   "withdrawn_date": null
   },
   {
    "cik": 2138170,
@@ -43373,7 +43373,7 @@
    "foreign": true,
    "form": "F-1",
    "stage": "amended",
-   "stalled": false,
+   "stalled": true,
    "unpriced": false,
    "first_filed": "2025-12-10",
    "draft_date": "2025-08-12",

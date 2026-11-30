@@ -27471,7 +27471,7 @@
    "sector": "Software and internet",
    "sic": 7373,
    "stage": "amended",
-   "stalled": false,
+   "stalled": true,
    "tickers": [],
    "unpriced": false,
    "withdrawn_date": null
@@ -57219,7 +57219,7 @@
    "withdrawn_date": "2026-09-16"
   }
  },
- "index_day": "2026-11-29",
+ "index_day": "2026-11-30",
  "quarters_done": [
   "2025Q4",
   "2026Q1",
