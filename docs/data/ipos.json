@@ -2,13 +2,57 @@
  "source": "SEC EDGAR",
  "data_changed": "2026-11-30",
  "counts": {
-  "effective": 162,
-  "filed": 133,
-  "withdrawn": 47,
-  "amended": 229,
+  "withdrawn": 48,
+  "effective": 163,
+  "filed": 132,
+  "amended": 228,
   "priced": 307
  },
  "ipos": [
+  {
+   "cik": 2098142,
+   "name": "Dynamix Corp IV",
+   "tickers": [],
+   "exchanges": [],
+   "sic": 6770,
+   "industry": "Blank Checks",
+   "sector": "Finance",
+   "kind": "spac",
+   "location": "TX",
+   "foreign": false,
+   "form": "S-1",
+   "stage": "withdrawn",
+   "stalled": false,
+   "unpriced": false,
+   "first_filed": "2026-02-17",
+   "draft_date": "2025-12-03",
+   "amendments": 0,
+   "marketing": false,
+   "effective_date": null,
+   "listing_date": null,
+   "priced_date": null,
+   "withdrawn_date": "2026-11-30",
+   "last_activity": "2026-11-30",
+   "prior_attempts": 0,
+   "latest": {
+    "form": "S-1",
+    "date": "2026-02-17",
+    "url": "https://www.sec.gov/Archives/edgar/data/2098142/000121390026017485/ea0267825-02.htm"
+   },
+   "filings": [
+    {
+     "form": "S-1",
+     "date": "2026-02-17",
+     "url": "https://www.sec.gov/Archives/edgar/data/2098142/000121390026017485/ea0267825-02.htm"
+    },
+    {
+     "form": "RW",
+     "date": "2026-11-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/2098142/000121390026124698/ea0313688-rw_dynamix4.htm"
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2098142"
+  },
   {
    "cik": 1795851,
    "name": "Stewards, Inc.",
@@ -135,6 +179,64 @@
     }
    ],
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2152050"
+  },
+  {
+   "cik": 1114859,
+   "name": "Glow Holdings, Inc.",
+   "tickers": [
+    "GLOH"
+   ],
+   "exchanges": [
+    "OTC"
+   ],
+   "sic": 7372,
+   "industry": "Services-Prepackaged Software",
+   "sector": "Software and internet",
+   "kind": "company",
+   "location": "NV",
+   "foreign": false,
+   "form": "S-1",
+   "stage": "effective",
+   "stalled": false,
+   "unpriced": false,
+   "first_filed": "2026-09-22",
+   "draft_date": null,
+   "amendments": 2,
+   "marketing": false,
+   "effective_date": "2026-11-27",
+   "listing_date": null,
+   "priced_date": null,
+   "withdrawn_date": null,
+   "last_activity": "2026-11-27",
+   "prior_attempts": 0,
+   "latest": {
+    "form": "S-1/A",
+    "date": "2026-11-18",
+    "url": "https://www.sec.gov/Archives/edgar/data/1114859/000168316826008934/glow_s1a2.htm"
+   },
+   "filings": [
+    {
+     "form": "S-1",
+     "date": "2026-09-22",
+     "url": "https://www.sec.gov/Archives/edgar/data/1114859/000168316826007288/glow_s1.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-10-28",
+     "url": "https://www.sec.gov/Archives/edgar/data/1114859/000168316826008135/glow_s1a1.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-11-18",
+     "url": "https://www.sec.gov/Archives/edgar/data/1114859/000168316826008934/glow_s1a2.htm"
+    },
+    {
+     "form": "EFFECT",
+     "date": "2026-11-27",
+     "url": "https://www.sec.gov/Archives/edgar/data/1114859/999999999526003641/xslEFFECTX01/primary_doc.xml"
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=1114859"
   },
   {
    "amendments": 2,
@@ -297,6 +399,93 @@
     }
    ],
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=1741489"
+  },
+  {
+   "cik": 2087087,
+   "name": "Black Spade Acquisition III Co",
+   "tickers": [
+    "BIII",
+    "BIII-UN",
+    "BIII-WT"
+   ],
+   "exchanges": [
+    "NYSE",
+    "NYSE",
+    "NYSE"
+   ],
+   "sic": 4899,
+   "industry": "Communications Services, NEC",
+   "sector": "Telecom and media",
+   "kind": "spac",
+   "location": "Hong Kong",
+   "foreign": true,
+   "form": "S-1",
+   "stage": "effective",
+   "stalled": false,
+   "unpriced": false,
+   "first_filed": "2025-09-30",
+   "draft_date": null,
+   "amendments": 4,
+   "marketing": false,
+   "effective_date": "2026-11-27",
+   "listing_date": "2026-01-05",
+   "priced_date": null,
+   "withdrawn_date": null,
+   "last_activity": "2026-11-27",
+   "prior_attempts": 0,
+   "latest": {
+    "form": "S-1/A",
+    "date": "2026-01-05",
+    "url": "https://www.sec.gov/Archives/edgar/data/2087087/000110465926000346/tm2527016d19_s1a.htm"
+   },
+   "filings": [
+    {
+     "form": "S-1",
+     "date": "2025-09-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/2087087/000110465925094778/none-20250929xs1.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2025-12-05",
+     "url": "https://www.sec.gov/Archives/edgar/data/2087087/000110465925118572/none-20251204xs1a.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2025-12-12",
+     "url": "https://www.sec.gov/Archives/edgar/data/2087087/000110465925120618/tm2527016d7_s1a.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2025-12-18",
+     "url": "https://www.sec.gov/Archives/edgar/data/2087087/000110465925122200/none-20251217xs1a.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-01-05",
+     "url": "https://www.sec.gov/Archives/edgar/data/2087087/000110465926000346/tm2527016d19_s1a.htm"
+    },
+    {
+     "form": "8-A12B",
+     "date": "2026-01-05",
+     "url": "https://www.sec.gov/Archives/edgar/data/2087087/000110465926000462/tm2527016d18_8a12b.htm"
+    },
+    {
+     "form": "CERT",
+     "date": "2026-01-05",
+     "url": "https://www.sec.gov/Archives/edgar/data/2087087/000087666126000006/BIII010526.pdf"
+    },
+    {
+     "form": "EFFECT",
+     "date": "2026-01-05",
+     "url": "https://www.sec.gov/Archives/edgar/data/2087087/999999999526000064/xslEFFECTX01/primary_doc.xml"
+    },
+    {
+     "form": "EFFECT",
+     "date": "2026-11-27",
+     "url": "https://www.sec.gov/Archives/edgar/data/2087087/999999999526003642/xslEFFECTX01/primary_doc.xml"
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2087087"
   },
   {
    "cik": 2156248,
@@ -2785,59 +2974,6 @@
     }
    ],
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2049323"
-  },
-  {
-   "cik": 1114859,
-   "name": "Glow Holdings, Inc.",
-   "tickers": [
-    "GLOH"
-   ],
-   "exchanges": [
-    "OTC"
-   ],
-   "sic": 7372,
-   "industry": "Services-Prepackaged Software",
-   "sector": "Software and internet",
-   "kind": "company",
-   "location": "NV",
-   "foreign": false,
-   "form": "S-1",
-   "stage": "amended",
-   "stalled": false,
-   "unpriced": false,
-   "first_filed": "2026-09-22",
-   "draft_date": null,
-   "amendments": 2,
-   "marketing": false,
-   "effective_date": null,
-   "listing_date": null,
-   "priced_date": null,
-   "withdrawn_date": null,
-   "last_activity": "2026-11-18",
-   "prior_attempts": 0,
-   "latest": {
-    "form": "S-1/A",
-    "date": "2026-11-18",
-    "url": "https://www.sec.gov/Archives/edgar/data/1114859/000168316826008934/glow_s1a2.htm"
-   },
-   "filings": [
-    {
-     "form": "S-1",
-     "date": "2026-09-22",
-     "url": "https://www.sec.gov/Archives/edgar/data/1114859/000168316826007288/glow_s1.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2026-10-28",
-     "url": "https://www.sec.gov/Archives/edgar/data/1114859/000168316826008135/glow_s1a1.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2026-11-18",
-     "url": "https://www.sec.gov/Archives/edgar/data/1114859/000168316826008934/glow_s1a2.htm"
-    }
-   ],
-   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=1114859"
   },
   {
    "cik": 2045873,
@@ -45567,45 +45703,6 @@
    "withdrawn_date": null
   },
   {
-   "cik": 2098142,
-   "name": "Dynamix Corp IV",
-   "tickers": [],
-   "exchanges": [],
-   "sic": 6770,
-   "industry": "Blank Checks",
-   "sector": "Finance",
-   "kind": "spac",
-   "location": "TX",
-   "foreign": false,
-   "form": "S-1",
-   "stage": "filed",
-   "stalled": true,
-   "unpriced": false,
-   "first_filed": "2026-02-17",
-   "draft_date": "2025-12-03",
-   "amendments": 0,
-   "marketing": false,
-   "effective_date": null,
-   "listing_date": null,
-   "priced_date": null,
-   "withdrawn_date": null,
-   "last_activity": "2026-02-17",
-   "prior_attempts": 0,
-   "latest": {
-    "form": "S-1",
-    "date": "2026-02-17",
-    "url": "https://www.sec.gov/Archives/edgar/data/2098142/000121390026017485/ea0267825-02.htm"
-   },
-   "filings": [
-    {
-     "form": "S-1",
-     "date": "2026-02-17",
-     "url": "https://www.sec.gov/Archives/edgar/data/2098142/000121390026017485/ea0267825-02.htm"
-    }
-   ],
-   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2098142"
-  },
-  {
    "cik": 2060703,
    "name": "Canary Staked SUI ETF",
    "tickers": [
@@ -53655,88 +53752,6 @@
     }
    ],
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2011627"
-  },
-  {
-   "cik": 2087087,
-   "name": "Black Spade Acquisition III Co",
-   "tickers": [
-    "BIII",
-    "BIII-UN",
-    "BIII-WT"
-   ],
-   "exchanges": [
-    "NYSE",
-    "NYSE",
-    "NYSE"
-   ],
-   "sic": 4899,
-   "industry": "Communications Services, NEC",
-   "sector": "Telecom and media",
-   "kind": "spac",
-   "location": "Hong Kong",
-   "foreign": true,
-   "form": "S-1",
-   "stage": "effective",
-   "stalled": false,
-   "unpriced": true,
-   "first_filed": "2025-09-30",
-   "draft_date": null,
-   "amendments": 4,
-   "marketing": false,
-   "effective_date": "2026-01-05",
-   "listing_date": "2026-01-05",
-   "priced_date": null,
-   "withdrawn_date": null,
-   "last_activity": "2026-01-05",
-   "prior_attempts": 0,
-   "latest": {
-    "form": "S-1/A",
-    "date": "2026-01-05",
-    "url": "https://www.sec.gov/Archives/edgar/data/2087087/000110465926000346/tm2527016d19_s1a.htm"
-   },
-   "filings": [
-    {
-     "form": "S-1",
-     "date": "2025-09-30",
-     "url": "https://www.sec.gov/Archives/edgar/data/2087087/000110465925094778/none-20250929xs1.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2025-12-05",
-     "url": "https://www.sec.gov/Archives/edgar/data/2087087/000110465925118572/none-20251204xs1a.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2025-12-12",
-     "url": "https://www.sec.gov/Archives/edgar/data/2087087/000110465925120618/tm2527016d7_s1a.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2025-12-18",
-     "url": "https://www.sec.gov/Archives/edgar/data/2087087/000110465925122200/none-20251217xs1a.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2026-01-05",
-     "url": "https://www.sec.gov/Archives/edgar/data/2087087/000110465926000346/tm2527016d19_s1a.htm"
-    },
-    {
-     "form": "8-A12B",
-     "date": "2026-01-05",
-     "url": "https://www.sec.gov/Archives/edgar/data/2087087/000110465926000462/tm2527016d18_8a12b.htm"
-    },
-    {
-     "form": "CERT",
-     "date": "2026-01-05",
-     "url": "https://www.sec.gov/Archives/edgar/data/2087087/000087666126000006/BIII010526.pdf"
-    },
-    {
-     "form": "EFFECT",
-     "date": "2026-01-05",
-     "url": "https://www.sec.gov/Archives/edgar/data/2087087/999999999526000064/xslEFFECTX01/primary_doc.xml"
-    }
-   ],
-   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2087087"
   },
   {
    "cik": 1956453,

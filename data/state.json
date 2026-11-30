@@ -181,7 +181,7 @@
    "cik": 1114859,
    "draft_date": null,
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=1114859",
-   "effective_date": null,
+   "effective_date": "2026-11-27",
    "exchanges": [
     "OTC"
    ],
@@ -200,6 +200,11 @@
      "date": "2026-11-18",
      "form": "S-1/A",
      "url": "https://www.sec.gov/Archives/edgar/data/1114859/000168316826008934/glow_s1a2.htm"
+    },
+    {
+     "date": "2026-11-27",
+     "form": "EFFECT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1114859/999999999526003641/xslEFFECTX01/primary_doc.xml"
     }
    ],
    "first_filed": "2026-09-22",
@@ -207,7 +212,7 @@
    "form": "S-1",
    "industry": "Services-Prepackaged Software",
    "kind": "company",
-   "last_activity": "2026-11-18",
+   "last_activity": "2026-11-27",
    "latest": {
     "date": "2026-11-18",
     "form": "S-1/A",
@@ -221,7 +226,7 @@
    "prior_attempts": 0,
    "sector": "Software and internet",
    "sic": 7372,
-   "stage": "amended",
+   "stage": "effective",
    "stalled": false,
    "tickers": [
     "GLOH"
@@ -32403,7 +32408,7 @@
    "cik": 2087087,
    "draft_date": null,
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2087087",
-   "effective_date": "2026-01-05",
+   "effective_date": "2026-11-27",
    "exchanges": [
     "NYSE",
     "NYSE",
@@ -32449,6 +32454,11 @@
      "date": "2026-01-05",
      "form": "EFFECT",
      "url": "https://www.sec.gov/Archives/edgar/data/2087087/999999999526000064/xslEFFECTX01/primary_doc.xml"
+    },
+    {
+     "date": "2026-11-27",
+     "form": "EFFECT",
+     "url": "https://www.sec.gov/Archives/edgar/data/2087087/999999999526003642/xslEFFECTX01/primary_doc.xml"
     }
    ],
    "first_filed": "2025-09-30",
@@ -32456,7 +32466,7 @@
    "form": "S-1",
    "industry": "Communications Services, NEC",
    "kind": "spac",
-   "last_activity": "2026-01-05",
+   "last_activity": "2026-11-27",
    "latest": {
     "date": "2026-01-05",
     "form": "S-1/A",
@@ -32477,7 +32487,7 @@
     "BIII-UN",
     "BIII-WT"
    ],
-   "unpriced": true,
+   "unpriced": false,
    "withdrawn_date": null
   },
   "2087162": {
@@ -39493,6 +39503,11 @@
      "date": "2026-02-17",
      "form": "S-1",
      "url": "https://www.sec.gov/Archives/edgar/data/2098142/000121390026017485/ea0267825-02.htm"
+    },
+    {
+     "date": "2026-11-30",
+     "form": "RW",
+     "url": "https://www.sec.gov/Archives/edgar/data/2098142/000121390026124698/ea0313688-rw_dynamix4.htm"
     }
    ],
    "first_filed": "2026-02-17",
@@ -39500,7 +39515,7 @@
    "form": "S-1",
    "industry": "Blank Checks",
    "kind": "spac",
-   "last_activity": "2026-02-17",
+   "last_activity": "2026-11-30",
    "latest": {
     "date": "2026-02-17",
     "form": "S-1",
@@ -39514,11 +39529,11 @@
    "prior_attempts": 0,
    "sector": "Finance",
    "sic": 6770,
-   "stage": "filed",
-   "stalled": true,
+   "stage": "withdrawn",
+   "stalled": false,
    "tickers": [],
    "unpriced": false,
-   "withdrawn_date": null
+   "withdrawn_date": "2026-11-30"
   },
   "2098242": {
    "amendments": 1,
