@@ -1,32 +1,224 @@
 {
  "source": "SEC EDGAR",
- "data_changed": "2026-11-30",
+ "data_changed": "2026-12-01",
  "counts": {
-  "withdrawn": 48,
-  "effective": 163,
-  "filed": 132,
-  "amended": 228,
-  "priced": 307
+  "priced": 308,
+  "effective": 162,
+  "withdrawn": 49,
+  "amended": 227,
+  "filed": 132
  },
  "ipos": [
   {
-   "cik": 2098142,
-   "name": "Dynamix Corp IV",
+   "cik": 2046370,
+   "name": "Uptrend Holdings Ltd",
    "tickers": [],
    "exchanges": [],
-   "sic": 6770,
-   "industry": "Blank Checks",
+   "sic": 1540,
+   "industry": "General Bldg Contractors - Nonresidential Bldgs",
+   "sector": "Industrials",
+   "kind": "company",
+   "location": "Hong Kong",
+   "foreign": true,
+   "form": "F-1",
+   "stage": "priced",
+   "stalled": false,
+   "unpriced": false,
+   "first_filed": "2025-05-20",
+   "draft_date": "2025-01-10",
+   "amendments": 13,
+   "marketing": true,
+   "effective_date": "2026-11-25",
+   "listing_date": null,
+   "priced_date": "2026-11-30",
+   "withdrawn_date": null,
+   "last_activity": "2026-11-30",
+   "prior_attempts": 0,
+   "latest": {
+    "form": "424B4",
+    "date": "2026-11-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/2046370/000121390026124757/ea0221953-30.htm"
+   },
+   "filings": [
+    {
+     "form": "FWP",
+     "date": "2025-07-29",
+     "url": "https://www.sec.gov/Archives/edgar/data/2046370/000121390025068416/ea0250260-fwp_uptrend.htm"
+    },
+    {
+     "form": "F-1/A",
+     "date": "2025-08-01",
+     "url": "https://www.sec.gov/Archives/edgar/data/2046370/000121390025070465/ea0221953-17.htm"
+    },
+    {
+     "form": "F-1/A",
+     "date": "2025-08-15",
+     "url": "https://www.sec.gov/Archives/edgar/data/2046370/000121390025077232/ea0221953-19.htm"
+    },
+    {
+     "form": "F-1/A",
+     "date": "2025-10-23",
+     "url": "https://www.sec.gov/Archives/edgar/data/2046370/000121390025101591/ea0221953-21.htm"
+    },
+    {
+     "form": "F-1/A",
+     "date": "2025-11-12",
+     "url": "https://www.sec.gov/Archives/edgar/data/2046370/000121390025108826/ea0221953-22.htm"
+    },
+    {
+     "form": "F-1/A",
+     "date": "2026-02-10",
+     "url": "https://www.sec.gov/Archives/edgar/data/2046370/000121390026014122/ea0221953-23.htm"
+    },
+    {
+     "form": "F-1/A",
+     "date": "2026-04-27",
+     "url": "https://www.sec.gov/Archives/edgar/data/2046370/000121390026047926/ea0221953-24.htm"
+    },
+    {
+     "form": "F-1/A",
+     "date": "2026-05-12",
+     "url": "https://www.sec.gov/Archives/edgar/data/2046370/000121390026054909/ea0221953-25.htm"
+    },
+    {
+     "form": "F-1/A",
+     "date": "2026-10-23",
+     "url": "https://www.sec.gov/Archives/edgar/data/2046370/000121390026112113/ea0221953-27.htm"
+    },
+    {
+     "form": "F-1/A",
+     "date": "2026-11-12",
+     "url": "https://www.sec.gov/Archives/edgar/data/2046370/000121390026118316/ea0221953-28.htm"
+    },
+    {
+     "form": "EFFECT",
+     "date": "2026-11-25",
+     "url": "https://www.sec.gov/Archives/edgar/data/2046370/999999999526003623/xslEFFECTX01/primary_doc.xml"
+    },
+    {
+     "form": "424B4",
+     "date": "2026-11-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/2046370/000121390026124757/ea0221953-30.htm"
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2046370"
+  },
+  {
+   "cik": 2089855,
+   "name": "T. Rowe Price Active Crypto ETF",
+   "tickers": [
+    "TKNZ"
+   ],
+   "exchanges": [
+    "NYSE"
+   ],
+   "sic": 6221,
+   "industry": "Commodity Contracts Brokers & Dealers",
    "sector": "Finance",
-   "kind": "spac",
-   "location": "TX",
+   "kind": "fund",
+   "location": "MD",
    "foreign": false,
    "form": "S-1",
+   "stage": "effective",
+   "stalled": false,
+   "unpriced": true,
+   "first_filed": "2025-10-22",
+   "draft_date": null,
+   "amendments": 5,
+   "marketing": true,
+   "effective_date": "2026-06-18",
+   "listing_date": "2026-07-14",
+   "priced_date": null,
+   "withdrawn_date": null,
+   "last_activity": "2026-11-30",
+   "prior_attempts": 0,
+   "latest": {
+    "form": "S-1/A",
+    "date": "2026-06-16",
+    "url": "https://www.sec.gov/Archives/edgar/data/2089855/000199937126012919/tknz-s1a_061626.htm"
+   },
+   "filings": [
+    {
+     "form": "FWP",
+     "date": "2026-10-02",
+     "url": "https://www.sec.gov/Archives/edgar/data/2089855/000199937126021930/tknz-fwp_100126.htm"
+    },
+    {
+     "form": "FWP",
+     "date": "2026-10-08",
+     "url": "https://www.sec.gov/Archives/edgar/data/2089855/000199937126022414/tknz-fwp_100826.htm"
+    },
+    {
+     "form": "FWP",
+     "date": "2026-10-08",
+     "url": "https://www.sec.gov/Archives/edgar/data/2089855/000199937126022480/tknz-fwp_100826.htm"
+    },
+    {
+     "form": "FWP",
+     "date": "2026-10-15",
+     "url": "https://www.sec.gov/Archives/edgar/data/2089855/000199937126022857/tknz-fwp_101526.htm"
+    },
+    {
+     "form": "FWP",
+     "date": "2026-10-22",
+     "url": "https://www.sec.gov/Archives/edgar/data/2089855/000199937126023266/trpactive-fwp_102226.htm"
+    },
+    {
+     "form": "FWP",
+     "date": "2026-10-28",
+     "url": "https://www.sec.gov/Archives/edgar/data/2089855/000199937126023675/acx-fwp102826.htm"
+    },
+    {
+     "form": "FWP",
+     "date": "2026-11-04",
+     "url": "https://www.sec.gov/Archives/edgar/data/2089855/000199937126024441/acx-fwp_110426.htm"
+    },
+    {
+     "form": "FWP",
+     "date": "2026-11-05",
+     "url": "https://www.sec.gov/Archives/edgar/data/2089855/000199937126024526/tknz-fwp_110526.htm"
+    },
+    {
+     "form": "FWP",
+     "date": "2026-11-12",
+     "url": "https://www.sec.gov/Archives/edgar/data/2089855/000199937126025128/tknz-fwp_111026.htm"
+    },
+    {
+     "form": "FWP",
+     "date": "2026-11-19",
+     "url": "https://www.sec.gov/Archives/edgar/data/2089855/000199937126025820/tknz-fwp_111926.htm"
+    },
+    {
+     "form": "FWP",
+     "date": "2026-11-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/2089855/000199937126026505/tknz-fwp_113026.htm"
+    },
+    {
+     "form": "FWP",
+     "date": "2026-11-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/2089855/000199937126026506/tknz-fwp_113026.htm"
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2089855"
+  },
+  {
+   "cik": 1974476,
+   "name": "Suke Ltd",
+   "tickers": [],
+   "exchanges": [],
+   "sic": 4841,
+   "industry": "Cable & Other Pay Television Services",
+   "sector": "Telecom and media",
+   "kind": "company",
+   "location": "Malaysia",
+   "foreign": true,
+   "form": "F-1",
    "stage": "withdrawn",
    "stalled": false,
    "unpriced": false,
-   "first_filed": "2026-02-17",
-   "draft_date": "2025-12-03",
-   "amendments": 0,
+   "first_filed": "2024-03-12",
+   "draft_date": "2023-09-20",
+   "amendments": 5,
    "marketing": false,
    "effective_date": null,
    "listing_date": null,
@@ -35,23 +227,209 @@
    "last_activity": "2026-11-30",
    "prior_attempts": 0,
    "latest": {
-    "form": "S-1",
-    "date": "2026-02-17",
-    "url": "https://www.sec.gov/Archives/edgar/data/2098142/000121390026017485/ea0267825-02.htm"
+    "form": "F-1/A",
+    "date": "2026-01-23",
+    "url": "https://www.sec.gov/Archives/edgar/data/1974476/000121390026007025/ea0273677-f1a5_suke.htm"
    },
    "filings": [
     {
-     "form": "S-1",
-     "date": "2026-02-17",
-     "url": "https://www.sec.gov/Archives/edgar/data/2098142/000121390026017485/ea0267825-02.htm"
+     "form": "F-1",
+     "date": "2024-03-12",
+     "url": "https://www.sec.gov/Archives/edgar/data/1974476/000121390024021856/ea0201171-f1_sukelimited.htm"
+    },
+    {
+     "form": "F-1/A",
+     "date": "2024-03-20",
+     "url": "https://www.sec.gov/Archives/edgar/data/1974476/000121390024024328/ea0202202-f1a1_sukelimited.htm"
+    },
+    {
+     "form": "F-1/A",
+     "date": "2025-11-06",
+     "url": "https://www.sec.gov/Archives/edgar/data/1974476/000121390025106773/ea0257064-f1a2_suke.htm"
+    },
+    {
+     "form": "F-1/A",
+     "date": "2025-12-17",
+     "url": "https://www.sec.gov/Archives/edgar/data/1974476/000121390025122692/ea0269809-f1a3_suke.htm"
+    },
+    {
+     "form": "F-1/A",
+     "date": "2026-01-08",
+     "url": "https://www.sec.gov/Archives/edgar/data/1974476/000121390026002437/ea0272008-f1a4_suke.htm"
+    },
+    {
+     "form": "F-1/A",
+     "date": "2026-01-23",
+     "url": "https://www.sec.gov/Archives/edgar/data/1974476/000121390026007025/ea0273677-f1a5_suke.htm"
     },
     {
      "form": "RW",
      "date": "2026-11-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/1974476/000149315226054602/formrw.htm"
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=1974476"
+  },
+  {
+   "cik": 2123380,
+   "name": "Gravity Acquisition Corp.",
+   "tickers": [
+    "GVAC"
+   ],
+   "exchanges": [],
+   "sic": 6770,
+   "industry": "Blank Checks",
+   "sector": "Finance",
+   "kind": "spac",
+   "location": "CA",
+   "foreign": false,
+   "form": "S-1",
+   "stage": "amended",
+   "stalled": false,
+   "unpriced": false,
+   "first_filed": "2026-08-05",
+   "draft_date": "2026-03-24",
+   "amendments": 4,
+   "marketing": false,
+   "effective_date": null,
+   "listing_date": null,
+   "priced_date": null,
+   "withdrawn_date": null,
+   "last_activity": "2026-11-30",
+   "prior_attempts": 0,
+   "latest": {
+    "form": "S-1/A",
+    "date": "2026-11-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/2123380/000118518526005686/gravityacqs1a4112726.htm"
+   },
+   "filings": [
+    {
+     "form": "S-1",
+     "date": "2026-08-05",
+     "url": "https://www.sec.gov/Archives/edgar/data/2123380/000118518526003277/gravityacqs1080426.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-08-17",
+     "url": "https://www.sec.gov/Archives/edgar/data/2123380/000118518526003563/gravityacqs1a1081426.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-09-17",
+     "url": "https://www.sec.gov/Archives/edgar/data/2123380/000118518526004107/gravityacqs1a2091726.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-10-08",
+     "url": "https://www.sec.gov/Archives/edgar/data/2123380/000118518526004642/gravityacqs1a3100726.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-11-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/2123380/000118518526005686/gravityacqs1a4112726.htm"
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2123380"
+  },
+  {
+   "cik": 2133939,
+   "name": "Football Manager SPAC Inc.",
+   "tickers": [
+    "FBLL"
+   ],
+   "exchanges": [],
+   "sic": 6770,
+   "industry": "Blank Checks",
+   "sector": "Finance",
+   "kind": "spac",
+   "location": "Italy",
+   "foreign": true,
+   "form": "S-1",
+   "stage": "amended",
+   "stalled": false,
+   "unpriced": false,
+   "first_filed": "2026-09-09",
+   "draft_date": "2026-06-29",
+   "amendments": 2,
+   "marketing": false,
+   "effective_date": null,
+   "listing_date": "2026-10-28",
+   "priced_date": null,
+   "withdrawn_date": null,
+   "last_activity": "2026-11-30",
+   "prior_attempts": 0,
+   "latest": {
+    "form": "S-1/A",
+    "date": "2026-11-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/2133939/000110465926132765/tmb-20261130xs1a.htm"
+   },
+   "filings": [
+    {
+     "form": "S-1",
+     "date": "2026-09-09",
+     "url": "https://www.sec.gov/Archives/edgar/data/2133939/000110465926106403/tmb-20260910xs1.htm"
+    },
+    {
+     "form": "8-A12B",
+     "date": "2026-10-28",
+     "url": "https://www.sec.gov/Archives/edgar/data/2133939/000110465926119267/tm2618598d3_8a12b.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-10-29",
+     "url": "https://www.sec.gov/Archives/edgar/data/2133939/000110465926119778/tmb-20261028xs1a.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-11-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/2133939/000110465926132765/tmb-20261130xs1a.htm"
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2133939"
+  },
+  {
+   "amendments": 0,
+   "cik": 2098142,
+   "draft_date": "2025-12-03",
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2098142",
+   "effective_date": null,
+   "exchanges": [],
+   "filings": [
+    {
+     "date": "2026-02-17",
+     "form": "S-1",
+     "url": "https://www.sec.gov/Archives/edgar/data/2098142/000121390026017485/ea0267825-02.htm"
+    },
+    {
+     "date": "2026-11-30",
+     "form": "RW",
      "url": "https://www.sec.gov/Archives/edgar/data/2098142/000121390026124698/ea0313688-rw_dynamix4.htm"
     }
    ],
-   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2098142"
+   "first_filed": "2026-02-17",
+   "foreign": false,
+   "form": "S-1",
+   "industry": "Blank Checks",
+   "kind": "spac",
+   "last_activity": "2026-11-30",
+   "latest": {
+    "date": "2026-02-17",
+    "form": "S-1",
+    "url": "https://www.sec.gov/Archives/edgar/data/2098142/000121390026017485/ea0267825-02.htm"
+   },
+   "listing_date": null,
+   "location": "TX",
+   "marketing": false,
+   "name": "Dynamix Corp IV",
+   "priced_date": null,
+   "prior_attempts": 0,
+   "sector": "Finance",
+   "sic": 6770,
+   "stage": "withdrawn",
+   "stalled": false,
+   "tickers": [],
+   "unpriced": false,
+   "withdrawn_date": "2026-11-30"
   },
   {
    "cik": 1795851,
@@ -530,100 +908,6 @@
     }
    ],
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2156248"
-  },
-  {
-   "cik": 2046370,
-   "name": "Uptrend Holdings Ltd",
-   "tickers": [],
-   "exchanges": [],
-   "sic": 1540,
-   "industry": "General Bldg Contractors - Nonresidential Bldgs",
-   "sector": "Industrials",
-   "kind": "company",
-   "location": "Hong Kong",
-   "foreign": true,
-   "form": "F-1",
-   "stage": "effective",
-   "stalled": false,
-   "unpriced": false,
-   "first_filed": "2025-05-20",
-   "draft_date": "2025-01-10",
-   "amendments": 13,
-   "marketing": true,
-   "effective_date": "2026-11-25",
-   "listing_date": null,
-   "priced_date": null,
-   "withdrawn_date": null,
-   "last_activity": "2026-11-25",
-   "prior_attempts": 0,
-   "latest": {
-    "form": "F-1/A",
-    "date": "2026-11-12",
-    "url": "https://www.sec.gov/Archives/edgar/data/2046370/000121390026118316/ea0221953-28.htm"
-   },
-   "filings": [
-    {
-     "form": "F-1/A",
-     "date": "2025-07-23",
-     "url": "https://www.sec.gov/Archives/edgar/data/2046370/000121390025066892/ea0221953-15.htm"
-    },
-    {
-     "form": "FWP",
-     "date": "2025-07-29",
-     "url": "https://www.sec.gov/Archives/edgar/data/2046370/000121390025068416/ea0250260-fwp_uptrend.htm"
-    },
-    {
-     "form": "F-1/A",
-     "date": "2025-08-01",
-     "url": "https://www.sec.gov/Archives/edgar/data/2046370/000121390025070465/ea0221953-17.htm"
-    },
-    {
-     "form": "F-1/A",
-     "date": "2025-08-15",
-     "url": "https://www.sec.gov/Archives/edgar/data/2046370/000121390025077232/ea0221953-19.htm"
-    },
-    {
-     "form": "F-1/A",
-     "date": "2025-10-23",
-     "url": "https://www.sec.gov/Archives/edgar/data/2046370/000121390025101591/ea0221953-21.htm"
-    },
-    {
-     "form": "F-1/A",
-     "date": "2025-11-12",
-     "url": "https://www.sec.gov/Archives/edgar/data/2046370/000121390025108826/ea0221953-22.htm"
-    },
-    {
-     "form": "F-1/A",
-     "date": "2026-02-10",
-     "url": "https://www.sec.gov/Archives/edgar/data/2046370/000121390026014122/ea0221953-23.htm"
-    },
-    {
-     "form": "F-1/A",
-     "date": "2026-04-27",
-     "url": "https://www.sec.gov/Archives/edgar/data/2046370/000121390026047926/ea0221953-24.htm"
-    },
-    {
-     "form": "F-1/A",
-     "date": "2026-05-12",
-     "url": "https://www.sec.gov/Archives/edgar/data/2046370/000121390026054909/ea0221953-25.htm"
-    },
-    {
-     "form": "F-1/A",
-     "date": "2026-10-23",
-     "url": "https://www.sec.gov/Archives/edgar/data/2046370/000121390026112113/ea0221953-27.htm"
-    },
-    {
-     "form": "F-1/A",
-     "date": "2026-11-12",
-     "url": "https://www.sec.gov/Archives/edgar/data/2046370/000121390026118316/ea0221953-28.htm"
-    },
-    {
-     "form": "EFFECT",
-     "date": "2026-11-25",
-     "url": "https://www.sec.gov/Archives/edgar/data/2046370/999999999526003623/xslEFFECTX01/primary_doc.xml"
-    }
-   ],
-   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2046370"
   },
   {
    "cik": 2092291,
@@ -2513,104 +2797,6 @@
     }
    ],
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2128185"
-  },
-  {
-   "cik": 2089855,
-   "name": "T. Rowe Price Active Crypto ETF",
-   "tickers": [
-    "TKNZ"
-   ],
-   "exchanges": [
-    "NYSE"
-   ],
-   "sic": 6221,
-   "industry": "Commodity Contracts Brokers & Dealers",
-   "sector": "Finance",
-   "kind": "fund",
-   "location": "MD",
-   "foreign": false,
-   "form": "S-1",
-   "stage": "effective",
-   "stalled": false,
-   "unpriced": true,
-   "first_filed": "2025-10-22",
-   "draft_date": null,
-   "amendments": 5,
-   "marketing": true,
-   "effective_date": "2026-06-18",
-   "listing_date": "2026-07-14",
-   "priced_date": null,
-   "withdrawn_date": null,
-   "last_activity": "2026-11-19",
-   "prior_attempts": 0,
-   "latest": {
-    "form": "S-1/A",
-    "date": "2026-06-16",
-    "url": "https://www.sec.gov/Archives/edgar/data/2089855/000199937126012919/tknz-s1a_061626.htm"
-   },
-   "filings": [
-    {
-     "form": "FWP",
-     "date": "2026-09-16",
-     "url": "https://www.sec.gov/Archives/edgar/data/2089855/000199937126020648/tknx-fwp_091626.htm"
-    },
-    {
-     "form": "FWP",
-     "date": "2026-09-25",
-     "url": "https://www.sec.gov/Archives/edgar/data/2089855/000199937126021325/tknz-fwp_092526.htm"
-    },
-    {
-     "form": "FWP",
-     "date": "2026-10-02",
-     "url": "https://www.sec.gov/Archives/edgar/data/2089855/000199937126021930/tknz-fwp_100126.htm"
-    },
-    {
-     "form": "FWP",
-     "date": "2026-10-08",
-     "url": "https://www.sec.gov/Archives/edgar/data/2089855/000199937126022414/tknz-fwp_100826.htm"
-    },
-    {
-     "form": "FWP",
-     "date": "2026-10-08",
-     "url": "https://www.sec.gov/Archives/edgar/data/2089855/000199937126022480/tknz-fwp_100826.htm"
-    },
-    {
-     "form": "FWP",
-     "date": "2026-10-15",
-     "url": "https://www.sec.gov/Archives/edgar/data/2089855/000199937126022857/tknz-fwp_101526.htm"
-    },
-    {
-     "form": "FWP",
-     "date": "2026-10-22",
-     "url": "https://www.sec.gov/Archives/edgar/data/2089855/000199937126023266/trpactive-fwp_102226.htm"
-    },
-    {
-     "form": "FWP",
-     "date": "2026-10-28",
-     "url": "https://www.sec.gov/Archives/edgar/data/2089855/000199937126023675/acx-fwp102826.htm"
-    },
-    {
-     "form": "FWP",
-     "date": "2026-11-04",
-     "url": "https://www.sec.gov/Archives/edgar/data/2089855/000199937126024441/acx-fwp_110426.htm"
-    },
-    {
-     "form": "FWP",
-     "date": "2026-11-05",
-     "url": "https://www.sec.gov/Archives/edgar/data/2089855/000199937126024526/tknz-fwp_110526.htm"
-    },
-    {
-     "form": "FWP",
-     "date": "2026-11-12",
-     "url": "https://www.sec.gov/Archives/edgar/data/2089855/000199937126025128/tknz-fwp_111026.htm"
-    },
-    {
-     "form": "FWP",
-     "date": "2026-11-19",
-     "url": "https://www.sec.gov/Archives/edgar/data/2089855/000199937126025820/tknz-fwp_111926.htm"
-    }
-   ],
-   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2089855"
   },
   {
    "cik": 2133037,
@@ -6683,60 +6869,6 @@
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=1070965"
   },
   {
-   "cik": 2133939,
-   "name": "Football Manager SPAC Inc.",
-   "tickers": [
-    "FBLL",
-    "FBLLU"
-   ],
-   "exchanges": [
-    "Nasdaq"
-   ],
-   "sic": 6770,
-   "industry": "Blank Checks",
-   "sector": "Finance",
-   "kind": "spac",
-   "location": "Italy",
-   "foreign": true,
-   "form": "S-1",
-   "stage": "amended",
-   "stalled": false,
-   "unpriced": false,
-   "first_filed": "2026-09-09",
-   "draft_date": "2026-06-29",
-   "amendments": 1,
-   "marketing": false,
-   "effective_date": null,
-   "listing_date": "2026-10-28",
-   "priced_date": null,
-   "withdrawn_date": null,
-   "last_activity": "2026-10-29",
-   "prior_attempts": 0,
-   "latest": {
-    "form": "S-1/A",
-    "date": "2026-10-29",
-    "url": "https://www.sec.gov/Archives/edgar/data/2133939/000110465926119778/tmb-20261028xs1a.htm"
-   },
-   "filings": [
-    {
-     "form": "S-1",
-     "date": "2026-09-09",
-     "url": "https://www.sec.gov/Archives/edgar/data/2133939/000110465926106403/tmb-20260910xs1.htm"
-    },
-    {
-     "form": "8-A12B",
-     "date": "2026-10-28",
-     "url": "https://www.sec.gov/Archives/edgar/data/2133939/000110465926119267/tm2618598d3_8a12b.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2026-10-29",
-     "url": "https://www.sec.gov/Archives/edgar/data/2133939/000110465926119778/tmb-20261028xs1a.htm"
-    }
-   ],
-   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2133939"
-  },
-  {
    "cik": 2091349,
    "name": "First Tracks Biotherapeutics, Inc.",
    "tickers": [
@@ -8651,67 +8783,67 @@
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2150122"
   },
   {
+   "amendments": 0,
    "cik": 2149916,
-   "name": "TCGX Acquisition Corp. II",
-   "tickers": [
-    "TCXB"
-   ],
+   "draft_date": null,
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2149916",
+   "effective_date": "2026-10-15",
    "exchanges": [
     "Nasdaq"
    ],
-   "sic": 6770,
-   "industry": "Blank Checks",
-   "sector": "Finance",
-   "kind": "spac",
-   "location": "Cayman Islands",
-   "foreign": true,
-   "form": "S-1",
-   "stage": "priced",
-   "stalled": false,
-   "unpriced": false,
-   "first_filed": "2026-09-25",
-   "draft_date": null,
-   "amendments": 0,
-   "marketing": false,
-   "effective_date": "2026-10-15",
-   "listing_date": "2026-10-15",
-   "priced_date": "2026-10-16",
-   "withdrawn_date": null,
-   "last_activity": "2026-10-16",
-   "prior_attempts": 0,
-   "latest": {
-    "form": "424B4",
-    "date": "2026-10-16",
-    "url": "https://www.sec.gov/Archives/edgar/data/2149916/000119312526424217/tcgx_ii_424b4.htm"
-   },
    "filings": [
     {
-     "form": "S-1",
      "date": "2026-09-25",
+     "form": "S-1",
      "url": "https://www.sec.gov/Archives/edgar/data/2149916/000119312526402977/ck0002149916-20260925.htm"
     },
     {
-     "form": "8-A12B",
      "date": "2026-10-15",
+     "form": "8-A12B",
      "url": "https://www.sec.gov/Archives/edgar/data/2149916/000119312526422471/tcgx_ii_-_8-a.htm"
     },
     {
-     "form": "CERT",
      "date": "2026-10-15",
+     "form": "CERT",
      "url": "https://www.sec.gov/Archives/edgar/data/2149916/000135445726000990/8A_Cert_TCXB_2149916.pdf"
     },
     {
-     "form": "EFFECT",
      "date": "2026-10-15",
+     "form": "EFFECT",
      "url": "https://www.sec.gov/Archives/edgar/data/2149916/999999999526003257/xslEFFECTX01/primary_doc.xml"
     },
     {
-     "form": "424B4",
      "date": "2026-10-16",
+     "form": "424B4",
      "url": "https://www.sec.gov/Archives/edgar/data/2149916/000119312526424217/tcgx_ii_424b4.htm"
     }
    ],
-   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2149916"
+   "first_filed": "2026-09-25",
+   "foreign": true,
+   "form": "S-1",
+   "industry": "Blank Checks",
+   "kind": "spac",
+   "last_activity": "2026-10-16",
+   "latest": {
+    "date": "2026-10-16",
+    "form": "424B4",
+    "url": "https://www.sec.gov/Archives/edgar/data/2149916/000119312526424217/tcgx_ii_424b4.htm"
+   },
+   "listing_date": "2026-10-15",
+   "location": "Cayman Islands",
+   "marketing": false,
+   "name": "TCGX Acquisition Corp. II",
+   "priced_date": "2026-10-16",
+   "prior_attempts": 0,
+   "sector": "Finance",
+   "sic": 6770,
+   "stage": "priced",
+   "stalled": false,
+   "tickers": [
+    "TCXB"
+   ],
+   "unpriced": false,
+   "withdrawn_date": null
   },
   {
    "cik": 2151808,
@@ -9050,72 +9182,72 @@
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2032341"
   },
   {
+   "amendments": 1,
    "cik": 2143850,
-   "name": "CITY THERAPEUTICS, INC.",
-   "tickers": [
-    "CTY"
-   ],
+   "draft_date": "2026-07-15",
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2143850",
+   "effective_date": "2026-10-15",
    "exchanges": [
     "Nasdaq"
    ],
-   "sic": 2834,
-   "industry": "Pharmaceutical Preparations",
-   "sector": "Biotech and pharma",
-   "kind": "company",
-   "location": "MA",
-   "foreign": false,
-   "form": "S-1",
-   "stage": "priced",
-   "stalled": false,
-   "unpriced": false,
-   "first_filed": "2026-09-24",
-   "draft_date": "2026-07-15",
-   "amendments": 1,
-   "marketing": false,
-   "effective_date": "2026-10-15",
-   "listing_date": "2026-10-15",
-   "priced_date": "2026-10-16",
-   "withdrawn_date": null,
-   "last_activity": "2026-10-16",
-   "prior_attempts": 0,
-   "latest": {
-    "form": "424B4",
-    "date": "2026-10-16",
-    "url": "https://www.sec.gov/Archives/edgar/data/2143850/000110465926116636/tm2619715-10_424b4.htm"
-   },
    "filings": [
     {
-     "form": "S-1",
      "date": "2026-09-24",
+     "form": "S-1",
      "url": "https://www.sec.gov/Archives/edgar/data/2143850/000110465926110430/tm2619715-5_s1.htm"
     },
     {
-     "form": "S-1/A",
      "date": "2026-10-09",
+     "form": "S-1/A",
      "url": "https://www.sec.gov/Archives/edgar/data/2143850/000110465926114815/tm2619715-8_s1a.htm"
     },
     {
-     "form": "8-A12B",
      "date": "2026-10-13",
+     "form": "8-A12B",
      "url": "https://www.sec.gov/Archives/edgar/data/2143850/000110465926115485/tm2619715d11_8a12b.htm"
     },
     {
-     "form": "CERT",
      "date": "2026-10-15",
+     "form": "CERT",
      "url": "https://www.sec.gov/Archives/edgar/data/2143850/000135445726000991/CTY_8A_Cert_2143850.pdf"
     },
     {
-     "form": "EFFECT",
      "date": "2026-10-15",
+     "form": "EFFECT",
      "url": "https://www.sec.gov/Archives/edgar/data/2143850/999999999526003256/xslEFFECTX01/primary_doc.xml"
     },
     {
-     "form": "424B4",
      "date": "2026-10-16",
+     "form": "424B4",
      "url": "https://www.sec.gov/Archives/edgar/data/2143850/000110465926116636/tm2619715-10_424b4.htm"
     }
    ],
-   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2143850"
+   "first_filed": "2026-09-24",
+   "foreign": false,
+   "form": "S-1",
+   "industry": "Pharmaceutical Preparations",
+   "kind": "company",
+   "last_activity": "2026-10-16",
+   "latest": {
+    "date": "2026-10-16",
+    "form": "424B4",
+    "url": "https://www.sec.gov/Archives/edgar/data/2143850/000110465926116636/tm2619715-10_424b4.htm"
+   },
+   "listing_date": "2026-10-15",
+   "location": "MA",
+   "marketing": false,
+   "name": "CITY THERAPEUTICS, INC.",
+   "priced_date": "2026-10-16",
+   "prior_attempts": 0,
+   "sector": "Biotech and pharma",
+   "sic": 2834,
+   "stage": "priced",
+   "stalled": false,
+   "tickers": [
+    "CTY"
+   ],
+   "unpriced": false,
+   "withdrawn_date": null
   },
   {
    "cik": 1934387,
@@ -10495,62 +10627,6 @@
     }
    ],
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2141983"
-  },
-  {
-   "cik": 2123380,
-   "name": "Gravity Acquisition Corp.",
-   "tickers": [
-    "GVAC"
-   ],
-   "exchanges": [],
-   "sic": 6770,
-   "industry": "Blank Checks",
-   "sector": "Finance",
-   "kind": "spac",
-   "location": "CA",
-   "foreign": false,
-   "form": "S-1",
-   "stage": "amended",
-   "stalled": false,
-   "unpriced": false,
-   "first_filed": "2026-08-05",
-   "draft_date": "2026-03-24",
-   "amendments": 3,
-   "marketing": false,
-   "effective_date": null,
-   "listing_date": null,
-   "priced_date": null,
-   "withdrawn_date": null,
-   "last_activity": "2026-10-08",
-   "prior_attempts": 0,
-   "latest": {
-    "form": "S-1/A",
-    "date": "2026-10-08",
-    "url": "https://www.sec.gov/Archives/edgar/data/2123380/000118518526004642/gravityacqs1a3100726.htm"
-   },
-   "filings": [
-    {
-     "form": "S-1",
-     "date": "2026-08-05",
-     "url": "https://www.sec.gov/Archives/edgar/data/2123380/000118518526003277/gravityacqs1080426.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2026-08-17",
-     "url": "https://www.sec.gov/Archives/edgar/data/2123380/000118518526003563/gravityacqs1a1081426.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2026-09-17",
-     "url": "https://www.sec.gov/Archives/edgar/data/2123380/000118518526004107/gravityacqs1a2091726.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2026-10-08",
-     "url": "https://www.sec.gov/Archives/edgar/data/2123380/000118518526004642/gravityacqs1a3100726.htm"
-    }
-   ],
-   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2123380"
   },
   {
    "cik": 2076148,
@@ -22997,86 +23073,8 @@
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2086549"
   },
   {
-   "amendments": 2,
-   "cik": 2105398,
-   "draft_date": "2026-03-30",
-   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2105398",
-   "effective_date": "2026-07-15",
-   "exchanges": [
-    "NYSE"
-   ],
-   "filings": [
-    {
-     "date": "2026-06-16",
-     "form": "S-1",
-     "url": "https://www.sec.gov/Archives/edgar/data/2105398/000110465926074624/tm264837-7_s1.htm"
-    },
-    {
-     "date": "2026-06-25",
-     "form": "S-1/A",
-     "url": "https://www.sec.gov/Archives/edgar/data/2105398/000110465926077451/tm264837-10_s1a.htm"
-    },
-    {
-     "date": "2026-07-06",
-     "form": "S-1/A",
-     "url": "https://www.sec.gov/Archives/edgar/data/2105398/000110465926080556/tm264837-13_s1a.htm"
-    },
-    {
-     "date": "2026-07-15",
-     "form": "8-A12B",
-     "url": "https://www.sec.gov/Archives/edgar/data/2105398/000110465926083813/tm264837d19_8a12b.htm"
-    },
-    {
-     "date": "2026-07-15",
-     "form": "CERT",
-     "url": "https://www.sec.gov/Archives/edgar/data/2105398/000087666126000621/CSQR071526.pdf"
-    },
-    {
-     "date": "2026-07-15",
-     "form": "EFFECT",
-     "url": "https://www.sec.gov/Archives/edgar/data/2105398/999999999526002311/xslEFFECTX01/primary_doc.xml"
-    },
-    {
-     "date": "2026-07-16",
-     "form": "FWP",
-     "url": "https://www.sec.gov/Archives/edgar/data/2105398/000110465926084013/tm264837d21_fwp.htm"
-    },
-    {
-     "date": "2026-07-16",
-     "form": "424B4",
-     "url": "https://www.sec.gov/Archives/edgar/data/2105398/000110465926084293/tm264837-15_424b4.htm"
-    }
-   ],
-   "first_filed": "2026-06-16",
-   "foreign": false,
-   "form": "S-1",
-   "industry": "Services-Computer Programming, Data Processing, Etc.",
-   "kind": "company",
-   "last_activity": "2026-07-16",
-   "latest": {
-    "date": "2026-07-16",
-    "form": "424B4",
-    "url": "https://www.sec.gov/Archives/edgar/data/2105398/000110465926084293/tm264837-15_424b4.htm"
-   },
-   "listing_date": "2026-07-15",
-   "location": "TX",
-   "marketing": true,
-   "name": "Csquare, Inc.",
-   "priced_date": "2026-07-16",
-   "prior_attempts": 0,
-   "sector": "Software and internet",
-   "sic": 7370,
-   "stage": "priced",
-   "stalled": false,
-   "tickers": [
-    "CSQR"
-   ],
-   "unpriced": false,
-   "withdrawn_date": null
-  },
-  {
    "cik": 1631487,
-   "name": "CollPlant Biotechnologies Ltd",
+   "name": "OptiPhi Computing Ltd.",
    "tickers": [
     "OPHI",
     "CLGN"
@@ -23173,6 +23171,84 @@
     }
    ],
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=1631487"
+  },
+  {
+   "amendments": 2,
+   "cik": 2105398,
+   "draft_date": "2026-03-30",
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2105398",
+   "effective_date": "2026-07-15",
+   "exchanges": [
+    "NYSE"
+   ],
+   "filings": [
+    {
+     "date": "2026-06-16",
+     "form": "S-1",
+     "url": "https://www.sec.gov/Archives/edgar/data/2105398/000110465926074624/tm264837-7_s1.htm"
+    },
+    {
+     "date": "2026-06-25",
+     "form": "S-1/A",
+     "url": "https://www.sec.gov/Archives/edgar/data/2105398/000110465926077451/tm264837-10_s1a.htm"
+    },
+    {
+     "date": "2026-07-06",
+     "form": "S-1/A",
+     "url": "https://www.sec.gov/Archives/edgar/data/2105398/000110465926080556/tm264837-13_s1a.htm"
+    },
+    {
+     "date": "2026-07-15",
+     "form": "8-A12B",
+     "url": "https://www.sec.gov/Archives/edgar/data/2105398/000110465926083813/tm264837d19_8a12b.htm"
+    },
+    {
+     "date": "2026-07-15",
+     "form": "CERT",
+     "url": "https://www.sec.gov/Archives/edgar/data/2105398/000087666126000621/CSQR071526.pdf"
+    },
+    {
+     "date": "2026-07-15",
+     "form": "EFFECT",
+     "url": "https://www.sec.gov/Archives/edgar/data/2105398/999999999526002311/xslEFFECTX01/primary_doc.xml"
+    },
+    {
+     "date": "2026-07-16",
+     "form": "FWP",
+     "url": "https://www.sec.gov/Archives/edgar/data/2105398/000110465926084013/tm264837d21_fwp.htm"
+    },
+    {
+     "date": "2026-07-16",
+     "form": "424B4",
+     "url": "https://www.sec.gov/Archives/edgar/data/2105398/000110465926084293/tm264837-15_424b4.htm"
+    }
+   ],
+   "first_filed": "2026-06-16",
+   "foreign": false,
+   "form": "S-1",
+   "industry": "Services-Computer Programming, Data Processing, Etc.",
+   "kind": "company",
+   "last_activity": "2026-07-16",
+   "latest": {
+    "date": "2026-07-16",
+    "form": "424B4",
+    "url": "https://www.sec.gov/Archives/edgar/data/2105398/000110465926084293/tm264837-15_424b4.htm"
+   },
+   "listing_date": "2026-07-15",
+   "location": "TX",
+   "marketing": true,
+   "name": "Csquare, Inc.",
+   "priced_date": "2026-07-16",
+   "prior_attempts": 0,
+   "sector": "Software and internet",
+   "sic": 7370,
+   "stage": "priced",
+   "stalled": false,
+   "tickers": [
+    "CSQR"
+   ],
+   "unpriced": false,
+   "withdrawn_date": null
   },
   {
    "cik": 2091521,
@@ -39749,7 +39825,7 @@
    "industry": "Patent Owners & Lessors",
    "sector": "Finance",
    "kind": "company",
-   "location": "NY",
+   "location": "CA",
    "foreign": false,
    "form": "S-1",
    "stage": "effective",
@@ -43180,7 +43256,7 @@
    "foreign": true,
    "form": "F-1",
    "stage": "filed",
-   "stalled": false,
+   "stalled": true,
    "unpriced": false,
    "first_filed": "2026-03-05",
    "draft_date": "2025-11-14",
@@ -43558,6 +43634,7 @@
     "NGTFD"
    ],
    "exchanges": [
+    "OTC",
     "OTC"
    ],
    "sic": 3590,
@@ -51527,70 +51604,6 @@
     }
    ],
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2060717"
-  },
-  {
-   "cik": 1974476,
-   "name": "Suke Ltd",
-   "tickers": [],
-   "exchanges": [],
-   "sic": 4841,
-   "industry": "Cable & Other Pay Television Services",
-   "sector": "Telecom and media",
-   "kind": "company",
-   "location": "Malaysia",
-   "foreign": true,
-   "form": "F-1",
-   "stage": "amended",
-   "stalled": true,
-   "unpriced": false,
-   "first_filed": "2024-03-12",
-   "draft_date": "2023-09-20",
-   "amendments": 5,
-   "marketing": false,
-   "effective_date": null,
-   "listing_date": null,
-   "priced_date": null,
-   "withdrawn_date": null,
-   "last_activity": "2026-01-23",
-   "prior_attempts": 0,
-   "latest": {
-    "form": "F-1/A",
-    "date": "2026-01-23",
-    "url": "https://www.sec.gov/Archives/edgar/data/1974476/000121390026007025/ea0273677-f1a5_suke.htm"
-   },
-   "filings": [
-    {
-     "form": "F-1",
-     "date": "2024-03-12",
-     "url": "https://www.sec.gov/Archives/edgar/data/1974476/000121390024021856/ea0201171-f1_sukelimited.htm"
-    },
-    {
-     "form": "F-1/A",
-     "date": "2024-03-20",
-     "url": "https://www.sec.gov/Archives/edgar/data/1974476/000121390024024328/ea0202202-f1a1_sukelimited.htm"
-    },
-    {
-     "form": "F-1/A",
-     "date": "2025-11-06",
-     "url": "https://www.sec.gov/Archives/edgar/data/1974476/000121390025106773/ea0257064-f1a2_suke.htm"
-    },
-    {
-     "form": "F-1/A",
-     "date": "2025-12-17",
-     "url": "https://www.sec.gov/Archives/edgar/data/1974476/000121390025122692/ea0269809-f1a3_suke.htm"
-    },
-    {
-     "form": "F-1/A",
-     "date": "2026-01-08",
-     "url": "https://www.sec.gov/Archives/edgar/data/1974476/000121390026002437/ea0272008-f1a4_suke.htm"
-    },
-    {
-     "form": "F-1/A",
-     "date": "2026-01-23",
-     "url": "https://www.sec.gov/Archives/edgar/data/1974476/000121390026007025/ea0273677-f1a5_suke.htm"
-    }
-   ],
-   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=1974476"
   },
   {
    "cik": 2045907,

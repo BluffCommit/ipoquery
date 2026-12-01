@@ -1697,13 +1697,14 @@
    ]
   },
   "2046370": {
-   "form": "F-1/A",
-   "date": "2026-11-12",
-   "url": "https://www.sec.gov/Archives/edgar/data/2046370/000121390026118316/ea0221953-28.htm",
-   "read": "2026-11-18",
+   "form": "424B4",
+   "date": "2026-11-30",
+   "url": "https://www.sec.gov/Archives/edgar/data/2046370/000121390026124757/ea0221953-30.htm",
+   "read": "2026-12-01",
    "result": "not confirmed",
    "notes": [
-    "no price range in this filing yet"
+    "no final price found",
+    "near: shares at a fixed price of $1.5 per share for the duration of the offering. the offering price will remain fixed for the entire duration of the offering. any change to the fixed offering price will be effected only by a post-effective amendment to the registration statement of wh"
    ]
   },
   "2108671": {

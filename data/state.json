@@ -2085,6 +2085,7 @@
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=1593001",
    "effective_date": "2026-03-03",
    "exchanges": [
+    "OTC",
     "OTC"
    ],
    "filings": [
@@ -2328,7 +2329,7 @@
     "url": "https://www.sec.gov/Archives/edgar/data/1605331/000166357726000073/aera_s1.htm"
    },
    "listing_date": null,
-   "location": "NY",
+   "location": "CA",
    "marketing": false,
    "name": "AI Era Corp.",
    "priced_date": null,
@@ -2772,7 +2773,7 @@
    "listing_date": "2018-01-29",
    "location": "Israel",
    "marketing": false,
-   "name": "CollPlant Biotechnologies Ltd",
+   "name": "OptiPhi Computing Ltd.",
    "priced_date": null,
    "prior_attempts": 0,
    "sector": "Health care",
@@ -12320,6 +12321,11 @@
      "date": "2026-01-23",
      "form": "F-1/A",
      "url": "https://www.sec.gov/Archives/edgar/data/1974476/000121390026007025/ea0273677-f1a5_suke.htm"
+    },
+    {
+     "date": "2026-11-30",
+     "form": "RW",
+     "url": "https://www.sec.gov/Archives/edgar/data/1974476/000149315226054602/formrw.htm"
     }
    ],
    "first_filed": "2024-03-12",
@@ -12327,7 +12333,7 @@
    "form": "F-1",
    "industry": "Cable & Other Pay Television Services",
    "kind": "company",
-   "last_activity": "2026-01-23",
+   "last_activity": "2026-11-30",
    "latest": {
     "date": "2026-01-23",
     "form": "F-1/A",
@@ -12341,11 +12347,11 @@
    "prior_attempts": 0,
    "sector": "Telecom and media",
    "sic": 4841,
-   "stage": "amended",
-   "stalled": true,
+   "stage": "withdrawn",
+   "stalled": false,
    "tickers": [],
    "unpriced": false,
-   "withdrawn_date": null
+   "withdrawn_date": "2026-11-30"
   },
   "1976923": {
    "amendments": 0,
@@ -18466,11 +18472,6 @@
    "exchanges": [],
    "filings": [
     {
-     "date": "2025-07-23",
-     "form": "F-1/A",
-     "url": "https://www.sec.gov/Archives/edgar/data/2046370/000121390025066892/ea0221953-15.htm"
-    },
-    {
      "date": "2025-07-29",
      "form": "FWP",
      "url": "https://www.sec.gov/Archives/edgar/data/2046370/000121390025068416/ea0250260-fwp_uptrend.htm"
@@ -18524,6 +18525,11 @@
      "date": "2026-11-25",
      "form": "EFFECT",
      "url": "https://www.sec.gov/Archives/edgar/data/2046370/999999999526003623/xslEFFECTX01/primary_doc.xml"
+    },
+    {
+     "date": "2026-11-30",
+     "form": "424B4",
+     "url": "https://www.sec.gov/Archives/edgar/data/2046370/000121390026124757/ea0221953-30.htm"
     }
    ],
    "first_filed": "2025-05-20",
@@ -18531,21 +18537,21 @@
    "form": "F-1",
    "industry": "General Bldg Contractors - Nonresidential Bldgs",
    "kind": "company",
-   "last_activity": "2026-11-25",
+   "last_activity": "2026-11-30",
    "latest": {
-    "date": "2026-11-12",
-    "form": "F-1/A",
-    "url": "https://www.sec.gov/Archives/edgar/data/2046370/000121390026118316/ea0221953-28.htm"
+    "date": "2026-11-30",
+    "form": "424B4",
+    "url": "https://www.sec.gov/Archives/edgar/data/2046370/000121390026124757/ea0221953-30.htm"
    },
    "listing_date": null,
    "location": "Hong Kong",
    "marketing": true,
    "name": "Uptrend Holdings Ltd",
-   "priced_date": null,
+   "priced_date": "2026-11-30",
    "prior_attempts": 0,
    "sector": "Industrials",
    "sic": 1540,
-   "stage": "effective",
+   "stage": "priced",
    "stalled": false,
    "tickers": [],
    "unpriced": false,
@@ -34910,16 +34916,6 @@
    ],
    "filings": [
     {
-     "date": "2026-09-16",
-     "form": "FWP",
-     "url": "https://www.sec.gov/Archives/edgar/data/2089855/000199937126020648/tknx-fwp_091626.htm"
-    },
-    {
-     "date": "2026-09-25",
-     "form": "FWP",
-     "url": "https://www.sec.gov/Archives/edgar/data/2089855/000199937126021325/tknz-fwp_092526.htm"
-    },
-    {
      "date": "2026-10-02",
      "form": "FWP",
      "url": "https://www.sec.gov/Archives/edgar/data/2089855/000199937126021930/tknz-fwp_100126.htm"
@@ -34968,6 +34964,16 @@
      "date": "2026-11-19",
      "form": "FWP",
      "url": "https://www.sec.gov/Archives/edgar/data/2089855/000199937126025820/tknz-fwp_111926.htm"
+    },
+    {
+     "date": "2026-11-30",
+     "form": "FWP",
+     "url": "https://www.sec.gov/Archives/edgar/data/2089855/000199937126026505/tknz-fwp_113026.htm"
+    },
+    {
+     "date": "2026-11-30",
+     "form": "FWP",
+     "url": "https://www.sec.gov/Archives/edgar/data/2089855/000199937126026506/tknz-fwp_113026.htm"
     }
    ],
    "first_filed": "2025-10-22",
@@ -34975,7 +34981,7 @@
    "form": "S-1",
    "industry": "Commodity Contracts Brokers & Dealers",
    "kind": "fund",
-   "last_activity": "2026-11-19",
+   "last_activity": "2026-11-30",
    "latest": {
     "date": "2026-06-16",
     "form": "S-1/A",
@@ -37778,7 +37784,7 @@
    "sector": "Software and internet",
    "sic": 7373,
    "stage": "filed",
-   "stalled": false,
+   "stalled": true,
    "tickers": [],
    "unpriced": false,
    "withdrawn_date": null
@@ -48775,7 +48781,7 @@
    "withdrawn_date": null
   },
   "2123380": {
-   "amendments": 3,
+   "amendments": 4,
    "cik": 2123380,
    "draft_date": "2026-03-24",
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2123380",
@@ -48801,6 +48807,11 @@
      "date": "2026-10-08",
      "form": "S-1/A",
      "url": "https://www.sec.gov/Archives/edgar/data/2123380/000118518526004642/gravityacqs1a3100726.htm"
+    },
+    {
+     "date": "2026-11-30",
+     "form": "S-1/A",
+     "url": "https://www.sec.gov/Archives/edgar/data/2123380/000118518526005686/gravityacqs1a4112726.htm"
     }
    ],
    "first_filed": "2026-08-05",
@@ -48808,11 +48819,11 @@
    "form": "S-1",
    "industry": "Blank Checks",
    "kind": "spac",
-   "last_activity": "2026-10-08",
+   "last_activity": "2026-11-30",
    "latest": {
-    "date": "2026-10-08",
+    "date": "2026-11-30",
     "form": "S-1/A",
-    "url": "https://www.sec.gov/Archives/edgar/data/2123380/000118518526004642/gravityacqs1a3100726.htm"
+    "url": "https://www.sec.gov/Archives/edgar/data/2123380/000118518526005686/gravityacqs1a4112726.htm"
    },
    "listing_date": null,
    "location": "CA",
@@ -51968,14 +51979,12 @@
    "withdrawn_date": null
   },
   "2133939": {
-   "amendments": 1,
+   "amendments": 2,
    "cik": 2133939,
    "draft_date": "2026-06-29",
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2133939",
    "effective_date": null,
-   "exchanges": [
-    "Nasdaq"
-   ],
+   "exchanges": [],
    "filings": [
     {
      "date": "2026-09-09",
@@ -51991,6 +52000,11 @@
      "date": "2026-10-29",
      "form": "S-1/A",
      "url": "https://www.sec.gov/Archives/edgar/data/2133939/000110465926119778/tmb-20261028xs1a.htm"
+    },
+    {
+     "date": "2026-11-30",
+     "form": "S-1/A",
+     "url": "https://www.sec.gov/Archives/edgar/data/2133939/000110465926132765/tmb-20261130xs1a.htm"
     }
    ],
    "first_filed": "2026-09-09",
@@ -51998,11 +52012,11 @@
    "form": "S-1",
    "industry": "Blank Checks",
    "kind": "spac",
-   "last_activity": "2026-10-29",
+   "last_activity": "2026-11-30",
    "latest": {
-    "date": "2026-10-29",
+    "date": "2026-11-30",
     "form": "S-1/A",
-    "url": "https://www.sec.gov/Archives/edgar/data/2133939/000110465926119778/tmb-20261028xs1a.htm"
+    "url": "https://www.sec.gov/Archives/edgar/data/2133939/000110465926132765/tmb-20261130xs1a.htm"
    },
    "listing_date": "2026-10-28",
    "location": "Italy",
@@ -52015,8 +52029,7 @@
    "stage": "amended",
    "stalled": false,
    "tickers": [
-    "FBLL",
-    "FBLLU"
+    "FBLL"
    ],
    "unpriced": false,
    "withdrawn_date": null
@@ -57234,7 +57247,7 @@
    "withdrawn_date": "2026-09-16"
   }
  },
- "index_day": "2026-11-30",
+ "index_day": "2026-12-01",
  "quarters_done": [
   "2025Q4",
   "2026Q1",
