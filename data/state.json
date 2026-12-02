@@ -2694,7 +2694,6 @@
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=1631487",
    "effective_date": "2026-07-16",
    "exchanges": [
-    "Nasdaq",
     "Nasdaq"
    ],
    "filings": [
@@ -2781,8 +2780,7 @@
    "stage": "effective",
    "stalled": false,
    "tickers": [
-    "OPHI",
-    "CLGN"
+    "OPHI"
    ],
    "unpriced": true,
    "withdrawn_date": null
@@ -4335,16 +4333,11 @@
    "cik": 1711754,
    "draft_date": "2017-12-01",
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=1711754",
-   "effective_date": "2024-08-07",
+   "effective_date": "2026-11-30",
    "exchanges": [
     "Nasdaq"
    ],
    "filings": [
-    {
-     "date": "2019-06-21",
-     "form": "S-1",
-     "url": "https://www.sec.gov/Archives/edgar/data/1711754/000164033419001189/inmb_s1.htm"
-    },
     {
      "date": "2019-07-02",
      "form": "EFFECT",
@@ -4399,6 +4392,11 @@
      "date": "2026-11-20",
      "form": "S-1",
      "url": "https://www.sec.gov/Archives/edgar/data/1711754/000121390026122693/ea0312507-s1_inmune.htm"
+    },
+    {
+     "date": "2026-11-30",
+     "form": "EFFECT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1711754/999999999526003658/xslEFFECTX01/primary_doc.xml"
     }
    ],
    "first_filed": "2018-08-30",
@@ -4406,7 +4404,7 @@
    "form": "S-1",
    "industry": "Biological Products, (No Diagnostic Substances)",
    "kind": "company",
-   "last_activity": "2026-11-20",
+   "last_activity": "2026-11-30",
    "latest": {
     "date": "2026-11-20",
     "form": "S-1",
@@ -4425,7 +4423,7 @@
    "tickers": [
     "INMB"
    ],
-   "unpriced": true,
+   "unpriced": false,
    "withdrawn_date": null
   },
   "1718728": {
@@ -4752,7 +4750,7 @@
    "sector": "Finance",
    "sic": 6141,
    "stage": "amended",
-   "stalled": false,
+   "stalled": true,
    "tickers": [],
    "unpriced": false,
    "withdrawn_date": null
@@ -15049,6 +15047,11 @@
      "date": "2026-02-02",
      "form": "F-1/A",
      "url": "https://www.sec.gov/Archives/edgar/data/2020089/000149315226004696/formf-1a.htm"
+    },
+    {
+     "date": "2026-12-01",
+     "form": "RW",
+     "url": "https://www.sec.gov/Archives/edgar/data/2020089/000149315226054748/formrw.htm"
     }
    ],
    "first_filed": "2025-09-16",
@@ -15056,7 +15059,7 @@
    "form": "F-1",
    "industry": "Construction - Special Trade Contractors",
    "kind": "company",
-   "last_activity": "2026-02-02",
+   "last_activity": "2026-12-01",
    "latest": {
     "date": "2026-02-02",
     "form": "F-1/A",
@@ -15070,11 +15073,11 @@
    "prior_attempts": 0,
    "sector": "Industrials",
    "sic": 1700,
-   "stage": "amended",
-   "stalled": true,
+   "stage": "withdrawn",
+   "stalled": false,
    "tickers": [],
    "unpriced": false,
-   "withdrawn_date": null
+   "withdrawn_date": "2026-12-01"
   },
   "2020932": {
    "amendments": 1,
@@ -18336,7 +18339,7 @@
    "withdrawn_date": null
   },
   "2045931": {
-   "amendments": 2,
+   "amendments": 3,
    "cik": 2045931,
    "draft_date": null,
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2045931",
@@ -18357,6 +18360,11 @@
      "date": "2026-10-26",
      "form": "S-1/A",
      "url": "https://www.sec.gov/Archives/edgar/data/2045931/000192998026000558/afjku_s1a.htm"
+    },
+    {
+     "date": "2026-12-01",
+     "form": "S-1/A",
+     "url": "https://www.sec.gov/Archives/edgar/data/2045931/000192998026000613/afjku_s1a.htm"
     }
    ],
    "first_filed": "2024-12-23",
@@ -18364,11 +18372,11 @@
    "form": "S-1",
    "industry": "Blank Checks",
    "kind": "spac",
-   "last_activity": "2026-10-26",
+   "last_activity": "2026-12-01",
    "latest": {
-    "date": "2026-10-26",
+    "date": "2026-12-01",
     "form": "S-1/A",
-    "url": "https://www.sec.gov/Archives/edgar/data/2045931/000192998026000558/afjku_s1a.htm"
+    "url": "https://www.sec.gov/Archives/edgar/data/2045931/000192998026000613/afjku_s1a.htm"
    },
    "listing_date": null,
    "location": "China",
@@ -18380,7 +18388,9 @@
    "sic": 6770,
    "stage": "amended",
    "stalled": false,
-   "tickers": [],
+   "tickers": [
+    "AHJK"
+   ],
    "unpriced": false,
    "withdrawn_date": null
   },
@@ -52974,27 +52984,37 @@
      "date": "2026-11-09",
      "form": "S-1",
      "url": "https://www.sec.gov/Archives/edgar/data/2137779/000119312526452284/d154414ds1.htm"
+    },
+    {
+     "date": "2026-12-01",
+     "form": "8-A12B",
+     "url": "https://www.sec.gov/Archives/edgar/data/2137779/000119312526483595/d187420d8a12b.htm"
+    },
+    {
+     "date": "2026-12-01",
+     "form": "CERT",
+     "url": "https://www.sec.gov/Archives/edgar/data/2137779/000135445726001123/8A_Cert_RACV_2137779.pdf"
     }
    ],
    "first_filed": "2026-11-09",
    "foreign": false,
    "form": "S-1",
-   "industry": "",
-   "kind": "company",
-   "last_activity": "2026-11-09",
+   "industry": "Blank Checks",
+   "kind": "spac",
+   "last_activity": "2026-12-01",
    "latest": {
     "date": "2026-11-09",
     "form": "S-1",
     "url": "https://www.sec.gov/Archives/edgar/data/2137779/000119312526452284/d154414ds1.htm"
    },
-   "listing_date": null,
+   "listing_date": "2026-12-01",
    "location": "NY",
    "marketing": false,
    "name": "Research Alliance Corp V",
    "priced_date": null,
    "prior_attempts": 0,
-   "sector": "Not yet classified",
-   "sic": 0,
+   "sector": "Finance",
+   "sic": 6770,
    "stage": "filed",
    "stalled": false,
    "tickers": [],
@@ -54205,6 +54225,16 @@
      "date": "2026-11-05",
      "form": "FWP",
      "url": "https://www.sec.gov/Archives/edgar/data/2142855/000121390026116403/ea0311148-fwp_pbtland.htm"
+    },
+    {
+     "date": "2026-12-01",
+     "form": "8-A12B",
+     "url": "https://www.sec.gov/Archives/edgar/data/2142855/000121390026125232/ea031401201-8a12b_pbtland.htm"
+    },
+    {
+     "date": "2026-12-01",
+     "form": "CERT",
+     "url": "https://www.sec.gov/Archives/edgar/data/2142855/000087688226000040/PBTTexas120126.pdf"
     }
    ],
    "first_filed": "2026-07-29",
@@ -54212,13 +54242,13 @@
    "form": "S-1",
    "industry": "Oil Royalty Traders",
    "kind": "company",
-   "last_activity": "2026-11-05",
+   "last_activity": "2026-12-01",
    "latest": {
     "date": "2026-10-21",
     "form": "S-1/A",
     "url": "https://www.sec.gov/Archives/edgar/data/2142855/000121390026111162/ea0299258-07.htm"
    },
-   "listing_date": null,
+   "listing_date": "2026-12-01",
    "location": "TX",
    "marketing": true,
    "name": "PBT Land & Minerals, Inc.",
@@ -56884,6 +56914,16 @@
      "date": "2026-11-25",
      "form": "S-1/A",
      "url": "https://www.sec.gov/Archives/edgar/data/2160422/000110465926132022/tm2627415-8_s1a.htm"
+    },
+    {
+     "date": "2026-12-01",
+     "form": "8-A12B",
+     "url": "https://www.sec.gov/Archives/edgar/data/2160422/000110465926133195/tm2627415d13_8a12b.htm"
+    },
+    {
+     "date": "2026-12-01",
+     "form": "CERT",
+     "url": "https://www.sec.gov/Archives/edgar/data/2160422/000087666126000976/KACQU120126.pdf"
     }
    ],
    "first_filed": "2026-11-05",
@@ -56891,13 +56931,13 @@
    "form": "S-1",
    "industry": "Blank Checks",
    "kind": "spac",
-   "last_activity": "2026-11-25",
+   "last_activity": "2026-12-01",
    "latest": {
     "date": "2026-11-25",
     "form": "S-1/A",
     "url": "https://www.sec.gov/Archives/edgar/data/2160422/000110465926132022/tm2627415-8_s1a.htm"
    },
-   "listing_date": null,
+   "listing_date": "2026-12-01",
    "location": "CA",
    "marketing": false,
    "name": "Kartoon Studios Acquisition Corp",
@@ -57247,7 +57287,7 @@
    "withdrawn_date": "2026-09-16"
   }
  },
- "index_day": "2026-12-01",
+ "index_day": "2026-12-02",
  "quarters_done": [
   "2025Q4",
   "2026Q1",
@@ -58134,6 +58174,10 @@
   "1831979": {
    "name": "Stardust Power Inc.",
    "reason": "outside_window"
+  },
+  "1832487": {
+   "name": "Guerrilla RF, Inc.",
+   "reason": "already_public"
   },
   "1836875": {
    "name": "Nuvve Holding Corp.",
