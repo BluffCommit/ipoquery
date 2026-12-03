@@ -1,14 +1,212 @@
 {
  "source": "SEC EDGAR",
- "data_changed": "2026-12-02",
+ "data_changed": "2026-12-03",
  "counts": {
-  "filed": 132,
   "effective": 162,
-  "amended": 226,
-  "withdrawn": 50,
-  "priced": 308
+  "priced": 309,
+  "withdrawn": 52,
+  "amended": 225,
+  "filed": 130
  },
  "ipos": [
+  {
+   "cik": 2033264,
+   "name": "Vertical Data Inc.",
+   "tickers": [
+    "VDTA"
+   ],
+   "exchanges": [
+    "OTC"
+   ],
+   "sic": 8742,
+   "industry": "Services-Management Consulting Services",
+   "sector": "Business services",
+   "kind": "company",
+   "location": "NV",
+   "foreign": false,
+   "form": "S-1",
+   "stage": "effective",
+   "stalled": false,
+   "unpriced": true,
+   "first_filed": "2025-01-10",
+   "draft_date": null,
+   "amendments": 6,
+   "marketing": false,
+   "effective_date": "2026-10-13",
+   "listing_date": null,
+   "priced_date": null,
+   "withdrawn_date": null,
+   "last_activity": "2026-12-02",
+   "prior_attempts": 0,
+   "latest": {
+    "form": "S-1",
+    "date": "2026-12-02",
+    "url": "https://www.sec.gov/Archives/edgar/data/2033264/000149315226054904/forms-1.htm"
+   },
+   "filings": [
+    {
+     "form": "S-1",
+     "date": "2025-01-10",
+     "url": "https://www.sec.gov/Archives/edgar/data/2033264/000149315225001537/forms-1.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2025-03-20",
+     "url": "https://www.sec.gov/Archives/edgar/data/2033264/000149315225011044/forms-1a.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2025-05-02",
+     "url": "https://www.sec.gov/Archives/edgar/data/2033264/000164117225008151/forms-1a.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2025-05-22",
+     "url": "https://www.sec.gov/Archives/edgar/data/2033264/000164117225012114/forms-1a.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2025-06-05",
+     "url": "https://www.sec.gov/Archives/edgar/data/2033264/000164117225013817/forms-1a.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2025-06-18",
+     "url": "https://www.sec.gov/Archives/edgar/data/2033264/000164117225015592/forms-1a.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2025-06-25",
+     "url": "https://www.sec.gov/Archives/edgar/data/2033264/000164117225016517/forms-1a.htm"
+    },
+    {
+     "form": "EFFECT",
+     "date": "2025-07-09",
+     "url": "https://www.sec.gov/Archives/edgar/data/2033264/999999999525002200/xslEFFECTX01/primary_doc.xml"
+    },
+    {
+     "form": "EFFECT",
+     "date": "2026-06-11",
+     "url": "https://www.sec.gov/Archives/edgar/data/2033264/999999999526001956/xslEFFECTX01/primary_doc.xml"
+    },
+    {
+     "form": "S-1",
+     "date": "2026-10-02",
+     "url": "https://www.sec.gov/Archives/edgar/data/2033264/000149315226045574/forms-1.htm"
+    },
+    {
+     "form": "EFFECT",
+     "date": "2026-10-13",
+     "url": "https://www.sec.gov/Archives/edgar/data/2033264/999999999526003232/xslEFFECTX01/primary_doc.xml"
+    },
+    {
+     "form": "S-1",
+     "date": "2026-12-02",
+     "url": "https://www.sec.gov/Archives/edgar/data/2033264/000149315226054904/forms-1.htm"
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2033264"
+  },
+  {
+   "cik": 1793497,
+   "name": "VS Trust",
+   "tickers": [
+    "UVIX",
+    "SVIX"
+   ],
+   "exchanges": [
+    "CBOE",
+    "CBOE"
+   ],
+   "sic": 6221,
+   "industry": "Commodity Contracts Brokers & Dealers",
+   "sector": "Finance",
+   "kind": "fund",
+   "location": "FL",
+   "foreign": false,
+   "form": "S-1",
+   "stage": "effective",
+   "stalled": false,
+   "unpriced": true,
+   "first_filed": "2020-08-26",
+   "draft_date": "2019-12-06",
+   "amendments": 8,
+   "marketing": false,
+   "effective_date": "2024-04-29",
+   "listing_date": "2022-03-23",
+   "priced_date": null,
+   "withdrawn_date": null,
+   "last_activity": "2026-12-02",
+   "prior_attempts": 0,
+   "latest": {
+    "form": "S-1/A",
+    "date": "2026-12-02",
+    "url": "https://www.sec.gov/Archives/edgar/data/1793497/000121390026126104/ea0313645-s1a3_vstrust.htm"
+   },
+   "filings": [
+    {
+     "form": "S-1/A",
+     "date": "2022-01-20",
+     "url": "https://www.sec.gov/Archives/edgar/data/1793497/000121390022002814/fs12021a4_vstrust.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2022-01-27",
+     "url": "https://www.sec.gov/Archives/edgar/data/1793497/000121390023023142/fs12022a5_vstrust.htm"
+    },
+    {
+     "form": "8-A12B",
+     "date": "2022-02-10",
+     "url": "https://www.sec.gov/Archives/edgar/data/1793497/000121390022006276/ea155223-8a12b_vstrust.htm"
+    },
+    {
+     "form": "EFFECT",
+     "date": "2022-02-15",
+     "url": "https://www.sec.gov/Archives/edgar/data/1793497/999999999522000464/xslEFFECTX01/primary_doc.xml"
+    },
+    {
+     "form": "CERT",
+     "date": "2022-03-23",
+     "url": "https://www.sec.gov/Archives/edgar/data/1793497/000141783522000031/8A_Cert_SVIX_UVIX.pdf"
+    },
+    {
+     "form": "EFFECT",
+     "date": "2022-11-01",
+     "url": "https://www.sec.gov/Archives/edgar/data/1793497/999999999522003178/xslEFFECTX01/primary_doc.xml"
+    },
+    {
+     "form": "EFFECT",
+     "date": "2023-04-28",
+     "url": "https://www.sec.gov/Archives/edgar/data/1793497/999999999523001082/xslEFFECTX01/primary_doc.xml"
+    },
+    {
+     "form": "EFFECT",
+     "date": "2024-04-29",
+     "url": "https://www.sec.gov/Archives/edgar/data/1793497/999999999524001162/xslEFFECTX01/primary_doc.xml"
+    },
+    {
+     "form": "S-1",
+     "date": "2026-08-17",
+     "url": "https://www.sec.gov/Archives/edgar/data/1793497/000121390026090839/ea0291255-s1_vstrust.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-10-07",
+     "url": "https://www.sec.gov/Archives/edgar/data/1793497/000121390026107622/ea0307918-s1a1_vstrust.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-10-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/1793497/000121390026113954/ea0310075-s1a2_vstrust.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-12-02",
+     "url": "https://www.sec.gov/Archives/edgar/data/1793497/000121390026126104/ea0313645-s1a3_vstrust.htm"
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=1793497"
+  },
   {
    "cik": 2137779,
    "name": "Research Alliance Corp V",
@@ -21,23 +219,23 @@
    "location": "NY",
    "foreign": false,
    "form": "S-1",
-   "stage": "filed",
+   "stage": "priced",
    "stalled": false,
    "unpriced": false,
    "first_filed": "2026-11-09",
    "draft_date": null,
    "amendments": 0,
    "marketing": false,
-   "effective_date": null,
+   "effective_date": "2026-12-01",
    "listing_date": "2026-12-01",
-   "priced_date": null,
+   "priced_date": "2026-12-02",
    "withdrawn_date": null,
-   "last_activity": "2026-12-01",
+   "last_activity": "2026-12-02",
    "prior_attempts": 0,
    "latest": {
-    "form": "S-1",
-    "date": "2026-11-09",
-    "url": "https://www.sec.gov/Archives/edgar/data/2137779/000119312526452284/d154414ds1.htm"
+    "form": "424B4",
+    "date": "2026-12-02",
+    "url": "https://www.sec.gov/Archives/edgar/data/2137779/000119312526485374/d154414d424b4.htm"
    },
    "filings": [
     {
@@ -54,9 +252,224 @@
      "form": "CERT",
      "date": "2026-12-01",
      "url": "https://www.sec.gov/Archives/edgar/data/2137779/000135445726001123/8A_Cert_RACV_2137779.pdf"
+    },
+    {
+     "form": "EFFECT",
+     "date": "2026-12-01",
+     "url": "https://www.sec.gov/Archives/edgar/data/2137779/999999999526003670/xslEFFECTX01/primary_doc.xml"
+    },
+    {
+     "form": "424B4",
+     "date": "2026-12-02",
+     "url": "https://www.sec.gov/Archives/edgar/data/2137779/000119312526485374/d154414d424b4.htm"
     }
    ],
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2137779"
+  },
+  {
+   "cik": 2085024,
+   "name": "One Universe Acquisition Corp",
+   "tickers": [],
+   "exchanges": [],
+   "sic": 6770,
+   "industry": "Blank Checks",
+   "sector": "Finance",
+   "kind": "spac",
+   "location": "Cayman Islands",
+   "foreign": true,
+   "form": "S-1",
+   "stage": "withdrawn",
+   "stalled": false,
+   "unpriced": false,
+   "first_filed": "2025-12-16",
+   "draft_date": "2025-09-09",
+   "amendments": 1,
+   "marketing": false,
+   "effective_date": null,
+   "listing_date": null,
+   "priced_date": null,
+   "withdrawn_date": "2026-12-02",
+   "last_activity": "2026-12-02",
+   "prior_attempts": 0,
+   "latest": {
+    "form": "S-1/A",
+    "date": "2026-01-05",
+    "url": "https://www.sec.gov/Archives/edgar/data/2085024/000121390026000534/ea0255482-04.htm"
+   },
+   "filings": [
+    {
+     "form": "S-1",
+     "date": "2025-12-16",
+     "url": "https://www.sec.gov/Archives/edgar/data/2085024/000121390025121827/ea0255482-02.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-01-05",
+     "url": "https://www.sec.gov/Archives/edgar/data/2085024/000121390026000534/ea0255482-04.htm"
+    },
+    {
+     "form": "RW",
+     "date": "2026-12-02",
+     "url": "https://www.sec.gov/Archives/edgar/data/2085024/000121390026126061/ea0314337-rw_oneuni.htm"
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2085024"
+  },
+  {
+   "cik": 2146369,
+   "name": "Londonla Inc.",
+   "tickers": [],
+   "exchanges": [],
+   "sic": 8200,
+   "industry": "Services-Educational Services",
+   "sector": "Consumer and retail",
+   "kind": "company",
+   "location": "WY",
+   "foreign": false,
+   "form": "S-1",
+   "stage": "amended",
+   "stalled": false,
+   "unpriced": false,
+   "first_filed": "2026-07-20",
+   "draft_date": null,
+   "amendments": 3,
+   "marketing": false,
+   "effective_date": null,
+   "listing_date": null,
+   "priced_date": null,
+   "withdrawn_date": null,
+   "last_activity": "2026-12-02",
+   "prior_attempts": 0,
+   "latest": {
+    "form": "S-1/A",
+    "date": "2026-12-02",
+    "url": "https://www.sec.gov/Archives/edgar/data/2146369/000147793226007372/londonla_s1a.htm"
+   },
+   "filings": [
+    {
+     "form": "S-1",
+     "date": "2026-07-20",
+     "url": "https://www.sec.gov/Archives/edgar/data/2146369/000209757026000028/londonla-20260714_s1.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-09-28",
+     "url": "https://www.sec.gov/Archives/edgar/data/2146369/000209757026000030/londonla-20260911_s1a1.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-10-26",
+     "url": "https://www.sec.gov/Archives/edgar/data/2146369/000147793226006459/londonla_s1a.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-12-02",
+     "url": "https://www.sec.gov/Archives/edgar/data/2146369/000147793226007372/londonla_s1a.htm"
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2146369"
+  },
+  {
+   "cik": 2142104,
+   "name": "KAT Construction Services, Inc.",
+   "tickers": [],
+   "exchanges": [],
+   "sic": 3281,
+   "industry": "Cut Stone & Stone Products",
+   "sector": "Industrials",
+   "kind": "company",
+   "location": "TX",
+   "foreign": false,
+   "form": "S-1",
+   "stage": "amended",
+   "stalled": false,
+   "unpriced": false,
+   "first_filed": "2026-10-29",
+   "draft_date": "2026-07-21",
+   "amendments": 1,
+   "marketing": true,
+   "effective_date": null,
+   "listing_date": null,
+   "priced_date": null,
+   "withdrawn_date": null,
+   "last_activity": "2026-12-02",
+   "prior_attempts": 0,
+   "latest": {
+    "form": "S-1/A",
+    "date": "2026-12-02",
+    "url": "https://www.sec.gov/Archives/edgar/data/2142104/000121390026125682/ea0297900-07.htm"
+   },
+   "filings": [
+    {
+     "form": "S-1",
+     "date": "2026-10-29",
+     "url": "https://www.sec.gov/Archives/edgar/data/2142104/000121390026113816/ea0297900-06.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-12-02",
+     "url": "https://www.sec.gov/Archives/edgar/data/2142104/000121390026125682/ea0297900-07.htm"
+    },
+    {
+     "form": "FWP",
+     "date": "2026-12-02",
+     "url": "https://www.sec.gov/Archives/edgar/data/2142104/000121390026126097/ea0313997-fwp_kat.htm"
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2142104"
+  },
+  {
+   "cik": 2109616,
+   "name": "Fast Finance Pay Corp.",
+   "tickers": [
+    "FFPP"
+   ],
+   "exchanges": [
+    "OTC"
+   ],
+   "sic": 7389,
+   "industry": "Services-Business Services, NEC",
+   "sector": "Business services",
+   "kind": "company",
+   "location": "NY",
+   "foreign": false,
+   "form": "S-1",
+   "stage": "withdrawn",
+   "stalled": false,
+   "unpriced": false,
+   "first_filed": "2026-08-12",
+   "draft_date": "2026-02-09",
+   "amendments": 1,
+   "marketing": false,
+   "effective_date": null,
+   "listing_date": null,
+   "priced_date": null,
+   "withdrawn_date": "2026-12-02",
+   "last_activity": "2026-12-02",
+   "prior_attempts": 0,
+   "latest": {
+    "form": "S-1/A",
+    "date": "2026-09-21",
+    "url": "https://www.sec.gov/Archives/edgar/data/2109616/000149315226043424/forms-1a.htm"
+   },
+   "filings": [
+    {
+     "form": "S-1",
+     "date": "2026-08-12",
+     "url": "https://www.sec.gov/Archives/edgar/data/2109616/000149315226037415/forms-1.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-09-21",
+     "url": "https://www.sec.gov/Archives/edgar/data/2109616/000149315226043424/forms-1a.htm"
+    },
+    {
+     "form": "RW",
+     "date": "2026-12-02",
+     "url": "https://www.sec.gov/Archives/edgar/data/2109616/000149315226054992/formrw.htm"
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2109616"
   },
   {
    "cik": 2142855,
@@ -204,58 +617,58 @@
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2160422"
   },
   {
-   "cik": 2020089,
-   "name": "Global Development Engineering Co Ltd",
-   "tickers": [],
-   "exchanges": [],
-   "sic": 1700,
-   "industry": "Construction - Special Trade Contractors",
-   "sector": "Industrials",
-   "kind": "company",
-   "location": "China",
-   "foreign": true,
-   "form": "F-1",
-   "stage": "withdrawn",
-   "stalled": false,
-   "unpriced": false,
-   "first_filed": "2025-09-16",
-   "draft_date": "2024-06-28",
    "amendments": 2,
-   "marketing": false,
+   "cik": 2020089,
+   "draft_date": "2024-06-28",
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2020089",
    "effective_date": null,
-   "listing_date": null,
-   "priced_date": null,
-   "withdrawn_date": "2026-12-01",
-   "last_activity": "2026-12-01",
-   "prior_attempts": 0,
-   "latest": {
-    "form": "F-1/A",
-    "date": "2026-02-02",
-    "url": "https://www.sec.gov/Archives/edgar/data/2020089/000149315226004696/formf-1a.htm"
-   },
+   "exchanges": [],
    "filings": [
     {
-     "form": "F-1",
      "date": "2025-09-16",
+     "form": "F-1",
      "url": "https://www.sec.gov/Archives/edgar/data/2020089/000149315225013679/formf-1.htm"
     },
     {
-     "form": "F-1/A",
      "date": "2025-12-04",
+     "form": "F-1/A",
      "url": "https://www.sec.gov/Archives/edgar/data/2020089/000149315225026130/formf-1a.htm"
     },
     {
-     "form": "F-1/A",
      "date": "2026-02-02",
+     "form": "F-1/A",
      "url": "https://www.sec.gov/Archives/edgar/data/2020089/000149315226004696/formf-1a.htm"
     },
     {
-     "form": "RW",
      "date": "2026-12-01",
+     "form": "RW",
      "url": "https://www.sec.gov/Archives/edgar/data/2020089/000149315226054748/formrw.htm"
     }
    ],
-   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2020089"
+   "first_filed": "2025-09-16",
+   "foreign": true,
+   "form": "F-1",
+   "industry": "Construction - Special Trade Contractors",
+   "kind": "company",
+   "last_activity": "2026-12-01",
+   "latest": {
+    "date": "2026-02-02",
+    "form": "F-1/A",
+    "url": "https://www.sec.gov/Archives/edgar/data/2020089/000149315226004696/formf-1a.htm"
+   },
+   "listing_date": null,
+   "location": "China",
+   "marketing": false,
+   "name": "Global Development Engineering Co Ltd",
+   "priced_date": null,
+   "prior_attempts": 0,
+   "sector": "Industrials",
+   "sic": 1700,
+   "stage": "withdrawn",
+   "stalled": false,
+   "tickers": [],
+   "unpriced": false,
+   "withdrawn_date": "2026-12-01"
   },
   {
    "cik": 2045931,
@@ -6015,7 +6428,7 @@
    "form": "F-1",
    "stage": "effective",
    "stalled": false,
-   "unpriced": false,
+   "unpriced": true,
    "first_filed": "2021-11-01",
    "draft_date": null,
    "amendments": 2,
@@ -6290,106 +6703,6 @@
    "tickers": [],
    "unpriced": false,
    "withdrawn_date": "2026-11-02"
-  },
-  {
-   "cik": 1793497,
-   "name": "VS Trust",
-   "tickers": [
-    "UVIX",
-    "SVIX"
-   ],
-   "exchanges": [
-    "CBOE",
-    "CBOE"
-   ],
-   "sic": 6221,
-   "industry": "Commodity Contracts Brokers & Dealers",
-   "sector": "Finance",
-   "kind": "fund",
-   "location": "FL",
-   "foreign": false,
-   "form": "S-1",
-   "stage": "effective",
-   "stalled": false,
-   "unpriced": true,
-   "first_filed": "2020-08-26",
-   "draft_date": "2019-12-06",
-   "amendments": 7,
-   "marketing": false,
-   "effective_date": "2024-04-29",
-   "listing_date": "2022-03-23",
-   "priced_date": null,
-   "withdrawn_date": null,
-   "last_activity": "2026-10-30",
-   "prior_attempts": 0,
-   "latest": {
-    "form": "S-1/A",
-    "date": "2026-10-30",
-    "url": "https://www.sec.gov/Archives/edgar/data/1793497/000121390026113954/ea0310075-s1a2_vstrust.htm"
-   },
-   "filings": [
-    {
-     "form": "S-1/A",
-     "date": "2022-01-06",
-     "url": "https://www.sec.gov/Archives/edgar/data/1793497/000121390022000961/ea153569-s1a3_vstrust.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2022-01-20",
-     "url": "https://www.sec.gov/Archives/edgar/data/1793497/000121390022002814/fs12021a4_vstrust.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2022-01-27",
-     "url": "https://www.sec.gov/Archives/edgar/data/1793497/000121390023023142/fs12022a5_vstrust.htm"
-    },
-    {
-     "form": "8-A12B",
-     "date": "2022-02-10",
-     "url": "https://www.sec.gov/Archives/edgar/data/1793497/000121390022006276/ea155223-8a12b_vstrust.htm"
-    },
-    {
-     "form": "EFFECT",
-     "date": "2022-02-15",
-     "url": "https://www.sec.gov/Archives/edgar/data/1793497/999999999522000464/xslEFFECTX01/primary_doc.xml"
-    },
-    {
-     "form": "CERT",
-     "date": "2022-03-23",
-     "url": "https://www.sec.gov/Archives/edgar/data/1793497/000141783522000031/8A_Cert_SVIX_UVIX.pdf"
-    },
-    {
-     "form": "EFFECT",
-     "date": "2022-11-01",
-     "url": "https://www.sec.gov/Archives/edgar/data/1793497/999999999522003178/xslEFFECTX01/primary_doc.xml"
-    },
-    {
-     "form": "EFFECT",
-     "date": "2023-04-28",
-     "url": "https://www.sec.gov/Archives/edgar/data/1793497/999999999523001082/xslEFFECTX01/primary_doc.xml"
-    },
-    {
-     "form": "EFFECT",
-     "date": "2024-04-29",
-     "url": "https://www.sec.gov/Archives/edgar/data/1793497/999999999524001162/xslEFFECTX01/primary_doc.xml"
-    },
-    {
-     "form": "S-1",
-     "date": "2026-08-17",
-     "url": "https://www.sec.gov/Archives/edgar/data/1793497/000121390026090839/ea0291255-s1_vstrust.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2026-10-07",
-     "url": "https://www.sec.gov/Archives/edgar/data/1793497/000121390026107622/ea0307918-s1a1_vstrust.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2026-10-30",
-     "url": "https://www.sec.gov/Archives/edgar/data/1793497/000121390026113954/ea0310075-s1a2_vstrust.htm"
-    }
-   ],
-   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=1793497"
   },
   {
    "amendments": 1,
@@ -6880,45 +7193,6 @@
     }
    ],
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=1966126"
-  },
-  {
-   "cik": 2142104,
-   "name": "KAT Construction Services, Inc.",
-   "tickers": [],
-   "exchanges": [],
-   "sic": 3281,
-   "industry": "Cut Stone & Stone Products",
-   "sector": "Industrials",
-   "kind": "company",
-   "location": "TX",
-   "foreign": false,
-   "form": "S-1",
-   "stage": "filed",
-   "stalled": false,
-   "unpriced": false,
-   "first_filed": "2026-10-29",
-   "draft_date": "2026-07-21",
-   "amendments": 0,
-   "marketing": false,
-   "effective_date": null,
-   "listing_date": null,
-   "priced_date": null,
-   "withdrawn_date": null,
-   "last_activity": "2026-10-29",
-   "prior_attempts": 0,
-   "latest": {
-    "form": "S-1",
-    "date": "2026-10-29",
-    "url": "https://www.sec.gov/Archives/edgar/data/2142104/000121390026113816/ea0297900-06.htm"
-   },
-   "filings": [
-    {
-     "form": "S-1",
-     "date": "2026-10-29",
-     "url": "https://www.sec.gov/Archives/edgar/data/2142104/000121390026113816/ea0297900-06.htm"
-    }
-   ],
-   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2142104"
   },
   {
    "cik": 1070965,
@@ -7506,55 +7780,6 @@
    ],
    "unpriced": false,
    "withdrawn_date": "2026-10-26"
-  },
-  {
-   "cik": 2146369,
-   "name": "Londonla Inc.",
-   "tickers": [],
-   "exchanges": [],
-   "sic": 8200,
-   "industry": "Services-Educational Services",
-   "sector": "Consumer and retail",
-   "kind": "company",
-   "location": "WY",
-   "foreign": false,
-   "form": "S-1",
-   "stage": "amended",
-   "stalled": false,
-   "unpriced": false,
-   "first_filed": "2026-07-20",
-   "draft_date": null,
-   "amendments": 2,
-   "marketing": false,
-   "effective_date": null,
-   "listing_date": null,
-   "priced_date": null,
-   "withdrawn_date": null,
-   "last_activity": "2026-10-26",
-   "prior_attempts": 0,
-   "latest": {
-    "form": "S-1/A",
-    "date": "2026-10-26",
-    "url": "https://www.sec.gov/Archives/edgar/data/2146369/000147793226006459/londonla_s1a.htm"
-   },
-   "filings": [
-    {
-     "form": "S-1",
-     "date": "2026-07-20",
-     "url": "https://www.sec.gov/Archives/edgar/data/2146369/000209757026000028/londonla-20260714_s1.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2026-09-28",
-     "url": "https://www.sec.gov/Archives/edgar/data/2146369/000209757026000030/londonla-20260911_s1a1.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2026-10-26",
-     "url": "https://www.sec.gov/Archives/edgar/data/2146369/000147793226006459/londonla_s1a.htm"
-    }
-   ],
-   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2146369"
   },
   {
    "amendments": 3,
@@ -9878,9 +10103,11 @@
    "cik": 1602409,
    "name": "FingerMotion, Inc.",
    "tickers": [
+    "BFLR",
     "FNGR"
    ],
    "exchanges": [
+    "Nasdaq",
     "Nasdaq"
    ],
    "sic": 7372,
@@ -10000,99 +10227,6 @@
    "tickers": [],
    "unpriced": false,
    "withdrawn_date": "2026-10-14"
-  },
-  {
-   "cik": 2033264,
-   "name": "Vertical Data Inc.",
-   "tickers": [
-    "VDTA"
-   ],
-   "exchanges": [
-    "OTC"
-   ],
-   "sic": 8742,
-   "industry": "Services-Management Consulting Services",
-   "sector": "Business services",
-   "kind": "company",
-   "location": "NV",
-   "foreign": false,
-   "form": "S-1",
-   "stage": "effective",
-   "stalled": false,
-   "unpriced": true,
-   "first_filed": "2025-01-10",
-   "draft_date": null,
-   "amendments": 6,
-   "marketing": false,
-   "effective_date": "2026-10-13",
-   "listing_date": null,
-   "priced_date": null,
-   "withdrawn_date": null,
-   "last_activity": "2026-10-13",
-   "prior_attempts": 0,
-   "latest": {
-    "form": "S-1",
-    "date": "2026-10-02",
-    "url": "https://www.sec.gov/Archives/edgar/data/2033264/000149315226045574/forms-1.htm"
-   },
-   "filings": [
-    {
-     "form": "S-1",
-     "date": "2025-01-10",
-     "url": "https://www.sec.gov/Archives/edgar/data/2033264/000149315225001537/forms-1.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2025-03-20",
-     "url": "https://www.sec.gov/Archives/edgar/data/2033264/000149315225011044/forms-1a.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2025-05-02",
-     "url": "https://www.sec.gov/Archives/edgar/data/2033264/000164117225008151/forms-1a.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2025-05-22",
-     "url": "https://www.sec.gov/Archives/edgar/data/2033264/000164117225012114/forms-1a.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2025-06-05",
-     "url": "https://www.sec.gov/Archives/edgar/data/2033264/000164117225013817/forms-1a.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2025-06-18",
-     "url": "https://www.sec.gov/Archives/edgar/data/2033264/000164117225015592/forms-1a.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2025-06-25",
-     "url": "https://www.sec.gov/Archives/edgar/data/2033264/000164117225016517/forms-1a.htm"
-    },
-    {
-     "form": "EFFECT",
-     "date": "2025-07-09",
-     "url": "https://www.sec.gov/Archives/edgar/data/2033264/999999999525002200/xslEFFECTX01/primary_doc.xml"
-    },
-    {
-     "form": "EFFECT",
-     "date": "2026-06-11",
-     "url": "https://www.sec.gov/Archives/edgar/data/2033264/999999999526001956/xslEFFECTX01/primary_doc.xml"
-    },
-    {
-     "form": "S-1",
-     "date": "2026-10-02",
-     "url": "https://www.sec.gov/Archives/edgar/data/2033264/000149315226045574/forms-1.htm"
-    },
-    {
-     "form": "EFFECT",
-     "date": "2026-10-13",
-     "url": "https://www.sec.gov/Archives/edgar/data/2033264/999999999526003232/xslEFFECTX01/primary_doc.xml"
-    }
-   ],
-   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2033264"
   },
   {
    "cik": 2130219,
@@ -14063,54 +14197,6 @@
    ],
    "unpriced": false,
    "withdrawn_date": null
-  },
-  {
-   "cik": 2109616,
-   "name": "Fast Finance Pay Corp.",
-   "tickers": [
-    "FFPP"
-   ],
-   "exchanges": [
-    "OTC"
-   ],
-   "sic": 7389,
-   "industry": "Services-Business Services, NEC",
-   "sector": "Business services",
-   "kind": "company",
-   "location": "NY",
-   "foreign": false,
-   "form": "S-1",
-   "stage": "amended",
-   "stalled": false,
-   "unpriced": false,
-   "first_filed": "2026-08-12",
-   "draft_date": "2026-02-09",
-   "amendments": 1,
-   "marketing": false,
-   "effective_date": null,
-   "listing_date": null,
-   "priced_date": null,
-   "withdrawn_date": null,
-   "last_activity": "2026-09-21",
-   "prior_attempts": 0,
-   "latest": {
-    "form": "S-1/A",
-    "date": "2026-09-21",
-    "url": "https://www.sec.gov/Archives/edgar/data/2109616/000149315226043424/forms-1a.htm"
-   },
-   "filings": [
-    {
-     "form": "S-1",
-     "date": "2026-08-12",
-     "url": "https://www.sec.gov/Archives/edgar/data/2109616/000149315226037415/forms-1.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2026-09-21",
-     "url": "https://www.sec.gov/Archives/edgar/data/2109616/000149315226043424/forms-1a.htm"
-    }
-   ],
-   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2109616"
   },
   {
    "cik": 2018836,
@@ -53697,50 +53783,6 @@
     }
    ],
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=1652958"
-  },
-  {
-   "cik": 2085024,
-   "name": "One Universe Acquisition Corp",
-   "tickers": [],
-   "exchanges": [],
-   "sic": 6770,
-   "industry": "Blank Checks",
-   "sector": "Finance",
-   "kind": "spac",
-   "location": "Cayman Islands",
-   "foreign": true,
-   "form": "S-1",
-   "stage": "amended",
-   "stalled": true,
-   "unpriced": false,
-   "first_filed": "2025-12-16",
-   "draft_date": "2025-09-09",
-   "amendments": 1,
-   "marketing": false,
-   "effective_date": null,
-   "listing_date": null,
-   "priced_date": null,
-   "withdrawn_date": null,
-   "last_activity": "2026-01-05",
-   "prior_attempts": 0,
-   "latest": {
-    "form": "S-1/A",
-    "date": "2026-01-05",
-    "url": "https://www.sec.gov/Archives/edgar/data/2085024/000121390026000534/ea0255482-04.htm"
-   },
-   "filings": [
-    {
-     "form": "S-1",
-     "date": "2025-12-16",
-     "url": "https://www.sec.gov/Archives/edgar/data/2085024/000121390025121827/ea0255482-02.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2026-01-05",
-     "url": "https://www.sec.gov/Archives/edgar/data/2085024/000121390026000534/ea0255482-04.htm"
-    }
-   ],
-   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2085024"
   },
   {
    "cik": 2011627,

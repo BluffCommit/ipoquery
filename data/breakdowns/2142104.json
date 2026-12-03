@@ -1,21 +1,22 @@
 {
  "cik": 2142104,
  "method": "auto",
- "loaded": "2026-11-18",
- "basis": "S-1 filed Oct 29, 2026",
- "doc": "https://www.sec.gov/Archives/edgar/data/2142104/000121390026113816/ea0297900-06.htm",
- "doc_date": "2026-10-29",
+ "loaded": "2026-12-03",
+ "basis": "S-1 amendment filed Dec 2, 2026",
+ "doc": "https://www.sec.gov/Archives/edgar/data/2142104/000121390026125682/ea0297900-07.htm",
+ "doc_date": "2026-12-02",
  "offer": {
   "low": 5.0,
   "high": 7.0,
   "holder_shares": 0,
-  "company_shares": 3333334
+  "company_shares": 3000000,
+  "shares_after": 8141250
  },
  "exchange": "NYSE American",
  "checks": [
   {
    "item": "Price range",
-   "how": "the midpoint used elsewhere in the filing matches the range on the cover"
+   "how": "stated more than once in the filing, always the same"
   },
   {
    "item": "No existing holder is selling",
@@ -24,6 +25,10 @@
   {
    "item": "Shares sold by the company",
    "how": "stated on the cover and again in the offering summary"
+  },
+  {
+   "item": "Shares outstanding after the offering",
+   "how": "the filing's own total; larger than the number sold"
   },
   {
    "item": "Revenue and results",
@@ -38,12 +43,13 @@
  ],
  "hidden": [
   {
-   "item": "Company value and the share that trades",
-   "why": "the shares outstanding after the offering do not fit with the number sold"
+   "item": "Other large holders",
+   "why": "the ownership table splits holdings between share classes, and they are not added up here",
+   "by": "model"
   },
   {
    "item": "What earlier rounds paid",
-   "why": "the readers found no table of preferred stock prices",
+   "why": "the readers found no prices for the company's preferred stock",
    "by": "model"
   }
  ],
@@ -63,70 +69,44 @@
    }
   ],
   "ytd": {
-   "label": "Jan to Jun 2026",
-   "revenue": 6.414,
-   "operating": 0.386,
-   "prior_label": "Jan to Jun 2025",
-   "prior_revenue": 9.96,
-   "prior_operating": 1.449
+   "label": "Jan to Sep 2026",
+   "revenue": 9.759,
+   "operating": 0.515,
+   "prior_label": "Jan to Sep 2025",
+   "prior_revenue": 13.36,
+   "prior_operating": 1.47
   },
   "facts": [
    {
-    "value": 0.572,
-    "label": "cash on Jun 30, 2026"
+    "value": 0.962,
+    "label": "cash on Sep 30, 2026"
    },
    {
-    "value": -0.086,
-    "label": "net result, Jan to Jun 2026",
+    "value": -0.254,
+    "label": "net result, Jan to Sep 2026",
     "signed": true
    }
   ],
   "by": "model"
  },
- "others": [
-  {
-   "name": "Robert Finley",
-   "role": "Chairman, chief executive",
-   "before": 2250000,
-   "sold": 0
-  },
-  {
-   "name": "Apex Prime Capital, LLC",
-   "role": "Large holder linked to Robert Finley",
-   "before": 1830000,
-   "sold": 0
-  },
-  {
-   "name": "JLG26 Trust",
-   "role": "Holder of more than 5%",
-   "before": 1404400,
-   "sold": 0
-  },
-  {
-   "name": "M.C. Jones Revocable Trust",
-   "role": "Holder of more than 5%",
-   "before": 641250,
-   "sold": 0
-  }
- ],
  "lockup": {
-  "summary": "Directors, officers and certain holders cannot sell shares for 180 days after the offering closes without the lead underwriter's consent. The company also agrees not to issue new stock in that time.",
+  "summary": "Directors, officers and holders of more than 5% cannot sell shares for 180 days after the offering closes. The lead underwriter can release shares sooner.",
   "days": 180
  },
- "what": "It cuts, makes and installs stone countertops and surfaces for builders and homeowners in the Dallas-Fort Worth area.",
+ "what": "It makes and installs stone countertops and surfaces for builders and remodelers in the Dallas-Fort Worth area.",
  "short": "KAT Construction",
- "proceeds": "It plans to spend about $10,000,000 of the $17,750,000 net proceeds buying smaller stone fabricators, none of which it has yet identified. The rest goes to working capital, marketing, repaying a credit line and equipment.",
+ "proceeds": "It plans to spend $7,125,000 of the money on buying other stone fabricators. The rest is for working capital, marketing, repaying a credit line and equipment.",
  "risks": [
-  "Demand for its work depends on the construction and remodeling industries, which rise and fall with the economy.",
-  "It competes with many stone fabricators, including small local shops that may charge less.",
+  "Demand for its work rises and falls with the construction and remodeling industries, which weaken when the economy slows.",
+  "The stone fabrication industry is crowded and split among many players, and smaller rivals may charge less.",
   "Lasting effects of COVID-19 or future health crises could disrupt construction, supply chains and its business.",
-  "It may struggle to hire and keep skilled workers, which could raise costs and delay projects.",
+  "It may struggle to find and keep skilled workers, which could raise costs, delay projects and limit growth.",
   "Most of its revenue comes from the Dallas-Fort Worth area, so a local downturn or severe weather could hurt it badly."
  ],
  "risks_note": "The first 5 risk factors, summarised by AI.",
  "model": {
   "key": [
-   "https://www.sec.gov/Archives/edgar/data/2142104/000121390026113816/ea0297900-06.htm",
+   "https://www.sec.gov/Archives/edgar/data/2142104/000121390026125682/ea0297900-07.htm",
    [
     3,
     1
@@ -136,6 +116,6 @@
    "claude-sonnet-5-5",
    "claude-haiku-5-5"
   ],
-  "read": "2026-11-18"
+  "read": "2026-12-03"
  }
 }

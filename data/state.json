@@ -2185,6 +2185,7 @@
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=1602409",
    "effective_date": "2026-10-14",
    "exchanges": [
+    "Nasdaq",
     "Nasdaq"
    ],
    "filings": [
@@ -2241,6 +2242,7 @@
    "stage": "effective",
    "stalled": false,
    "tickers": [
+    "BFLR",
     "FNGR"
    ],
    "unpriced": true,
@@ -6142,7 +6144,7 @@
    "withdrawn_date": null
   },
   "1793497": {
-   "amendments": 7,
+   "amendments": 8,
    "cik": 1793497,
    "draft_date": "2019-12-06",
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=1793497",
@@ -6152,11 +6154,6 @@
     "CBOE"
    ],
    "filings": [
-    {
-     "date": "2022-01-06",
-     "form": "S-1/A",
-     "url": "https://www.sec.gov/Archives/edgar/data/1793497/000121390022000961/ea153569-s1a3_vstrust.htm"
-    },
     {
      "date": "2022-01-20",
      "form": "S-1/A",
@@ -6211,6 +6208,11 @@
      "date": "2026-10-30",
      "form": "S-1/A",
      "url": "https://www.sec.gov/Archives/edgar/data/1793497/000121390026113954/ea0310075-s1a2_vstrust.htm"
+    },
+    {
+     "date": "2026-12-02",
+     "form": "S-1/A",
+     "url": "https://www.sec.gov/Archives/edgar/data/1793497/000121390026126104/ea0313645-s1a3_vstrust.htm"
     }
    ],
    "first_filed": "2020-08-26",
@@ -6218,11 +6220,11 @@
    "form": "S-1",
    "industry": "Commodity Contracts Brokers & Dealers",
    "kind": "fund",
-   "last_activity": "2026-10-30",
+   "last_activity": "2026-12-02",
    "latest": {
-    "date": "2026-10-30",
+    "date": "2026-12-02",
     "form": "S-1/A",
-    "url": "https://www.sec.gov/Archives/edgar/data/1793497/000121390026113954/ea0310075-s1a2_vstrust.htm"
+    "url": "https://www.sec.gov/Archives/edgar/data/1793497/000121390026126104/ea0313645-s1a3_vstrust.htm"
    },
    "listing_date": "2022-03-23",
    "location": "FL",
@@ -8473,7 +8475,7 @@
    "tickers": [
     "WBX"
    ],
-   "unpriced": false,
+   "unpriced": true,
    "withdrawn_date": null
   },
   "1871890": {
@@ -16383,6 +16385,11 @@
      "date": "2026-10-13",
      "form": "EFFECT",
      "url": "https://www.sec.gov/Archives/edgar/data/2033264/999999999526003232/xslEFFECTX01/primary_doc.xml"
+    },
+    {
+     "date": "2026-12-02",
+     "form": "S-1",
+     "url": "https://www.sec.gov/Archives/edgar/data/2033264/000149315226054904/forms-1.htm"
     }
    ],
    "first_filed": "2025-01-10",
@@ -16390,11 +16397,11 @@
    "form": "S-1",
    "industry": "Services-Management Consulting Services",
    "kind": "company",
-   "last_activity": "2026-10-13",
+   "last_activity": "2026-12-02",
    "latest": {
-    "date": "2026-10-02",
+    "date": "2026-12-02",
     "form": "S-1",
-    "url": "https://www.sec.gov/Archives/edgar/data/2033264/000149315226045574/forms-1.htm"
+    "url": "https://www.sec.gov/Archives/edgar/data/2033264/000149315226054904/forms-1.htm"
    },
    "listing_date": null,
    "location": "NV",
@@ -30810,6 +30817,11 @@
      "date": "2026-01-05",
      "form": "S-1/A",
      "url": "https://www.sec.gov/Archives/edgar/data/2085024/000121390026000534/ea0255482-04.htm"
+    },
+    {
+     "date": "2026-12-02",
+     "form": "RW",
+     "url": "https://www.sec.gov/Archives/edgar/data/2085024/000121390026126061/ea0314337-rw_oneuni.htm"
     }
    ],
    "first_filed": "2025-12-16",
@@ -30817,7 +30829,7 @@
    "form": "S-1",
    "industry": "Blank Checks",
    "kind": "spac",
-   "last_activity": "2026-01-05",
+   "last_activity": "2026-12-02",
    "latest": {
     "date": "2026-01-05",
     "form": "S-1/A",
@@ -30831,11 +30843,11 @@
    "prior_attempts": 0,
    "sector": "Finance",
    "sic": 6770,
-   "stage": "amended",
-   "stalled": true,
+   "stage": "withdrawn",
+   "stalled": false,
    "tickers": [],
    "unpriced": false,
-   "withdrawn_date": null
+   "withdrawn_date": "2026-12-02"
   },
   "2085177": {
    "amendments": 1,
@@ -44948,6 +44960,11 @@
      "date": "2026-09-21",
      "form": "S-1/A",
      "url": "https://www.sec.gov/Archives/edgar/data/2109616/000149315226043424/forms-1a.htm"
+    },
+    {
+     "date": "2026-12-02",
+     "form": "RW",
+     "url": "https://www.sec.gov/Archives/edgar/data/2109616/000149315226054992/formrw.htm"
     }
    ],
    "first_filed": "2026-08-12",
@@ -44955,7 +44972,7 @@
    "form": "S-1",
    "industry": "Services-Business Services, NEC",
    "kind": "company",
-   "last_activity": "2026-09-21",
+   "last_activity": "2026-12-02",
    "latest": {
     "date": "2026-09-21",
     "form": "S-1/A",
@@ -44969,13 +44986,13 @@
    "prior_attempts": 0,
    "sector": "Business services",
    "sic": 7389,
-   "stage": "amended",
+   "stage": "withdrawn",
    "stalled": false,
    "tickers": [
     "FFPP"
    ],
    "unpriced": false,
-   "withdrawn_date": null
+   "withdrawn_date": "2026-12-02"
   },
   "2109686": {
    "amendments": 1,
@@ -52977,7 +52994,7 @@
    "cik": 2137779,
    "draft_date": null,
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2137779",
-   "effective_date": null,
+   "effective_date": "2026-12-01",
    "exchanges": [],
    "filings": [
     {
@@ -52994,6 +53011,16 @@
      "date": "2026-12-01",
      "form": "CERT",
      "url": "https://www.sec.gov/Archives/edgar/data/2137779/000135445726001123/8A_Cert_RACV_2137779.pdf"
+    },
+    {
+     "date": "2026-12-01",
+     "form": "EFFECT",
+     "url": "https://www.sec.gov/Archives/edgar/data/2137779/999999999526003670/xslEFFECTX01/primary_doc.xml"
+    },
+    {
+     "date": "2026-12-02",
+     "form": "424B4",
+     "url": "https://www.sec.gov/Archives/edgar/data/2137779/000119312526485374/d154414d424b4.htm"
     }
    ],
    "first_filed": "2026-11-09",
@@ -53001,21 +53028,21 @@
    "form": "S-1",
    "industry": "Blank Checks",
    "kind": "spac",
-   "last_activity": "2026-12-01",
+   "last_activity": "2026-12-02",
    "latest": {
-    "date": "2026-11-09",
-    "form": "S-1",
-    "url": "https://www.sec.gov/Archives/edgar/data/2137779/000119312526452284/d154414ds1.htm"
+    "date": "2026-12-02",
+    "form": "424B4",
+    "url": "https://www.sec.gov/Archives/edgar/data/2137779/000119312526485374/d154414d424b4.htm"
    },
    "listing_date": "2026-12-01",
    "location": "NY",
    "marketing": false,
    "name": "Research Alliance Corp V",
-   "priced_date": null,
+   "priced_date": "2026-12-02",
    "prior_attempts": 0,
    "sector": "Finance",
    "sic": 6770,
-   "stage": "filed",
+   "stage": "priced",
    "stalled": false,
    "tickers": [],
    "unpriced": false,
@@ -54025,7 +54052,7 @@
    "withdrawn_date": null
   },
   "2142104": {
-   "amendments": 0,
+   "amendments": 1,
    "cik": 2142104,
    "draft_date": "2026-07-21",
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2142104",
@@ -54036,6 +54063,16 @@
      "date": "2026-10-29",
      "form": "S-1",
      "url": "https://www.sec.gov/Archives/edgar/data/2142104/000121390026113816/ea0297900-06.htm"
+    },
+    {
+     "date": "2026-12-02",
+     "form": "S-1/A",
+     "url": "https://www.sec.gov/Archives/edgar/data/2142104/000121390026125682/ea0297900-07.htm"
+    },
+    {
+     "date": "2026-12-02",
+     "form": "FWP",
+     "url": "https://www.sec.gov/Archives/edgar/data/2142104/000121390026126097/ea0313997-fwp_kat.htm"
     }
    ],
    "first_filed": "2026-10-29",
@@ -54043,21 +54080,21 @@
    "form": "S-1",
    "industry": "Cut Stone & Stone Products",
    "kind": "company",
-   "last_activity": "2026-10-29",
+   "last_activity": "2026-12-02",
    "latest": {
-    "date": "2026-10-29",
-    "form": "S-1",
-    "url": "https://www.sec.gov/Archives/edgar/data/2142104/000121390026113816/ea0297900-06.htm"
+    "date": "2026-12-02",
+    "form": "S-1/A",
+    "url": "https://www.sec.gov/Archives/edgar/data/2142104/000121390026125682/ea0297900-07.htm"
    },
    "listing_date": null,
    "location": "TX",
-   "marketing": false,
+   "marketing": true,
    "name": "KAT Construction Services, Inc.",
    "priced_date": null,
    "prior_attempts": 0,
    "sector": "Industrials",
    "sic": 3281,
-   "stage": "filed",
+   "stage": "amended",
    "stalled": false,
    "tickers": [],
    "unpriced": false,
@@ -54973,7 +55010,7 @@
    "withdrawn_date": null
   },
   "2146369": {
-   "amendments": 2,
+   "amendments": 3,
    "cik": 2146369,
    "draft_date": null,
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2146369",
@@ -54994,6 +55031,11 @@
      "date": "2026-10-26",
      "form": "S-1/A",
      "url": "https://www.sec.gov/Archives/edgar/data/2146369/000147793226006459/londonla_s1a.htm"
+    },
+    {
+     "date": "2026-12-02",
+     "form": "S-1/A",
+     "url": "https://www.sec.gov/Archives/edgar/data/2146369/000147793226007372/londonla_s1a.htm"
     }
    ],
    "first_filed": "2026-07-20",
@@ -55001,11 +55043,11 @@
    "form": "S-1",
    "industry": "Services-Educational Services",
    "kind": "company",
-   "last_activity": "2026-10-26",
+   "last_activity": "2026-12-02",
    "latest": {
-    "date": "2026-10-26",
+    "date": "2026-12-02",
     "form": "S-1/A",
-    "url": "https://www.sec.gov/Archives/edgar/data/2146369/000147793226006459/londonla_s1a.htm"
+    "url": "https://www.sec.gov/Archives/edgar/data/2146369/000147793226007372/londonla_s1a.htm"
    },
    "listing_date": null,
    "location": "WY",
@@ -57287,7 +57329,7 @@
    "withdrawn_date": "2026-09-16"
   }
  },
- "index_day": "2026-12-02",
+ "index_day": "2026-12-03",
  "quarters_done": [
   "2025Q4",
   "2026Q1",

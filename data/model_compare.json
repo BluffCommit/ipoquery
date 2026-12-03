@@ -7764,7 +7764,7 @@
    }
   }
  ],
- "spent_usd": 13.4975,
+ "spent_usd": 13.5759,
  "later": [
   {
    "cik": 2133022,
@@ -8514,6 +8514,27 @@
    "readers_differ": [
     "lock-up days: 180 / None"
    ],
+   "sections_not_found": [
+    "preferred"
+   ],
+   "preferred_starts": ""
+  },
+  {
+   "cik": 2142104,
+   "name": "KAT Construction Services, Inc.",
+   "cost_usd": {
+    "claude-sonnet-5-5": 0.07411,
+    "claude-haiku-5-5": 0.00427
+   },
+   "kept": [
+    "Revenue and results",
+    "Lock-up length"
+   ],
+   "left_out": {
+    "Other large holders": "the ownership table splits holdings between share classes, and they are not added up here",
+    "What earlier rounds paid": "the readers found no prices for the company's preferred stock"
+   },
+   "readers_differ": [],
    "sections_not_found": [
     "preferred"
    ],

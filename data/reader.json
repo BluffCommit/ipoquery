@@ -1899,19 +1899,19 @@
    ]
   },
   "2142104": {
-   "form": "S-1",
-   "date": "2026-10-29",
-   "url": "https://www.sec.gov/Archives/edgar/data/2142104/000121390026113816/ea0297900-06.htm",
-   "read": "2026-11-18",
+   "form": "S-1/A",
+   "date": "2026-12-02",
+   "url": "https://www.sec.gov/Archives/edgar/data/2142104/000121390026125682/ea0297900-07.htm",
+   "read": "2026-12-03",
    "result": "read",
    "found": {
     "low": 5.0,
     "high": 7.0,
     "holder_shares": 0,
-    "company_shares": 3333334
+    "company_shares": 3000000,
+    "shares_after": 8141250
    },
    "left_out": [
-    "the shares outstanding after the offering do not fit with the number sold",
     "the financial statements are printed in the filing but not tagged, and the printed ones have not been read yet"
    ],
    "notes": [
@@ -1941,9 +1941,9 @@
   },
   "2146369": {
    "form": "S-1/A",
-   "date": "2026-10-26",
-   "url": "https://www.sec.gov/Archives/edgar/data/2146369/000147793226006459/londonla_s1a.htm",
-   "read": "2026-11-18",
+   "date": "2026-12-02",
+   "url": "https://www.sec.gov/Archives/edgar/data/2146369/000147793226007372/londonla_s1a.htm",
+   "read": "2026-12-03",
    "result": "not confirmed",
    "notes": [
     "no price range in this filing yet"
