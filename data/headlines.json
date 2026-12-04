@@ -225,10 +225,9 @@
    "items": []
   },
   "2070577": {
-   "checked": "",
+   "checked": "2026-12-04T22:38",
    "name": "Option Therapeutics",
-   "items": [],
-   "problem": "HTTPError: HTTP Error 429: Too Many Requests"
+   "items": []
   },
   "2070087": {
    "checked": "2026-11-27T23:36",

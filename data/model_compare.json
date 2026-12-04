@@ -7764,7 +7764,7 @@
    }
   }
  ],
- "spent_usd": 13.5759,
+ "spent_usd": 13.6571,
  "later": [
   {
    "cik": 2133022,
@@ -8535,6 +8535,29 @@
     "What earlier rounds paid": "the readers found no prices for the company's preferred stock"
    },
    "readers_differ": [],
+   "sections_not_found": [
+    "preferred"
+   ],
+   "preferred_starts": ""
+  },
+  {
+   "cik": 2136246,
+   "name": "BEHNEH Ltd",
+   "cost_usd": {
+    "claude-sonnet-5-5": 0.07721,
+    "claude-haiku-5-5": 0.00399
+   },
+   "kept": [
+    "Lock-up length"
+   ],
+   "left_out": {
+    "Revenue, results and cash": "the two AI readers gave different figures",
+    "What earlier rounds paid": "the readers found no prices for the company's preferred stock"
+   },
+   "readers_differ": [
+    "net 2024-10-31: -96652 / None",
+    "net 2025-10-31: 846195 / None"
+   ],
    "sections_not_found": [
     "preferred"
    ],

@@ -4684,6 +4684,11 @@
      "date": "2026-10-02",
      "form": "EFFECT",
      "url": "https://www.sec.gov/Archives/edgar/data/1734750/999999999526003145/xslEFFECTX01/primary_doc.xml"
+    },
+    {
+     "date": "2026-12-04",
+     "form": "RW",
+     "url": "https://www.sec.gov/Archives/edgar/data/1734750/000121390026126918/ea0314606-rw_corvex.htm"
     }
    ],
    "first_filed": "2026-07-10",
@@ -4691,7 +4696,7 @@
    "form": "S-1",
    "industry": "Services-Computer Processing & Data Preparation",
    "kind": "company",
-   "last_activity": "2026-10-02",
+   "last_activity": "2026-12-04",
    "latest": {
     "date": "2026-07-10",
     "form": "S-1",
@@ -4705,13 +4710,13 @@
    "prior_attempts": 1,
    "sector": "Software and internet",
    "sic": 7374,
-   "stage": "effective",
+   "stage": "withdrawn",
    "stalled": false,
    "tickers": [
     "MOVE"
    ],
-   "unpriced": true,
-   "withdrawn_date": null
+   "unpriced": false,
+   "withdrawn_date": "2026-12-04"
   },
   "1736734": {
    "amendments": 1,
@@ -20081,6 +20086,11 @@
      "date": "2026-02-13",
      "form": "F-1",
      "url": "https://www.sec.gov/Archives/edgar/data/2054947/000121390026015797/ea0274704-01.htm"
+    },
+    {
+     "date": "2026-12-04",
+     "form": "RW",
+     "url": "https://www.sec.gov/Archives/edgar/data/2054947/000121390026126768/ea0314556-rw_candk.htm"
     }
    ],
    "first_filed": "2026-02-13",
@@ -20088,7 +20098,7 @@
    "form": "F-1",
    "industry": "Jewelry, Precious Metal",
    "kind": "company",
-   "last_activity": "2026-02-13",
+   "last_activity": "2026-12-04",
    "latest": {
     "date": "2026-02-13",
     "form": "F-1",
@@ -20102,11 +20112,11 @@
    "prior_attempts": 1,
    "sector": "Industrials",
    "sic": 3911,
-   "stage": "filed",
-   "stalled": true,
+   "stage": "withdrawn",
+   "stalled": false,
    "tickers": [],
    "unpriced": false,
-   "withdrawn_date": null
+   "withdrawn_date": "2026-12-04"
   },
   "2054964": {
    "amendments": 6,
@@ -44525,7 +44535,7 @@
    "withdrawn_date": null
   },
   "2107904": {
-   "amendments": 0,
+   "amendments": 1,
    "cik": 2107904,
    "draft_date": "2026-08-10",
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2107904",
@@ -44536,6 +44546,11 @@
      "date": "2026-11-23",
      "form": "S-1",
      "url": "https://www.sec.gov/Archives/edgar/data/2107904/000162828026075512/libertystream-sx1.htm"
+    },
+    {
+     "date": "2026-12-04",
+     "form": "S-1/A",
+     "url": "https://www.sec.gov/Archives/edgar/data/2107904/000162828026077370/libertystream-sx1a1.htm"
     }
    ],
    "first_filed": "2026-11-23",
@@ -44543,11 +44558,11 @@
    "form": "S-1",
    "industry": "Industrial Inorganic Chemicals",
    "kind": "company",
-   "last_activity": "2026-11-23",
+   "last_activity": "2026-12-04",
    "latest": {
-    "date": "2026-11-23",
-    "form": "S-1",
-    "url": "https://www.sec.gov/Archives/edgar/data/2107904/000162828026075512/libertystream-sx1.htm"
+    "date": "2026-12-04",
+    "form": "S-1/A",
+    "url": "https://www.sec.gov/Archives/edgar/data/2107904/000162828026077370/libertystream-sx1a1.htm"
    },
    "listing_date": null,
    "location": "TX",
@@ -44557,9 +44572,11 @@
    "prior_attempts": 0,
    "sector": "Industrials",
    "sic": 2810,
-   "stage": "filed",
+   "stage": "amended",
    "stalled": false,
-   "tickers": [],
+   "tickers": [
+    "LSTM"
+   ],
    "unpriced": false,
    "withdrawn_date": null
   },
@@ -52461,7 +52478,7 @@
    "withdrawn_date": null
   },
   "2136246": {
-   "amendments": 0,
+   "amendments": 1,
    "cik": 2136246,
    "draft_date": "2026-06-01",
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2136246",
@@ -52472,6 +52489,11 @@
      "date": "2026-11-06",
      "form": "F-1",
      "url": "https://www.sec.gov/Archives/edgar/data/2136246/000121390026116798/ea0290215-08.htm"
+    },
+    {
+     "date": "2026-12-04",
+     "form": "F-1/A",
+     "url": "https://www.sec.gov/Archives/edgar/data/2136246/000121390026126787/ea0290215-09.htm"
     }
    ],
    "first_filed": "2026-11-06",
@@ -52479,11 +52501,11 @@
    "form": "F-1",
    "industry": "Services-Business Services, NEC",
    "kind": "company",
-   "last_activity": "2026-11-06",
+   "last_activity": "2026-12-04",
    "latest": {
-    "date": "2026-11-06",
-    "form": "F-1",
-    "url": "https://www.sec.gov/Archives/edgar/data/2136246/000121390026116798/ea0290215-08.htm"
+    "date": "2026-12-04",
+    "form": "F-1/A",
+    "url": "https://www.sec.gov/Archives/edgar/data/2136246/000121390026126787/ea0290215-09.htm"
    },
    "listing_date": null,
    "location": "Singapore",
@@ -52493,9 +52515,11 @@
    "prior_attempts": 0,
    "sector": "Business services",
    "sic": 7389,
-   "stage": "filed",
+   "stage": "amended",
    "stalled": false,
-   "tickers": [],
+   "tickers": [
+    "BENE"
+   ],
    "unpriced": false,
    "withdrawn_date": null
   },

@@ -2,13 +2,59 @@
  "source": "SEC EDGAR",
  "data_changed": "2026-12-04",
  "counts": {
+  "amended": 223,
   "priced": 310,
-  "effective": 164,
-  "withdrawn": 53,
-  "amended": 221,
-  "filed": 131
+  "withdrawn": 55,
+  "effective": 163,
+  "filed": 128
  },
  "ipos": [
+  {
+   "cik": 2107904,
+   "name": "LIBERTYSTREAM INFRASTRUCTURE PARTNERS INC.",
+   "tickers": [
+    "LSTM"
+   ],
+   "exchanges": [],
+   "sic": 2810,
+   "industry": "Industrial Inorganic Chemicals",
+   "sector": "Industrials",
+   "kind": "company",
+   "location": "TX",
+   "foreign": false,
+   "form": "S-1",
+   "stage": "amended",
+   "stalled": false,
+   "unpriced": false,
+   "first_filed": "2026-11-23",
+   "draft_date": "2026-08-10",
+   "amendments": 1,
+   "marketing": false,
+   "effective_date": null,
+   "listing_date": null,
+   "priced_date": null,
+   "withdrawn_date": null,
+   "last_activity": "2026-12-04",
+   "prior_attempts": 0,
+   "latest": {
+    "form": "S-1/A",
+    "date": "2026-12-04",
+    "url": "https://www.sec.gov/Archives/edgar/data/2107904/000162828026077370/libertystream-sx1a1.htm"
+   },
+   "filings": [
+    {
+     "form": "S-1",
+     "date": "2026-11-23",
+     "url": "https://www.sec.gov/Archives/edgar/data/2107904/000162828026075512/libertystream-sx1.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-12-04",
+     "url": "https://www.sec.gov/Archives/edgar/data/2107904/000162828026077370/libertystream-sx1a1.htm"
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2107904"
+  },
   {
    "cik": 2133939,
    "name": "Football Manager SPAC Inc.",
@@ -79,6 +125,159 @@
     }
    ],
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2133939"
+  },
+  {
+   "cik": 1734750,
+   "name": "Corvex, Inc.",
+   "tickers": [
+    "MOVE"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": 7374,
+   "industry": "Services-Computer Processing & Data Preparation",
+   "sector": "Software and internet",
+   "kind": "company",
+   "location": "VA",
+   "foreign": false,
+   "form": "S-1",
+   "stage": "withdrawn",
+   "stalled": false,
+   "unpriced": false,
+   "first_filed": "2026-07-10",
+   "draft_date": "2020-06-30",
+   "amendments": 0,
+   "marketing": false,
+   "effective_date": "2026-10-02",
+   "listing_date": null,
+   "priced_date": null,
+   "withdrawn_date": "2026-12-04",
+   "last_activity": "2026-12-04",
+   "prior_attempts": 1,
+   "latest": {
+    "form": "S-1",
+    "date": "2026-07-10",
+    "url": "https://www.sec.gov/Archives/edgar/data/1734750/000121390026077253/ea0297058-s1_corvex.htm"
+   },
+   "filings": [
+    {
+     "form": "S-1",
+     "date": "2026-07-10",
+     "url": "https://www.sec.gov/Archives/edgar/data/1734750/000121390026077253/ea0297058-s1_corvex.htm"
+    },
+    {
+     "form": "EFFECT",
+     "date": "2026-07-22",
+     "url": "https://www.sec.gov/Archives/edgar/data/1734750/999999999526002395/xslEFFECTX01/primary_doc.xml"
+    },
+    {
+     "form": "EFFECT",
+     "date": "2026-09-16",
+     "url": "https://www.sec.gov/Archives/edgar/data/1734750/999999999526002982/xslEFFECTX01/primary_doc.xml"
+    },
+    {
+     "form": "EFFECT",
+     "date": "2026-10-02",
+     "url": "https://www.sec.gov/Archives/edgar/data/1734750/999999999526003145/xslEFFECTX01/primary_doc.xml"
+    },
+    {
+     "form": "RW",
+     "date": "2026-12-04",
+     "url": "https://www.sec.gov/Archives/edgar/data/1734750/000121390026126918/ea0314606-rw_corvex.htm"
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=1734750"
+  },
+  {
+   "cik": 2054947,
+   "name": "C&K Group Ltd",
+   "tickers": [],
+   "exchanges": [],
+   "sic": 3911,
+   "industry": "Jewelry, Precious Metal",
+   "sector": "Industrials",
+   "kind": "company",
+   "location": "Hong Kong",
+   "foreign": true,
+   "form": "F-1",
+   "stage": "withdrawn",
+   "stalled": false,
+   "unpriced": false,
+   "first_filed": "2026-02-13",
+   "draft_date": "2025-04-29",
+   "amendments": 0,
+   "marketing": false,
+   "effective_date": null,
+   "listing_date": null,
+   "priced_date": null,
+   "withdrawn_date": "2026-12-04",
+   "last_activity": "2026-12-04",
+   "prior_attempts": 1,
+   "latest": {
+    "form": "F-1",
+    "date": "2026-02-13",
+    "url": "https://www.sec.gov/Archives/edgar/data/2054947/000121390026015797/ea0274704-01.htm"
+   },
+   "filings": [
+    {
+     "form": "F-1",
+     "date": "2026-02-13",
+     "url": "https://www.sec.gov/Archives/edgar/data/2054947/000121390026015797/ea0274704-01.htm"
+    },
+    {
+     "form": "RW",
+     "date": "2026-12-04",
+     "url": "https://www.sec.gov/Archives/edgar/data/2054947/000121390026126768/ea0314556-rw_candk.htm"
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2054947"
+  },
+  {
+   "cik": 2136246,
+   "name": "BEHNEH Ltd",
+   "tickers": [
+    "BENE"
+   ],
+   "exchanges": [],
+   "sic": 7389,
+   "industry": "Services-Business Services, NEC",
+   "sector": "Business services",
+   "kind": "company",
+   "location": "Singapore",
+   "foreign": true,
+   "form": "F-1",
+   "stage": "amended",
+   "stalled": false,
+   "unpriced": false,
+   "first_filed": "2026-11-06",
+   "draft_date": "2026-06-01",
+   "amendments": 1,
+   "marketing": false,
+   "effective_date": null,
+   "listing_date": null,
+   "priced_date": null,
+   "withdrawn_date": null,
+   "last_activity": "2026-12-04",
+   "prior_attempts": 0,
+   "latest": {
+    "form": "F-1/A",
+    "date": "2026-12-04",
+    "url": "https://www.sec.gov/Archives/edgar/data/2136246/000121390026126787/ea0290215-09.htm"
+   },
+   "filings": [
+    {
+     "form": "F-1",
+     "date": "2026-11-06",
+     "url": "https://www.sec.gov/Archives/edgar/data/2136246/000121390026116798/ea0290215-08.htm"
+    },
+    {
+     "form": "F-1/A",
+     "date": "2026-12-04",
+     "url": "https://www.sec.gov/Archives/edgar/data/2136246/000121390026126787/ea0290215-09.htm"
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2136246"
   },
   {
    "cik": 2071166,
@@ -3008,45 +3207,6 @@
     }
    ],
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2159455"
-  },
-  {
-   "cik": 2107904,
-   "name": "LIBERTYSTREAM INFRASTRUCTURE PARTNERS INC.",
-   "tickers": [],
-   "exchanges": [],
-   "sic": 2810,
-   "industry": "Industrial Inorganic Chemicals",
-   "sector": "Industrials",
-   "kind": "company",
-   "location": "TX",
-   "foreign": false,
-   "form": "S-1",
-   "stage": "filed",
-   "stalled": false,
-   "unpriced": false,
-   "first_filed": "2026-11-23",
-   "draft_date": "2026-08-10",
-   "amendments": 0,
-   "marketing": false,
-   "effective_date": null,
-   "listing_date": null,
-   "priced_date": null,
-   "withdrawn_date": null,
-   "last_activity": "2026-11-23",
-   "prior_attempts": 0,
-   "latest": {
-    "form": "S-1",
-    "date": "2026-11-23",
-    "url": "https://www.sec.gov/Archives/edgar/data/2107904/000162828026075512/libertystream-sx1.htm"
-   },
-   "filings": [
-    {
-     "form": "S-1",
-     "date": "2026-11-23",
-     "url": "https://www.sec.gov/Archives/edgar/data/2107904/000162828026075512/libertystream-sx1.htm"
-    }
-   ],
-   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2107904"
   },
   {
    "cik": 2048740,
@@ -6165,45 +6325,6 @@
     }
    ],
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2113733"
-  },
-  {
-   "cik": 2136246,
-   "name": "BEHNEH Ltd",
-   "tickers": [],
-   "exchanges": [],
-   "sic": 7389,
-   "industry": "Services-Business Services, NEC",
-   "sector": "Business services",
-   "kind": "company",
-   "location": "Singapore",
-   "foreign": true,
-   "form": "F-1",
-   "stage": "filed",
-   "stalled": false,
-   "unpriced": false,
-   "first_filed": "2026-11-06",
-   "draft_date": "2026-06-01",
-   "amendments": 0,
-   "marketing": false,
-   "effective_date": null,
-   "listing_date": null,
-   "priced_date": null,
-   "withdrawn_date": null,
-   "last_activity": "2026-11-06",
-   "prior_attempts": 0,
-   "latest": {
-    "form": "F-1",
-    "date": "2026-11-06",
-    "url": "https://www.sec.gov/Archives/edgar/data/2136246/000121390026116798/ea0290215-08.htm"
-   },
-   "filings": [
-    {
-     "form": "F-1",
-     "date": "2026-11-06",
-     "url": "https://www.sec.gov/Archives/edgar/data/2136246/000121390026116798/ea0290215-08.htm"
-    }
-   ],
-   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2136246"
   },
   {
    "cik": 2114402,
@@ -11980,64 +12101,6 @@
     }
    ],
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=715837"
-  },
-  {
-   "cik": 1734750,
-   "name": "Corvex, Inc.",
-   "tickers": [
-    "MOVE"
-   ],
-   "exchanges": [
-    "Nasdaq"
-   ],
-   "sic": 7374,
-   "industry": "Services-Computer Processing & Data Preparation",
-   "sector": "Software and internet",
-   "kind": "company",
-   "location": "VA",
-   "foreign": false,
-   "form": "S-1",
-   "stage": "effective",
-   "stalled": false,
-   "unpriced": true,
-   "first_filed": "2026-07-10",
-   "draft_date": "2020-06-30",
-   "amendments": 0,
-   "marketing": false,
-   "effective_date": "2026-10-02",
-   "listing_date": null,
-   "priced_date": null,
-   "withdrawn_date": null,
-   "last_activity": "2026-10-02",
-   "prior_attempts": 1,
-   "latest": {
-    "form": "S-1",
-    "date": "2026-07-10",
-    "url": "https://www.sec.gov/Archives/edgar/data/1734750/000121390026077253/ea0297058-s1_corvex.htm"
-   },
-   "filings": [
-    {
-     "form": "S-1",
-     "date": "2026-07-10",
-     "url": "https://www.sec.gov/Archives/edgar/data/1734750/000121390026077253/ea0297058-s1_corvex.htm"
-    },
-    {
-     "form": "EFFECT",
-     "date": "2026-07-22",
-     "url": "https://www.sec.gov/Archives/edgar/data/1734750/999999999526002395/xslEFFECTX01/primary_doc.xml"
-    },
-    {
-     "form": "EFFECT",
-     "date": "2026-09-16",
-     "url": "https://www.sec.gov/Archives/edgar/data/1734750/999999999526002982/xslEFFECTX01/primary_doc.xml"
-    },
-    {
-     "form": "EFFECT",
-     "date": "2026-10-02",
-     "url": "https://www.sec.gov/Archives/edgar/data/1734750/999999999526003145/xslEFFECTX01/primary_doc.xml"
-    }
-   ],
-   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=1734750"
   },
   {
    "amendments": 5,
@@ -46678,45 +46741,6 @@
     }
    ],
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2083122"
-  },
-  {
-   "cik": 2054947,
-   "name": "C&K Group Ltd",
-   "tickers": [],
-   "exchanges": [],
-   "sic": 3911,
-   "industry": "Jewelry, Precious Metal",
-   "sector": "Industrials",
-   "kind": "company",
-   "location": "Hong Kong",
-   "foreign": true,
-   "form": "F-1",
-   "stage": "filed",
-   "stalled": true,
-   "unpriced": false,
-   "first_filed": "2026-02-13",
-   "draft_date": "2025-04-29",
-   "amendments": 0,
-   "marketing": false,
-   "effective_date": null,
-   "listing_date": null,
-   "priced_date": null,
-   "withdrawn_date": null,
-   "last_activity": "2026-02-13",
-   "prior_attempts": 1,
-   "latest": {
-    "form": "F-1",
-    "date": "2026-02-13",
-    "url": "https://www.sec.gov/Archives/edgar/data/2054947/000121390026015797/ea0274704-01.htm"
-   },
-   "filings": [
-    {
-     "form": "F-1",
-     "date": "2026-02-13",
-     "url": "https://www.sec.gov/Archives/edgar/data/2054947/000121390026015797/ea0274704-01.htm"
-    }
-   ],
-   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2054947"
   },
   {
    "cik": 2088853,
