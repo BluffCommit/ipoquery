@@ -23953,7 +23953,7 @@
    "cik": 2071166,
    "draft_date": "2025-07-09",
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2071166",
-   "effective_date": null,
+   "effective_date": "2026-12-03",
    "exchanges": [],
    "filings": [
     {
@@ -24005,6 +24005,11 @@
      "date": "2026-11-12",
      "form": "F-1/A",
      "url": "https://www.sec.gov/Archives/edgar/data/2071166/000121390026118959/ea0247073-16.htm"
+    },
+    {
+     "date": "2026-12-03",
+     "form": "EFFECT",
+     "url": "https://www.sec.gov/Archives/edgar/data/2071166/999999999526003684/xslEFFECTX01/primary_doc.xml"
     }
    ],
    "first_filed": "2025-09-05",
@@ -24012,7 +24017,7 @@
    "form": "F-1",
    "industry": "Operative Builders",
    "kind": "company",
-   "last_activity": "2026-11-12",
+   "last_activity": "2026-12-03",
    "latest": {
     "date": "2026-11-12",
     "form": "F-1/A",
@@ -24026,7 +24031,7 @@
    "prior_attempts": 0,
    "sector": "Industrials",
    "sic": 1531,
-   "stage": "amended",
+   "stage": "effective",
    "stalled": false,
    "tickers": [],
    "unpriced": false,
@@ -52015,7 +52020,7 @@
    "cik": 2133939,
    "draft_date": "2026-06-29",
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2133939",
-   "effective_date": null,
+   "effective_date": "2026-12-03",
    "exchanges": [],
    "filings": [
     {
@@ -52042,6 +52047,16 @@
      "date": "2026-12-03",
      "form": "CERT",
      "url": "https://www.sec.gov/Archives/edgar/data/2133939/000135445726001134/8A_Cert_2133939.pdf"
+    },
+    {
+     "date": "2026-12-03",
+     "form": "EFFECT",
+     "url": "https://www.sec.gov/Archives/edgar/data/2133939/999999999526003686/xslEFFECTX01/primary_doc.xml"
+    },
+    {
+     "date": "2026-12-04",
+     "form": "424B4",
+     "url": "https://www.sec.gov/Archives/edgar/data/2133939/000110465926134497/tmb-20261130x424b4.htm"
     }
    ],
    "first_filed": "2026-09-09",
@@ -52049,21 +52064,21 @@
    "form": "S-1",
    "industry": "Blank Checks",
    "kind": "spac",
-   "last_activity": "2026-12-03",
+   "last_activity": "2026-12-04",
    "latest": {
-    "date": "2026-11-30",
-    "form": "S-1/A",
-    "url": "https://www.sec.gov/Archives/edgar/data/2133939/000110465926132765/tmb-20261130xs1a.htm"
+    "date": "2026-12-04",
+    "form": "424B4",
+    "url": "https://www.sec.gov/Archives/edgar/data/2133939/000110465926134497/tmb-20261130x424b4.htm"
    },
    "listing_date": "2026-12-03",
    "location": "Italy",
    "marketing": false,
    "name": "Football Manager SPAC Inc.",
-   "priced_date": null,
+   "priced_date": "2026-12-04",
    "prior_attempts": 0,
    "sector": "Finance",
    "sic": 6770,
-   "stage": "amended",
+   "stage": "priced",
    "stalled": false,
    "tickers": [
     "FBLL"
@@ -56445,7 +56460,7 @@
    "cik": 2156248,
    "draft_date": "2026-09-29",
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2156248",
-   "effective_date": null,
+   "effective_date": "2026-12-03",
    "exchanges": [],
    "filings": [
     {
@@ -56457,6 +56472,11 @@
      "date": "2026-11-27",
      "form": "F-1/A",
      "url": "https://www.sec.gov/Archives/edgar/data/2156248/000149315226054330/formf-1a.htm"
+    },
+    {
+     "date": "2026-12-03",
+     "form": "EFFECT",
+     "url": "https://www.sec.gov/Archives/edgar/data/2156248/999999999526003692/xslEFFECTX01/primary_doc.xml"
     }
    ],
    "first_filed": "2026-11-16",
@@ -56464,7 +56484,7 @@
    "form": "F-1",
    "industry": "Wholesale-Professional & Commercial Equipment & Supplies",
    "kind": "company",
-   "last_activity": "2026-11-27",
+   "last_activity": "2026-12-03",
    "latest": {
     "date": "2026-11-27",
     "form": "F-1/A",
@@ -56478,7 +56498,7 @@
    "prior_attempts": 0,
    "sector": "Industrials",
    "sic": 5040,
-   "stage": "amended",
+   "stage": "effective",
    "stalled": false,
    "tickers": [],
    "unpriced": false,

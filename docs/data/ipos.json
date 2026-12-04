@@ -2,72 +2,13 @@
  "source": "SEC EDGAR",
  "data_changed": "2026-12-04",
  "counts": {
+  "priced": 310,
+  "effective": 164,
   "withdrawn": 53,
-  "amended": 224,
-  "effective": 162,
-  "priced": 309,
+  "amended": 221,
   "filed": 131
  },
  "ipos": [
-  {
-   "cik": 1993296,
-   "name": "KINGTITAN TECHNOLOGY Ltd",
-   "tickers": [],
-   "exchanges": [],
-   "sic": 3011,
-   "industry": "Tires & Inner Tubes",
-   "sector": "Industrials",
-   "kind": "company",
-   "location": "China",
-   "foreign": true,
-   "form": "F-1",
-   "stage": "withdrawn",
-   "stalled": false,
-   "unpriced": false,
-   "first_filed": "2024-05-13",
-   "draft_date": "2023-12-06",
-   "amendments": 3,
-   "marketing": false,
-   "effective_date": null,
-   "listing_date": null,
-   "priced_date": null,
-   "withdrawn_date": "2026-12-03",
-   "last_activity": "2026-12-03",
-   "prior_attempts": 0,
-   "latest": {
-    "form": "F-1/A",
-    "date": "2026-02-12",
-    "url": "https://www.sec.gov/Archives/edgar/data/1993296/000121390026015117/ea0202464-10.htm"
-   },
-   "filings": [
-    {
-     "form": "F-1",
-     "date": "2024-05-13",
-     "url": "https://www.sec.gov/Archives/edgar/data/1993296/000121390024042353/ea0202464-05.htm"
-    },
-    {
-     "form": "F-1/A",
-     "date": "2025-06-13",
-     "url": "https://www.sec.gov/Archives/edgar/data/1993296/000121390025054207/ea0202464-07.htm"
-    },
-    {
-     "form": "F-1/A",
-     "date": "2025-10-23",
-     "url": "https://www.sec.gov/Archives/edgar/data/1993296/000121390025101549/ea0202464-08.htm"
-    },
-    {
-     "form": "F-1/A",
-     "date": "2026-02-12",
-     "url": "https://www.sec.gov/Archives/edgar/data/1993296/000121390026015117/ea0202464-10.htm"
-    },
-    {
-     "form": "RW",
-     "date": "2026-12-03",
-     "url": "https://www.sec.gov/Archives/edgar/data/1993296/000121390026126257/ea0314425-rw_kingtitan.htm"
-    }
-   ],
-   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=1993296"
-  },
   {
    "cik": 2133939,
    "name": "Football Manager SPAC Inc.",
@@ -82,23 +23,23 @@
    "location": "Italy",
    "foreign": true,
    "form": "S-1",
-   "stage": "amended",
+   "stage": "priced",
    "stalled": false,
    "unpriced": false,
    "first_filed": "2026-09-09",
    "draft_date": "2026-06-29",
    "amendments": 2,
    "marketing": false,
-   "effective_date": null,
+   "effective_date": "2026-12-03",
    "listing_date": "2026-12-03",
-   "priced_date": null,
+   "priced_date": "2026-12-04",
    "withdrawn_date": null,
-   "last_activity": "2026-12-03",
+   "last_activity": "2026-12-04",
    "prior_attempts": 0,
    "latest": {
-    "form": "S-1/A",
-    "date": "2026-11-30",
-    "url": "https://www.sec.gov/Archives/edgar/data/2133939/000110465926132765/tmb-20261130xs1a.htm"
+    "form": "424B4",
+    "date": "2026-12-04",
+    "url": "https://www.sec.gov/Archives/edgar/data/2133939/000110465926134497/tmb-20261130x424b4.htm"
    },
    "filings": [
     {
@@ -125,9 +66,167 @@
      "form": "CERT",
      "date": "2026-12-03",
      "url": "https://www.sec.gov/Archives/edgar/data/2133939/000135445726001134/8A_Cert_2133939.pdf"
+    },
+    {
+     "form": "EFFECT",
+     "date": "2026-12-03",
+     "url": "https://www.sec.gov/Archives/edgar/data/2133939/999999999526003686/xslEFFECTX01/primary_doc.xml"
+    },
+    {
+     "form": "424B4",
+     "date": "2026-12-04",
+     "url": "https://www.sec.gov/Archives/edgar/data/2133939/000110465926134497/tmb-20261130x424b4.htm"
     }
    ],
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2133939"
+  },
+  {
+   "cik": 2071166,
+   "name": "LORENZO DEVELOPMENTS INC.",
+   "tickers": [],
+   "exchanges": [],
+   "sic": 1531,
+   "industry": "Operative Builders",
+   "sector": "Industrials",
+   "kind": "company",
+   "location": "Canada (Federal Level)",
+   "foreign": true,
+   "form": "F-1",
+   "stage": "effective",
+   "stalled": false,
+   "unpriced": false,
+   "first_filed": "2025-09-05",
+   "draft_date": "2025-07-09",
+   "amendments": 8,
+   "marketing": true,
+   "effective_date": "2026-12-03",
+   "listing_date": null,
+   "priced_date": null,
+   "withdrawn_date": null,
+   "last_activity": "2026-12-03",
+   "prior_attempts": 0,
+   "latest": {
+    "form": "F-1/A",
+    "date": "2026-11-12",
+    "url": "https://www.sec.gov/Archives/edgar/data/2071166/000121390026118959/ea0247073-16.htm"
+   },
+   "filings": [
+    {
+     "form": "F-1",
+     "date": "2025-09-05",
+     "url": "https://www.sec.gov/Archives/edgar/data/2071166/000121390025085000/ea0247073-02.htm"
+    },
+    {
+     "form": "F-1/A",
+     "date": "2025-09-24",
+     "url": "https://www.sec.gov/Archives/edgar/data/2071166/000121390025091006/ea0247073-05.htm"
+    },
+    {
+     "form": "F-1/A",
+     "date": "2025-10-03",
+     "url": "https://www.sec.gov/Archives/edgar/data/2071166/000121390025095904/ea0247073-06.htm"
+    },
+    {
+     "form": "FWP",
+     "date": "2025-11-26",
+     "url": "https://www.sec.gov/Archives/edgar/data/2071166/000121390025115392/ea0267333-fwp_lorenzo.htm"
+    },
+    {
+     "form": "F-1/A",
+     "date": "2026-01-28",
+     "url": "https://www.sec.gov/Archives/edgar/data/2071166/000121390026008745/ea0247073-08.htm"
+    },
+    {
+     "form": "F-1/A",
+     "date": "2026-02-13",
+     "url": "https://www.sec.gov/Archives/edgar/data/2071166/000121390026016090/ea0247073-09.htm"
+    },
+    {
+     "form": "F-1/A",
+     "date": "2026-02-19",
+     "url": "https://www.sec.gov/Archives/edgar/data/2071166/000121390026018464/ea0247073-11.htm"
+    },
+    {
+     "form": "F-1/A",
+     "date": "2026-10-09",
+     "url": "https://www.sec.gov/Archives/edgar/data/2071166/000121390026108318/ea0247073-13.htm"
+    },
+    {
+     "form": "F-1/A",
+     "date": "2026-11-06",
+     "url": "https://www.sec.gov/Archives/edgar/data/2071166/000121390026116672/ea0247073-14.htm"
+    },
+    {
+     "form": "F-1/A",
+     "date": "2026-11-12",
+     "url": "https://www.sec.gov/Archives/edgar/data/2071166/000121390026118959/ea0247073-16.htm"
+    },
+    {
+     "form": "EFFECT",
+     "date": "2026-12-03",
+     "url": "https://www.sec.gov/Archives/edgar/data/2071166/999999999526003684/xslEFFECTX01/primary_doc.xml"
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2071166"
+  },
+  {
+   "amendments": 3,
+   "cik": 1993296,
+   "draft_date": "2023-12-06",
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=1993296",
+   "effective_date": null,
+   "exchanges": [],
+   "filings": [
+    {
+     "date": "2024-05-13",
+     "form": "F-1",
+     "url": "https://www.sec.gov/Archives/edgar/data/1993296/000121390024042353/ea0202464-05.htm"
+    },
+    {
+     "date": "2025-06-13",
+     "form": "F-1/A",
+     "url": "https://www.sec.gov/Archives/edgar/data/1993296/000121390025054207/ea0202464-07.htm"
+    },
+    {
+     "date": "2025-10-23",
+     "form": "F-1/A",
+     "url": "https://www.sec.gov/Archives/edgar/data/1993296/000121390025101549/ea0202464-08.htm"
+    },
+    {
+     "date": "2026-02-12",
+     "form": "F-1/A",
+     "url": "https://www.sec.gov/Archives/edgar/data/1993296/000121390026015117/ea0202464-10.htm"
+    },
+    {
+     "date": "2026-12-03",
+     "form": "RW",
+     "url": "https://www.sec.gov/Archives/edgar/data/1993296/000121390026126257/ea0314425-rw_kingtitan.htm"
+    }
+   ],
+   "first_filed": "2024-05-13",
+   "foreign": true,
+   "form": "F-1",
+   "industry": "Tires & Inner Tubes",
+   "kind": "company",
+   "last_activity": "2026-12-03",
+   "latest": {
+    "date": "2026-02-12",
+    "form": "F-1/A",
+    "url": "https://www.sec.gov/Archives/edgar/data/1993296/000121390026015117/ea0202464-10.htm"
+   },
+   "listing_date": null,
+   "location": "China",
+   "marketing": false,
+   "name": "KINGTITAN TECHNOLOGY Ltd",
+   "priced_date": null,
+   "prior_attempts": 0,
+   "sector": "Industrials",
+   "sic": 3011,
+   "stage": "withdrawn",
+   "stalled": false,
+   "tickers": [],
+   "unpriced": false,
+   "withdrawn_date": "2026-12-03"
   },
   {
    "cik": 1838003,
@@ -224,6 +323,55 @@
     }
    ],
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=1838003"
+  },
+  {
+   "cik": 2156248,
+   "name": "B & T Global Holding Ltd.",
+   "tickers": [],
+   "exchanges": [],
+   "sic": 5040,
+   "industry": "Wholesale-Professional & Commercial Equipment & Supplies",
+   "sector": "Industrials",
+   "kind": "company",
+   "location": "Hong Kong",
+   "foreign": true,
+   "form": "F-1",
+   "stage": "effective",
+   "stalled": false,
+   "unpriced": false,
+   "first_filed": "2026-11-16",
+   "draft_date": "2026-09-29",
+   "amendments": 1,
+   "marketing": false,
+   "effective_date": "2026-12-03",
+   "listing_date": null,
+   "priced_date": null,
+   "withdrawn_date": null,
+   "last_activity": "2026-12-03",
+   "prior_attempts": 0,
+   "latest": {
+    "form": "F-1/A",
+    "date": "2026-11-27",
+    "url": "https://www.sec.gov/Archives/edgar/data/2156248/000149315226054330/formf-1a.htm"
+   },
+   "filings": [
+    {
+     "form": "F-1",
+     "date": "2026-11-16",
+     "url": "https://www.sec.gov/Archives/edgar/data/2156248/000149315226051984/formf-1.htm"
+    },
+    {
+     "form": "F-1/A",
+     "date": "2026-11-27",
+     "url": "https://www.sec.gov/Archives/edgar/data/2156248/000149315226054330/formf-1a.htm"
+    },
+    {
+     "form": "EFFECT",
+     "date": "2026-12-03",
+     "url": "https://www.sec.gov/Archives/edgar/data/2156248/999999999526003692/xslEFFECTX01/primary_doc.xml"
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2156248"
   },
   {
    "cik": 2033264,
@@ -1882,50 +2030,6 @@
     }
    ],
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2087087"
-  },
-  {
-   "cik": 2156248,
-   "name": "B & T Global Holding Ltd.",
-   "tickers": [],
-   "exchanges": [],
-   "sic": 5040,
-   "industry": "Wholesale-Professional & Commercial Equipment & Supplies",
-   "sector": "Industrials",
-   "kind": "company",
-   "location": "Hong Kong",
-   "foreign": true,
-   "form": "F-1",
-   "stage": "amended",
-   "stalled": false,
-   "unpriced": false,
-   "first_filed": "2026-11-16",
-   "draft_date": "2026-09-29",
-   "amendments": 1,
-   "marketing": false,
-   "effective_date": null,
-   "listing_date": null,
-   "priced_date": null,
-   "withdrawn_date": null,
-   "last_activity": "2026-11-27",
-   "prior_attempts": 0,
-   "latest": {
-    "form": "F-1/A",
-    "date": "2026-11-27",
-    "url": "https://www.sec.gov/Archives/edgar/data/2156248/000149315226054330/formf-1a.htm"
-   },
-   "filings": [
-    {
-     "form": "F-1",
-     "date": "2026-11-16",
-     "url": "https://www.sec.gov/Archives/edgar/data/2156248/000149315226051984/formf-1.htm"
-    },
-    {
-     "form": "F-1/A",
-     "date": "2026-11-27",
-     "url": "https://www.sec.gov/Archives/edgar/data/2156248/000149315226054330/formf-1a.htm"
-    }
-   ],
-   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2156248"
   },
   {
    "cik": 2092291,
@@ -4932,90 +5036,6 @@
     }
    ],
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2110365"
-  },
-  {
-   "cik": 2071166,
-   "name": "LORENZO DEVELOPMENTS INC.",
-   "tickers": [],
-   "exchanges": [],
-   "sic": 1531,
-   "industry": "Operative Builders",
-   "sector": "Industrials",
-   "kind": "company",
-   "location": "Canada (Federal Level)",
-   "foreign": true,
-   "form": "F-1",
-   "stage": "amended",
-   "stalled": false,
-   "unpriced": false,
-   "first_filed": "2025-09-05",
-   "draft_date": "2025-07-09",
-   "amendments": 8,
-   "marketing": true,
-   "effective_date": null,
-   "listing_date": null,
-   "priced_date": null,
-   "withdrawn_date": null,
-   "last_activity": "2026-11-12",
-   "prior_attempts": 0,
-   "latest": {
-    "form": "F-1/A",
-    "date": "2026-11-12",
-    "url": "https://www.sec.gov/Archives/edgar/data/2071166/000121390026118959/ea0247073-16.htm"
-   },
-   "filings": [
-    {
-     "form": "F-1",
-     "date": "2025-09-05",
-     "url": "https://www.sec.gov/Archives/edgar/data/2071166/000121390025085000/ea0247073-02.htm"
-    },
-    {
-     "form": "F-1/A",
-     "date": "2025-09-24",
-     "url": "https://www.sec.gov/Archives/edgar/data/2071166/000121390025091006/ea0247073-05.htm"
-    },
-    {
-     "form": "F-1/A",
-     "date": "2025-10-03",
-     "url": "https://www.sec.gov/Archives/edgar/data/2071166/000121390025095904/ea0247073-06.htm"
-    },
-    {
-     "form": "FWP",
-     "date": "2025-11-26",
-     "url": "https://www.sec.gov/Archives/edgar/data/2071166/000121390025115392/ea0267333-fwp_lorenzo.htm"
-    },
-    {
-     "form": "F-1/A",
-     "date": "2026-01-28",
-     "url": "https://www.sec.gov/Archives/edgar/data/2071166/000121390026008745/ea0247073-08.htm"
-    },
-    {
-     "form": "F-1/A",
-     "date": "2026-02-13",
-     "url": "https://www.sec.gov/Archives/edgar/data/2071166/000121390026016090/ea0247073-09.htm"
-    },
-    {
-     "form": "F-1/A",
-     "date": "2026-02-19",
-     "url": "https://www.sec.gov/Archives/edgar/data/2071166/000121390026018464/ea0247073-11.htm"
-    },
-    {
-     "form": "F-1/A",
-     "date": "2026-10-09",
-     "url": "https://www.sec.gov/Archives/edgar/data/2071166/000121390026108318/ea0247073-13.htm"
-    },
-    {
-     "form": "F-1/A",
-     "date": "2026-11-06",
-     "url": "https://www.sec.gov/Archives/edgar/data/2071166/000121390026116672/ea0247073-14.htm"
-    },
-    {
-     "form": "F-1/A",
-     "date": "2026-11-12",
-     "url": "https://www.sec.gov/Archives/edgar/data/2071166/000121390026118959/ea0247073-16.htm"
-    }
-   ],
-   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2071166"
   },
   {
    "cik": 1998284,
