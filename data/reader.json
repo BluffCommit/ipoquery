@@ -816,9 +816,9 @@
   },
   "1838003": {
    "form": "S-1/A",
-   "date": "2026-11-16",
-   "url": "https://www.sec.gov/Archives/edgar/data/1838003/000110465926128582/tm2525595-32_s1a.htm",
-   "read": "2026-11-18",
+   "date": "2026-12-03",
+   "url": "https://www.sec.gov/Archives/edgar/data/1838003/000110465926134394/tm2525595-34_s1a.htm",
+   "read": "2026-12-04",
    "result": "not confirmed",
    "notes": [
     "no price range in this filing yet"
@@ -2294,9 +2294,9 @@
   },
   "2149773": {
    "form": "S-1",
-   "date": "2026-08-31",
-   "url": "https://www.sec.gov/Archives/edgar/data/2149773/000214977326000008/forms1new2.txt",
-   "read": "2026-11-18",
+   "date": "2026-11-17",
+   "url": "https://www.sec.gov/Archives/edgar/data/2149773/000214977326000012/Xdcs13.txt",
+   "read": "2026-12-04",
    "result": "not confirmed",
    "notes": [
     "no price range in this filing yet"

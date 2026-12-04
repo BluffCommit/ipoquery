@@ -2234,7 +2234,7 @@
    "listing_date": null,
    "location": "FL",
    "marketing": false,
-   "name": "FingerMotion, Inc.",
+   "name": "BLUEFLARE, INC.",
    "priced_date": null,
    "prior_attempts": 1,
    "sector": "Software and internet",
@@ -7045,18 +7045,13 @@
    "withdrawn_date": null
   },
   "1838003": {
-   "amendments": 9,
+   "amendments": 10,
    "cik": 1838003,
    "draft_date": null,
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=1838003",
    "effective_date": null,
    "exchanges": [],
    "filings": [
-    {
-     "date": "2026-03-24",
-     "form": "S-1/A",
-     "url": "https://www.sec.gov/Archives/edgar/data/1838003/000110465926033796/tm2525595-9_s1a.htm"
-    },
     {
      "date": "2026-03-25",
      "form": "FWP",
@@ -7111,6 +7106,11 @@
      "date": "2026-11-16",
      "form": "S-1/A",
      "url": "https://www.sec.gov/Archives/edgar/data/1838003/000110465926128582/tm2525595-32_s1a.htm"
+    },
+    {
+     "date": "2026-12-03",
+     "form": "S-1/A",
+     "url": "https://www.sec.gov/Archives/edgar/data/1838003/000110465926134394/tm2525595-34_s1a.htm"
     }
    ],
    "first_filed": "2025-09-15",
@@ -7118,11 +7118,11 @@
    "form": "S-1",
    "industry": "Surgical & Medical Instruments & Apparatus",
    "kind": "company",
-   "last_activity": "2026-11-16",
+   "last_activity": "2026-12-03",
    "latest": {
-    "date": "2026-11-16",
+    "date": "2026-12-03",
     "form": "S-1/A",
-    "url": "https://www.sec.gov/Archives/edgar/data/1838003/000110465926128582/tm2525595-32_s1a.htm"
+    "url": "https://www.sec.gov/Archives/edgar/data/1838003/000110465926134394/tm2525595-34_s1a.htm"
    },
    "listing_date": null,
    "location": "MN",
@@ -10052,7 +10052,7 @@
     "GRML",
     "GRMLW"
    ],
-   "unpriced": false,
+   "unpriced": true,
    "withdrawn_date": null
   },
   "1907709": {
@@ -12982,6 +12982,11 @@
      "date": "2026-02-12",
      "form": "F-1/A",
      "url": "https://www.sec.gov/Archives/edgar/data/1993296/000121390026015117/ea0202464-10.htm"
+    },
+    {
+     "date": "2026-12-03",
+     "form": "RW",
+     "url": "https://www.sec.gov/Archives/edgar/data/1993296/000121390026126257/ea0314425-rw_kingtitan.htm"
     }
    ],
    "first_filed": "2024-05-13",
@@ -12989,7 +12994,7 @@
    "form": "F-1",
    "industry": "Tires & Inner Tubes",
    "kind": "company",
-   "last_activity": "2026-02-12",
+   "last_activity": "2026-12-03",
    "latest": {
     "date": "2026-02-12",
     "form": "F-1/A",
@@ -13003,11 +13008,11 @@
    "prior_attempts": 0,
    "sector": "Industrials",
    "sic": 3011,
-   "stage": "amended",
-   "stalled": true,
+   "stage": "withdrawn",
+   "stalled": false,
    "tickers": [],
    "unpriced": false,
-   "withdrawn_date": null
+   "withdrawn_date": "2026-12-03"
   },
   "1996450": {
    "amendments": 6,
@@ -52032,6 +52037,11 @@
      "date": "2026-11-30",
      "form": "S-1/A",
      "url": "https://www.sec.gov/Archives/edgar/data/2133939/000110465926132765/tmb-20261130xs1a.htm"
+    },
+    {
+     "date": "2026-12-03",
+     "form": "CERT",
+     "url": "https://www.sec.gov/Archives/edgar/data/2133939/000135445726001134/8A_Cert_2133939.pdf"
     }
    ],
    "first_filed": "2026-09-09",
@@ -52039,13 +52049,13 @@
    "form": "S-1",
    "industry": "Blank Checks",
    "kind": "spac",
-   "last_activity": "2026-11-30",
+   "last_activity": "2026-12-03",
    "latest": {
     "date": "2026-11-30",
     "form": "S-1/A",
     "url": "https://www.sec.gov/Archives/edgar/data/2133939/000110465926132765/tmb-20261130xs1a.htm"
    },
-   "listing_date": "2026-10-28",
+   "listing_date": "2026-12-03",
    "location": "Italy",
    "marketing": false,
    "name": "Football Manager SPAC Inc.",
@@ -54221,7 +54231,9 @@
    "draft_date": null,
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2142855",
    "effective_date": "2026-10-23",
-   "exchanges": [],
+   "exchanges": [
+    "NYSE"
+   ],
    "filings": [
     {
      "date": "2026-07-29",
@@ -54295,7 +54307,9 @@
    "sic": 6792,
    "stage": "effective",
    "stalled": false,
-   "tickers": [],
+   "tickers": [
+    "PBT"
+   ],
    "unpriced": true,
    "withdrawn_date": null
   },
@@ -55566,6 +55580,21 @@
      "date": "2026-08-31",
      "form": "S-1",
      "url": "https://www.sec.gov/Archives/edgar/data/2149773/000214977326000008/forms1new2.txt"
+    },
+    {
+     "date": "2026-11-13",
+     "form": "S-1",
+     "url": "https://www.sec.gov/Archives/edgar/data/2149773/000214977326000010/Xdcs12.txt"
+    },
+    {
+     "date": "2026-11-16",
+     "form": "S-1",
+     "url": "https://www.sec.gov/Archives/edgar/data/2149773/000214977326000011/Xdcs13.txt"
+    },
+    {
+     "date": "2026-11-17",
+     "form": "S-1",
+     "url": "https://www.sec.gov/Archives/edgar/data/2149773/000214977326000012/Xdcs13.txt"
     }
    ],
    "first_filed": "2026-08-31",
@@ -55573,11 +55602,11 @@
    "form": "S-1",
    "industry": "",
    "kind": "company",
-   "last_activity": "2026-08-31",
+   "last_activity": "2026-11-17",
    "latest": {
-    "date": "2026-08-31",
+    "date": "2026-11-17",
     "form": "S-1",
-    "url": "https://www.sec.gov/Archives/edgar/data/2149773/000214977326000008/forms1new2.txt"
+    "url": "https://www.sec.gov/Archives/edgar/data/2149773/000214977326000012/Xdcs13.txt"
    },
    "listing_date": null,
    "location": "TX",
@@ -56934,6 +56963,45 @@
    "unpriced": false,
    "withdrawn_date": null
   },
+  "2160342": {
+   "amendments": 0,
+   "cik": 2160342,
+   "draft_date": "2026-11-16",
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2160342",
+   "effective_date": null,
+   "exchanges": [],
+   "filings": [
+    {
+     "date": "2026-12-02",
+     "form": "S-1",
+     "url": "https://www.sec.gov/Archives/edgar/data/2160342/000110465926133855/tmb-20261201xs1.htm"
+    }
+   ],
+   "first_filed": "2026-12-02",
+   "foreign": false,
+   "form": "S-1",
+   "industry": "Blank Checks",
+   "kind": "spac",
+   "last_activity": "2026-12-02",
+   "latest": {
+    "date": "2026-12-02",
+    "form": "S-1",
+    "url": "https://www.sec.gov/Archives/edgar/data/2160342/000110465926133855/tmb-20261201xs1.htm"
+   },
+   "listing_date": null,
+   "location": "PA",
+   "marketing": false,
+   "name": "Fairmount Biotech Opportunities Corp.",
+   "priced_date": null,
+   "prior_attempts": 0,
+   "sector": "Finance",
+   "sic": 6770,
+   "stage": "filed",
+   "stalled": false,
+   "tickers": [],
+   "unpriced": false,
+   "withdrawn_date": null
+  },
   "2160422": {
    "amendments": 2,
    "cik": 2160422,
@@ -57329,7 +57397,7 @@
    "withdrawn_date": "2026-09-16"
   }
  },
- "index_day": "2026-12-03",
+ "index_day": "2026-12-04",
  "quarters_done": [
   "2025Q4",
   "2026Q1",
@@ -57815,6 +57883,10 @@
   },
   "1611747": {
    "name": "Scinai Immunotherapeutics Ltd.",
+   "reason": "outside_window"
+  },
+  "1614744": {
+   "name": "PURPLE BIOTECH LTD.",
    "reason": "outside_window"
   },
   "1615219": {
@@ -58381,6 +58453,10 @@
    "name": "Ruanyun Edai Technology Inc.",
    "reason": "outside_window"
   },
+  "1875091": {
+   "name": "NeuroSense Therapeutics Ltd.",
+   "reason": "outside_window"
+  },
   "1877184": {
    "name": "KESTRA MEDICAL TECHNOLOGIES, LTD.",
    "reason": "outside_window"
@@ -58471,6 +58547,10 @@
   },
   "1893645": {
    "name": "Polyrizon Ltd.",
+   "reason": "outside_window"
+  },
+  "1893899": {
+   "name": "Alaska Silver Corp.",
    "reason": "outside_window"
   },
   "1894693": {
@@ -58983,6 +59063,10 @@
   },
   "2031688": {
    "name": "Rich Sparkle Holdings Ltd",
+   "reason": "outside_window"
+  },
+  "2032545": {
+   "name": "CALLAN JMB INC.",
    "reason": "outside_window"
   },
   "2033383": {
