@@ -1,6 +1,6 @@
 {
  "source": "SEC EDGAR",
- "data_changed": "2026-12-04",
+ "data_changed": "2026-12-05",
  "counts": {
   "amended": 223,
   "priced": 310,
@@ -127,111 +127,111 @@
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2133939"
   },
   {
+   "amendments": 0,
    "cik": 1734750,
-   "name": "Corvex, Inc.",
-   "tickers": [
-    "MOVE"
-   ],
+   "draft_date": "2020-06-30",
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=1734750",
+   "effective_date": "2026-10-02",
    "exchanges": [
     "Nasdaq"
    ],
-   "sic": 7374,
-   "industry": "Services-Computer Processing & Data Preparation",
-   "sector": "Software and internet",
-   "kind": "company",
-   "location": "VA",
-   "foreign": false,
-   "form": "S-1",
-   "stage": "withdrawn",
-   "stalled": false,
-   "unpriced": false,
-   "first_filed": "2026-07-10",
-   "draft_date": "2020-06-30",
-   "amendments": 0,
-   "marketing": false,
-   "effective_date": "2026-10-02",
-   "listing_date": null,
-   "priced_date": null,
-   "withdrawn_date": "2026-12-04",
-   "last_activity": "2026-12-04",
-   "prior_attempts": 1,
-   "latest": {
-    "form": "S-1",
-    "date": "2026-07-10",
-    "url": "https://www.sec.gov/Archives/edgar/data/1734750/000121390026077253/ea0297058-s1_corvex.htm"
-   },
    "filings": [
     {
-     "form": "S-1",
      "date": "2026-07-10",
+     "form": "S-1",
      "url": "https://www.sec.gov/Archives/edgar/data/1734750/000121390026077253/ea0297058-s1_corvex.htm"
     },
     {
-     "form": "EFFECT",
      "date": "2026-07-22",
+     "form": "EFFECT",
      "url": "https://www.sec.gov/Archives/edgar/data/1734750/999999999526002395/xslEFFECTX01/primary_doc.xml"
     },
     {
-     "form": "EFFECT",
      "date": "2026-09-16",
+     "form": "EFFECT",
      "url": "https://www.sec.gov/Archives/edgar/data/1734750/999999999526002982/xslEFFECTX01/primary_doc.xml"
     },
     {
-     "form": "EFFECT",
      "date": "2026-10-02",
+     "form": "EFFECT",
      "url": "https://www.sec.gov/Archives/edgar/data/1734750/999999999526003145/xslEFFECTX01/primary_doc.xml"
     },
     {
-     "form": "RW",
      "date": "2026-12-04",
+     "form": "RW",
      "url": "https://www.sec.gov/Archives/edgar/data/1734750/000121390026126918/ea0314606-rw_corvex.htm"
     }
    ],
-   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=1734750"
-  },
-  {
-   "cik": 2054947,
-   "name": "C&K Group Ltd",
-   "tickers": [],
-   "exchanges": [],
-   "sic": 3911,
-   "industry": "Jewelry, Precious Metal",
-   "sector": "Industrials",
+   "first_filed": "2026-07-10",
+   "foreign": false,
+   "form": "S-1",
+   "industry": "Services-Computer Processing & Data Preparation",
    "kind": "company",
-   "location": "Hong Kong",
-   "foreign": true,
-   "form": "F-1",
+   "last_activity": "2026-12-04",
+   "latest": {
+    "date": "2026-07-10",
+    "form": "S-1",
+    "url": "https://www.sec.gov/Archives/edgar/data/1734750/000121390026077253/ea0297058-s1_corvex.htm"
+   },
+   "listing_date": null,
+   "location": "VA",
+   "marketing": false,
+   "name": "Corvex, Inc.",
+   "priced_date": null,
+   "prior_attempts": 1,
+   "sector": "Software and internet",
+   "sic": 7374,
    "stage": "withdrawn",
    "stalled": false,
+   "tickers": [
+    "MOVE"
+   ],
    "unpriced": false,
-   "first_filed": "2026-02-13",
-   "draft_date": "2025-04-29",
+   "withdrawn_date": "2026-12-04"
+  },
+  {
    "amendments": 0,
-   "marketing": false,
+   "cik": 2054947,
+   "draft_date": "2025-04-29",
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2054947",
    "effective_date": null,
-   "listing_date": null,
-   "priced_date": null,
-   "withdrawn_date": "2026-12-04",
-   "last_activity": "2026-12-04",
-   "prior_attempts": 1,
-   "latest": {
-    "form": "F-1",
-    "date": "2026-02-13",
-    "url": "https://www.sec.gov/Archives/edgar/data/2054947/000121390026015797/ea0274704-01.htm"
-   },
+   "exchanges": [],
    "filings": [
     {
-     "form": "F-1",
      "date": "2026-02-13",
+     "form": "F-1",
      "url": "https://www.sec.gov/Archives/edgar/data/2054947/000121390026015797/ea0274704-01.htm"
     },
     {
-     "form": "RW",
      "date": "2026-12-04",
+     "form": "RW",
      "url": "https://www.sec.gov/Archives/edgar/data/2054947/000121390026126768/ea0314556-rw_candk.htm"
     }
    ],
-   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2054947"
+   "first_filed": "2026-02-13",
+   "foreign": true,
+   "form": "F-1",
+   "industry": "Jewelry, Precious Metal",
+   "kind": "company",
+   "last_activity": "2026-12-04",
+   "latest": {
+    "date": "2026-02-13",
+    "form": "F-1",
+    "url": "https://www.sec.gov/Archives/edgar/data/2054947/000121390026015797/ea0274704-01.htm"
+   },
+   "listing_date": null,
+   "location": "Hong Kong",
+   "marketing": false,
+   "name": "C&K Group Ltd",
+   "priced_date": null,
+   "prior_attempts": 1,
+   "sector": "Industrials",
+   "sic": 3911,
+   "stage": "withdrawn",
+   "stalled": false,
+   "tickers": [],
+   "unpriced": false,
+   "withdrawn_date": "2026-12-04"
   },
   {
    "cik": 2136246,
@@ -6420,7 +6420,7 @@
    "form": "S-1",
    "stage": "effective",
    "stalled": false,
-   "unpriced": false,
+   "unpriced": true,
    "first_filed": "2025-07-17",
    "draft_date": null,
    "amendments": 5,
