@@ -3478,6 +3478,36 @@
    "notes": [
     "no price range in this filing yet"
    ]
+  },
+  "2166606": {
+   "form": "S-1",
+   "date": "2026-12-04",
+   "url": "https://www.sec.gov/Archives/edgar/data/2166606/000119312526488249/d195049ds1.htm",
+   "read": "2026-12-06",
+   "result": "not confirmed",
+   "notes": [
+    "no price range in this filing yet"
+   ]
+  },
+  "2166612": {
+   "form": "S-1",
+   "date": "2026-12-04",
+   "url": "https://www.sec.gov/Archives/edgar/data/2166612/000119312526488243/d158538ds1.htm",
+   "read": "2026-12-06",
+   "result": "not confirmed",
+   "notes": [
+    "no price range in this filing yet"
+   ]
+  },
+  "2166322": {
+   "form": "S-1",
+   "date": "2026-12-04",
+   "url": "https://www.sec.gov/Archives/edgar/data/2166322/000118518526005793/cardedges1120326.htm",
+   "read": "2026-12-06",
+   "result": "not confirmed",
+   "notes": [
+    "no price range in this filing yet"
+   ]
   }
  }
 }

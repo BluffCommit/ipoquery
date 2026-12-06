@@ -16871,7 +16871,7 @@
    "sector": "Health care",
    "sic": 8000,
    "stage": "amended",
-   "stalled": false,
+   "stalled": true,
    "tickers": [],
    "unpriced": false,
    "withdrawn_date": null
@@ -52038,7 +52038,9 @@
    "draft_date": "2026-06-29",
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2133939",
    "effective_date": "2026-12-03",
-   "exchanges": [],
+   "exchanges": [
+    "Nasdaq"
+   ],
    "filings": [
     {
      "date": "2026-09-09",
@@ -52098,7 +52100,8 @@
    "stage": "priced",
    "stalled": false,
    "tickers": [
-    "FBLL"
+    "FBLL",
+    "FBLLU"
    ],
    "unpriced": false,
    "withdrawn_date": null
@@ -57224,6 +57227,84 @@
    "unpriced": false,
    "withdrawn_date": null
   },
+  "2166322": {
+   "amendments": 0,
+   "cik": 2166322,
+   "draft_date": null,
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2166322",
+   "effective_date": null,
+   "exchanges": [],
+   "filings": [
+    {
+     "date": "2026-12-04",
+     "form": "S-1",
+     "url": "https://www.sec.gov/Archives/edgar/data/2166322/000118518526005793/cardedges1120326.htm"
+    }
+   ],
+   "first_filed": "2026-12-04",
+   "foreign": false,
+   "form": "S-1",
+   "industry": "",
+   "kind": "company",
+   "last_activity": "2026-12-04",
+   "latest": {
+    "date": "2026-12-04",
+    "form": "S-1",
+    "url": "https://www.sec.gov/Archives/edgar/data/2166322/000118518526005793/cardedges1120326.htm"
+   },
+   "listing_date": null,
+   "location": "NY",
+   "marketing": false,
+   "name": "Card Edge Technology, Inc.",
+   "priced_date": null,
+   "prior_attempts": 0,
+   "sector": "Not yet classified",
+   "sic": 0,
+   "stage": "filed",
+   "stalled": false,
+   "tickers": [],
+   "unpriced": false,
+   "withdrawn_date": null
+  },
+  "2166606": {
+   "amendments": 0,
+   "cik": 2166606,
+   "draft_date": null,
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2166606",
+   "effective_date": null,
+   "exchanges": [],
+   "filings": [
+    {
+     "date": "2026-12-04",
+     "form": "S-1",
+     "url": "https://www.sec.gov/Archives/edgar/data/2166606/000119312526488249/d195049ds1.htm"
+    }
+   ],
+   "first_filed": "2026-12-04",
+   "foreign": false,
+   "form": "S-1",
+   "industry": "",
+   "kind": "company",
+   "last_activity": "2026-12-04",
+   "latest": {
+    "date": "2026-12-04",
+    "form": "S-1",
+    "url": "https://www.sec.gov/Archives/edgar/data/2166606/000119312526488249/d195049ds1.htm"
+   },
+   "listing_date": null,
+   "location": "MA",
+   "marketing": false,
+   "name": "Fidelity NEAR Fund",
+   "priced_date": null,
+   "prior_attempts": 0,
+   "sector": "Not yet classified",
+   "sic": 0,
+   "stage": "filed",
+   "stalled": false,
+   "tickers": [],
+   "unpriced": false,
+   "withdrawn_date": null
+  },
   "2166611": {
    "amendments": 0,
    "cik": 2166611,
@@ -57253,6 +57334,45 @@
    "location": "MA",
    "marketing": false,
    "name": "Fidelity Chainlink Fund",
+   "priced_date": null,
+   "prior_attempts": 0,
+   "sector": "Not yet classified",
+   "sic": 0,
+   "stage": "filed",
+   "stalled": false,
+   "tickers": [],
+   "unpriced": false,
+   "withdrawn_date": null
+  },
+  "2166612": {
+   "amendments": 0,
+   "cik": 2166612,
+   "draft_date": null,
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2166612",
+   "effective_date": null,
+   "exchanges": [],
+   "filings": [
+    {
+     "date": "2026-12-04",
+     "form": "S-1",
+     "url": "https://www.sec.gov/Archives/edgar/data/2166612/000119312526488243/d158538ds1.htm"
+    }
+   ],
+   "first_filed": "2026-12-04",
+   "foreign": false,
+   "form": "S-1",
+   "industry": "",
+   "kind": "company",
+   "last_activity": "2026-12-04",
+   "latest": {
+    "date": "2026-12-04",
+    "form": "S-1",
+    "url": "https://www.sec.gov/Archives/edgar/data/2166612/000119312526488243/d158538ds1.htm"
+   },
+   "listing_date": null,
+   "location": "MA",
+   "marketing": false,
+   "name": "Fidelity Hyperliquid Fund",
    "priced_date": null,
    "prior_attempts": 0,
    "sector": "Not yet classified",
@@ -57441,7 +57561,7 @@
    "withdrawn_date": "2026-09-16"
   }
  },
- "index_day": "2026-12-05",
+ "index_day": "2026-12-06",
  "quarters_done": [
   "2025Q4",
   "2026Q1",

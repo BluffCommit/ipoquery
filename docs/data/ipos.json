@@ -1,12 +1,12 @@
 {
  "source": "SEC EDGAR",
- "data_changed": "2026-12-05",
+ "data_changed": "2026-12-06",
  "counts": {
   "amended": 223,
   "priced": 310,
+  "filed": 131,
   "withdrawn": 55,
-  "effective": 163,
-  "filed": 128
+  "effective": 163
  },
  "ipos": [
   {
@@ -59,9 +59,12 @@
    "cik": 2133939,
    "name": "Football Manager SPAC Inc.",
    "tickers": [
-    "FBLL"
+    "FBLL",
+    "FBLLU"
    ],
-   "exchanges": [],
+   "exchanges": [
+    "Nasdaq"
+   ],
    "sic": 6770,
    "industry": "Blank Checks",
    "sector": "Finance",
@@ -127,6 +130,84 @@
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2133939"
   },
   {
+   "cik": 2166606,
+   "name": "Fidelity NEAR Fund",
+   "tickers": [],
+   "exchanges": [],
+   "sic": 0,
+   "industry": "",
+   "sector": "Not yet classified",
+   "kind": "company",
+   "location": "MA",
+   "foreign": false,
+   "form": "S-1",
+   "stage": "filed",
+   "stalled": false,
+   "unpriced": false,
+   "first_filed": "2026-12-04",
+   "draft_date": null,
+   "amendments": 0,
+   "marketing": false,
+   "effective_date": null,
+   "listing_date": null,
+   "priced_date": null,
+   "withdrawn_date": null,
+   "last_activity": "2026-12-04",
+   "prior_attempts": 0,
+   "latest": {
+    "form": "S-1",
+    "date": "2026-12-04",
+    "url": "https://www.sec.gov/Archives/edgar/data/2166606/000119312526488249/d195049ds1.htm"
+   },
+   "filings": [
+    {
+     "form": "S-1",
+     "date": "2026-12-04",
+     "url": "https://www.sec.gov/Archives/edgar/data/2166606/000119312526488249/d195049ds1.htm"
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2166606"
+  },
+  {
+   "cik": 2166612,
+   "name": "Fidelity Hyperliquid Fund",
+   "tickers": [],
+   "exchanges": [],
+   "sic": 0,
+   "industry": "",
+   "sector": "Not yet classified",
+   "kind": "company",
+   "location": "MA",
+   "foreign": false,
+   "form": "S-1",
+   "stage": "filed",
+   "stalled": false,
+   "unpriced": false,
+   "first_filed": "2026-12-04",
+   "draft_date": null,
+   "amendments": 0,
+   "marketing": false,
+   "effective_date": null,
+   "listing_date": null,
+   "priced_date": null,
+   "withdrawn_date": null,
+   "last_activity": "2026-12-04",
+   "prior_attempts": 0,
+   "latest": {
+    "form": "S-1",
+    "date": "2026-12-04",
+    "url": "https://www.sec.gov/Archives/edgar/data/2166612/000119312526488243/d158538ds1.htm"
+   },
+   "filings": [
+    {
+     "form": "S-1",
+     "date": "2026-12-04",
+     "url": "https://www.sec.gov/Archives/edgar/data/2166612/000119312526488243/d158538ds1.htm"
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2166612"
+  },
+  {
    "amendments": 0,
    "cik": 1734750,
    "draft_date": "2020-06-30",
@@ -188,6 +269,45 @@
    ],
    "unpriced": false,
    "withdrawn_date": "2026-12-04"
+  },
+  {
+   "cik": 2166322,
+   "name": "Card Edge Technology, Inc.",
+   "tickers": [],
+   "exchanges": [],
+   "sic": 0,
+   "industry": "",
+   "sector": "Not yet classified",
+   "kind": "company",
+   "location": "NY",
+   "foreign": false,
+   "form": "S-1",
+   "stage": "filed",
+   "stalled": false,
+   "unpriced": false,
+   "first_filed": "2026-12-04",
+   "draft_date": null,
+   "amendments": 0,
+   "marketing": false,
+   "effective_date": null,
+   "listing_date": null,
+   "priced_date": null,
+   "withdrawn_date": null,
+   "last_activity": "2026-12-04",
+   "prior_attempts": 0,
+   "latest": {
+    "form": "S-1",
+    "date": "2026-12-04",
+    "url": "https://www.sec.gov/Archives/edgar/data/2166322/000118518526005793/cardedges1120326.htm"
+   },
+   "filings": [
+    {
+     "form": "S-1",
+     "date": "2026-12-04",
+     "url": "https://www.sec.gov/Archives/edgar/data/2166322/000118518526005793/cardedges1120326.htm"
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2166322"
   },
   {
    "amendments": 0,
@@ -43153,7 +43273,7 @@
    "foreign": true,
    "form": "F-1",
    "stage": "amended",
-   "stalled": false,
+   "stalled": true,
    "unpriced": false,
    "first_filed": "2025-05-20",
    "draft_date": "2024-11-12",
