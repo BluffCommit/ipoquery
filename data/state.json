@@ -19483,7 +19483,7 @@
    "sector": "Finance",
    "sic": 6770,
    "stage": "filed",
-   "stalled": false,
+   "stalled": true,
    "tickers": [],
    "unpriced": false,
    "withdrawn_date": null
@@ -57561,7 +57561,7 @@
    "withdrawn_date": "2026-09-16"
   }
  },
- "index_day": "2026-12-06",
+ "index_day": "2026-12-07",
  "quarters_done": [
   "2025Q4",
   "2026Q1",
