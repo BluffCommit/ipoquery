@@ -3508,6 +3508,16 @@
    "notes": [
     "no price range in this filing yet"
    ]
+  },
+  "1099160": {
+   "form": "S-1",
+   "date": "2026-11-24",
+   "url": "https://www.sec.gov/Archives/edgar/data/1099160/000119312526475735/d39079ds1.htm",
+   "read": "2026-12-07",
+   "result": "not confirmed",
+   "notes": [
+    "no price range in this filing yet"
+   ]
   }
  }
 }

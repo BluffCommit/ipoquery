@@ -3,10 +3,10 @@
  "data_changed": "2026-12-07",
  "counts": {
   "amended": 223,
+  "effective": 163,
   "priced": 310,
   "filed": 131,
-  "withdrawn": 55,
-  "effective": 163
+  "withdrawn": 55
  },
  "ipos": [
   {
@@ -54,6 +54,84 @@
     }
    ],
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2107904"
+  },
+  {
+   "cik": 2074409,
+   "name": "Invesco Galaxy Solana ETF",
+   "tickers": [
+    "QSOL"
+   ],
+   "exchanges": [
+    "CBOE"
+   ],
+   "sic": 6221,
+   "industry": "Commodity Contracts Brokers & Dealers",
+   "sector": "Finance",
+   "kind": "fund",
+   "location": "IL",
+   "foreign": false,
+   "form": "S-1",
+   "stage": "effective",
+   "stalled": false,
+   "unpriced": false,
+   "first_filed": "2025-06-25",
+   "draft_date": null,
+   "amendments": 3,
+   "marketing": false,
+   "effective_date": "2026-12-04",
+   "listing_date": "2025-12-12",
+   "priced_date": null,
+   "withdrawn_date": null,
+   "last_activity": "2026-12-04",
+   "prior_attempts": 0,
+   "latest": {
+    "form": "S-1/A",
+    "date": "2025-11-28",
+    "url": "https://www.sec.gov/Archives/edgar/data/2074409/000207184425000599/s1a.htm"
+   },
+   "filings": [
+    {
+     "form": "S-1",
+     "date": "2025-06-25",
+     "url": "https://www.sec.gov/Archives/edgar/data/2074409/000206159025000093/s1.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2025-08-21",
+     "url": "https://www.sec.gov/Archives/edgar/data/2074409/000113743925001022/s1a.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2025-10-31",
+     "url": "https://www.sec.gov/Archives/edgar/data/2074409/000207184425000407/igsetfs1a102025.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2025-11-28",
+     "url": "https://www.sec.gov/Archives/edgar/data/2074409/000207184425000599/s1a.htm"
+    },
+    {
+     "form": "8-A12B",
+     "date": "2025-12-09",
+     "url": "https://www.sec.gov/Archives/edgar/data/2074409/000207184425000620/8a.htm"
+    },
+    {
+     "form": "EFFECT",
+     "date": "2025-12-09",
+     "url": "https://www.sec.gov/Archives/edgar/data/2074409/999999999525003596/xslEFFECTX01/primary_doc.xml"
+    },
+    {
+     "form": "CERT",
+     "date": "2025-12-12",
+     "url": "https://www.sec.gov/Archives/edgar/data/2074409/000141783525000277/8A_Cert_QSOL.pdf"
+    },
+    {
+     "form": "EFFECT",
+     "date": "2026-12-04",
+     "url": "https://www.sec.gov/Archives/edgar/data/2074409/999999999526003708/xslEFFECTX01/primary_doc.xml"
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2074409"
   },
   {
    "cik": 2133939,
@@ -398,6 +476,99 @@
     }
    ],
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2136246"
+  },
+  {
+   "cik": 1099160,
+   "name": "BEASLEY BROADCAST GROUP INC",
+   "tickers": [
+    "BBGI"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": 4832,
+   "industry": "Radio Broadcasting Stations",
+   "sector": "Telecom and media",
+   "kind": "company",
+   "location": "FL",
+   "foreign": false,
+   "form": "S-1",
+   "stage": "effective",
+   "stalled": false,
+   "unpriced": false,
+   "first_filed": "1999-11-24",
+   "draft_date": null,
+   "amendments": 4,
+   "marketing": true,
+   "effective_date": "2026-12-04",
+   "listing_date": null,
+   "priced_date": null,
+   "withdrawn_date": null,
+   "last_activity": "2026-12-04",
+   "prior_attempts": 0,
+   "latest": {
+    "form": "S-1",
+    "date": "2026-11-24",
+    "url": "https://www.sec.gov/Archives/edgar/data/1099160/000119312526475735/d39079ds1.htm"
+   },
+   "filings": [
+    {
+     "form": "S-1",
+     "date": "1999-11-24",
+     "url": "https://www.sec.gov/Archives/edgar/data/1099160/000095013399003769/0000950133-99-003769-d1.html"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2000-01-12",
+     "url": "https://www.sec.gov/Archives/edgar/data/1099160/000095013300000048/0000950133-00-000048-d1.html"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2000-01-31",
+     "url": "https://www.sec.gov/Archives/edgar/data/1099160/000095013300000233/0000950133-00-000233-d1.html"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2000-02-11",
+     "url": "https://www.sec.gov/Archives/edgar/data/1099160/000095013300000425/0000950133-00-000425-d1.html"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2000-02-11",
+     "url": "https://www.sec.gov/Archives/edgar/data/1099160/000095013300000414/0000950133-00-000414-d1.html"
+    },
+    {
+     "form": "EFFECT",
+     "date": "2016-12-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/1099160/999999999517000007/xslEFFECTX01/primary_doc.xml"
+    },
+    {
+     "form": "EFFECT",
+     "date": "2018-07-11",
+     "url": "https://www.sec.gov/Archives/edgar/data/1099160/999999999518001763/xslEFFECTX01/primary_doc.xml"
+    },
+    {
+     "form": "FWP",
+     "date": "2018-07-24",
+     "url": "https://www.sec.gov/Archives/edgar/data/1099160/000119312518224269/d546417dfwp.htm"
+    },
+    {
+     "form": "EFFECT",
+     "date": "2026-06-04",
+     "url": "https://www.sec.gov/Archives/edgar/data/1099160/999999999526001885/xslEFFECTX01/primary_doc.xml"
+    },
+    {
+     "form": "S-1",
+     "date": "2026-11-24",
+     "url": "https://www.sec.gov/Archives/edgar/data/1099160/000119312526475735/d39079ds1.htm"
+    },
+    {
+     "form": "EFFECT",
+     "date": "2026-12-04",
+     "url": "https://www.sec.gov/Archives/edgar/data/1099160/999999999526003720/xslEFFECTX01/primary_doc.xml"
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=1099160"
   },
   {
    "cik": 2071166,
@@ -3051,94 +3222,6 @@
    "tickers": [],
    "unpriced": false,
    "withdrawn_date": "2026-11-24"
-  },
-  {
-   "cik": 1099160,
-   "name": "BEASLEY BROADCAST GROUP INC",
-   "tickers": [
-    "BBGI"
-   ],
-   "exchanges": [
-    "Nasdaq"
-   ],
-   "sic": 4832,
-   "industry": "Radio Broadcasting Stations",
-   "sector": "Telecom and media",
-   "kind": "company",
-   "location": "FL",
-   "foreign": false,
-   "form": "S-1",
-   "stage": "effective",
-   "stalled": false,
-   "unpriced": true,
-   "first_filed": "1999-11-24",
-   "draft_date": null,
-   "amendments": 4,
-   "marketing": true,
-   "effective_date": "2026-06-04",
-   "listing_date": null,
-   "priced_date": null,
-   "withdrawn_date": null,
-   "last_activity": "2026-11-24",
-   "prior_attempts": 0,
-   "latest": {
-    "form": "S-1",
-    "date": "2026-11-24",
-    "url": "https://www.sec.gov/Archives/edgar/data/1099160/000119312526475735/d39079ds1.htm"
-   },
-   "filings": [
-    {
-     "form": "S-1",
-     "date": "1999-11-24",
-     "url": "https://www.sec.gov/Archives/edgar/data/1099160/000095013399003769/0000950133-99-003769-d1.html"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2000-01-12",
-     "url": "https://www.sec.gov/Archives/edgar/data/1099160/000095013300000048/0000950133-00-000048-d1.html"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2000-01-31",
-     "url": "https://www.sec.gov/Archives/edgar/data/1099160/000095013300000233/0000950133-00-000233-d1.html"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2000-02-11",
-     "url": "https://www.sec.gov/Archives/edgar/data/1099160/000095013300000425/0000950133-00-000425-d1.html"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2000-02-11",
-     "url": "https://www.sec.gov/Archives/edgar/data/1099160/000095013300000414/0000950133-00-000414-d1.html"
-    },
-    {
-     "form": "EFFECT",
-     "date": "2016-12-30",
-     "url": "https://www.sec.gov/Archives/edgar/data/1099160/999999999517000007/xslEFFECTX01/primary_doc.xml"
-    },
-    {
-     "form": "EFFECT",
-     "date": "2018-07-11",
-     "url": "https://www.sec.gov/Archives/edgar/data/1099160/999999999518001763/xslEFFECTX01/primary_doc.xml"
-    },
-    {
-     "form": "FWP",
-     "date": "2018-07-24",
-     "url": "https://www.sec.gov/Archives/edgar/data/1099160/000119312518224269/d546417dfwp.htm"
-    },
-    {
-     "form": "EFFECT",
-     "date": "2026-06-04",
-     "url": "https://www.sec.gov/Archives/edgar/data/1099160/999999999526001885/xslEFFECTX01/primary_doc.xml"
-    },
-    {
-     "form": "S-1",
-     "date": "2026-11-24",
-     "url": "https://www.sec.gov/Archives/edgar/data/1099160/000119312526475735/d39079ds1.htm"
-    }
-   ],
-   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=1099160"
   },
   {
    "cik": 1880995,
@@ -56100,79 +56183,6 @@
    ],
    "unpriced": false,
    "withdrawn_date": null
-  },
-  {
-   "cik": 2074409,
-   "name": "Invesco Galaxy Solana ETF",
-   "tickers": [
-    "QSOL"
-   ],
-   "exchanges": [
-    "CBOE"
-   ],
-   "sic": 6221,
-   "industry": "Commodity Contracts Brokers & Dealers",
-   "sector": "Finance",
-   "kind": "fund",
-   "location": "IL",
-   "foreign": false,
-   "form": "S-1",
-   "stage": "effective",
-   "stalled": false,
-   "unpriced": true,
-   "first_filed": "2025-06-25",
-   "draft_date": null,
-   "amendments": 3,
-   "marketing": false,
-   "effective_date": "2025-12-09",
-   "listing_date": "2025-12-12",
-   "priced_date": null,
-   "withdrawn_date": null,
-   "last_activity": "2025-12-12",
-   "prior_attempts": 0,
-   "latest": {
-    "form": "S-1/A",
-    "date": "2025-11-28",
-    "url": "https://www.sec.gov/Archives/edgar/data/2074409/000207184425000599/s1a.htm"
-   },
-   "filings": [
-    {
-     "form": "S-1",
-     "date": "2025-06-25",
-     "url": "https://www.sec.gov/Archives/edgar/data/2074409/000206159025000093/s1.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2025-08-21",
-     "url": "https://www.sec.gov/Archives/edgar/data/2074409/000113743925001022/s1a.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2025-10-31",
-     "url": "https://www.sec.gov/Archives/edgar/data/2074409/000207184425000407/igsetfs1a102025.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2025-11-28",
-     "url": "https://www.sec.gov/Archives/edgar/data/2074409/000207184425000599/s1a.htm"
-    },
-    {
-     "form": "8-A12B",
-     "date": "2025-12-09",
-     "url": "https://www.sec.gov/Archives/edgar/data/2074409/000207184425000620/8a.htm"
-    },
-    {
-     "form": "EFFECT",
-     "date": "2025-12-09",
-     "url": "https://www.sec.gov/Archives/edgar/data/2074409/999999999525003596/xslEFFECTX01/primary_doc.xml"
-    },
-    {
-     "form": "CERT",
-     "date": "2025-12-12",
-     "url": "https://www.sec.gov/Archives/edgar/data/2074409/000141783525000277/8A_Cert_QSOL.pdf"
-    }
-   ],
-   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2074409"
   },
   {
    "amendments": 1,

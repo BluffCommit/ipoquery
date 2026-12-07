@@ -93,7 +93,7 @@
    "cik": 1099160,
    "draft_date": null,
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=1099160",
-   "effective_date": "2026-06-04",
+   "effective_date": "2026-12-04",
    "exchanges": [
     "Nasdaq"
    ],
@@ -147,6 +147,11 @@
      "date": "2026-11-24",
      "form": "S-1",
      "url": "https://www.sec.gov/Archives/edgar/data/1099160/000119312526475735/d39079ds1.htm"
+    },
+    {
+     "date": "2026-12-04",
+     "form": "EFFECT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1099160/999999999526003720/xslEFFECTX01/primary_doc.xml"
     }
    ],
    "first_filed": "1999-11-24",
@@ -154,7 +159,7 @@
    "form": "S-1",
    "industry": "Radio Broadcasting Stations",
    "kind": "company",
-   "last_activity": "2026-11-24",
+   "last_activity": "2026-12-04",
    "latest": {
     "date": "2026-11-24",
     "form": "S-1",
@@ -173,7 +178,7 @@
    "tickers": [
     "BBGI"
    ],
-   "unpriced": true,
+   "unpriced": false,
    "withdrawn_date": null
   },
   "1114859": {
@@ -24708,7 +24713,7 @@
    "cik": 2074409,
    "draft_date": null,
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2074409",
-   "effective_date": "2025-12-09",
+   "effective_date": "2026-12-04",
    "exchanges": [
     "CBOE"
    ],
@@ -24747,6 +24752,11 @@
      "date": "2025-12-12",
      "form": "CERT",
      "url": "https://www.sec.gov/Archives/edgar/data/2074409/000141783525000277/8A_Cert_QSOL.pdf"
+    },
+    {
+     "date": "2026-12-04",
+     "form": "EFFECT",
+     "url": "https://www.sec.gov/Archives/edgar/data/2074409/999999999526003708/xslEFFECTX01/primary_doc.xml"
     }
    ],
    "first_filed": "2025-06-25",
@@ -24754,7 +24764,7 @@
    "form": "S-1",
    "industry": "Commodity Contracts Brokers & Dealers",
    "kind": "fund",
-   "last_activity": "2025-12-12",
+   "last_activity": "2026-12-04",
    "latest": {
     "date": "2025-11-28",
     "form": "S-1/A",
@@ -24773,7 +24783,7 @@
    "tickers": [
     "QSOL"
    ],
-   "unpriced": true,
+   "unpriced": false,
    "withdrawn_date": null
   },
   "2074652": {
