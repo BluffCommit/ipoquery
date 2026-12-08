@@ -1,10 +1,10 @@
 {
  "cik": 2092291,
  "method": "auto",
- "loaded": "2026-11-25",
- "basis": "F-1 amendment filed Nov 25, 2026",
- "doc": "https://www.sec.gov/Archives/edgar/data/2092291/000118518526005610/timwoodf1a4112026.htm",
- "doc_date": "2026-11-25",
+ "loaded": "2026-12-08",
+ "basis": "F-1 amendment filed Dec 8, 2026",
+ "doc": "https://www.sec.gov/Archives/edgar/data/2092291/000118518526005845/timwoodf1a5120726.htm",
+ "doc_date": "2026-12-08",
  "offer": {
   "low": 4.0,
   "high": 6.0,
@@ -73,16 +73,10 @@
  },
  "what": "It supplies staff to airport cargo, ground handling and passenger service companies in Hong Kong.",
  "short": "Timwood",
- "proceeds": "It expects net proceeds of about US$27,510,000 at US$5.00 a share. It plans to use them for technology, hiring and growth, brand building, and general working capital.",
- "risks": [
-  "The holding company relies on its Hong Kong subsidiary for cash, and any limit on payments from it could harm the business.",
-  "Chinese rules and any future changes could hurt the Hong Kong business and sharply cut the value of the shares.",
-  "The company may become subject to Chinese rules on mergers, overseas listings and data security, and failing to comply could harm the business."
- ],
- "risks_note": "The first 3 risk factors, summarised by AI.",
+ "proceeds": "It expects net proceeds of about US$27,510,000 at a US$5.00 share price. It plans to use the money for technology to work more efficiently, hiring more talent and growing, building its brand in aviation, and general business needs.",
  "model": {
   "key": [
-   "https://www.sec.gov/Archives/edgar/data/2092291/000118518526005610/timwoodf1a4112026.htm",
+   "https://www.sec.gov/Archives/edgar/data/2092291/000118518526005845/timwoodf1a5120726.htm",
    [
     3,
     1
@@ -92,6 +86,6 @@
    "claude-sonnet-5-5",
    "claude-haiku-5-5"
   ],
-  "read": "2026-11-25"
+  "read": "2026-12-08"
  }
 }

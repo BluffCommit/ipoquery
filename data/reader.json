@@ -967,9 +967,9 @@
   },
   "2092291": {
    "form": "F-1/A",
-   "date": "2026-11-25",
-   "url": "https://www.sec.gov/Archives/edgar/data/2092291/000118518526005610/timwoodf1a4112026.htm",
-   "read": "2026-11-25",
+   "date": "2026-12-08",
+   "url": "https://www.sec.gov/Archives/edgar/data/2092291/000118518526005845/timwoodf1a5120726.htm",
+   "read": "2026-12-08",
    "result": "read",
    "found": {
     "low": 4.0,
@@ -2295,8 +2295,8 @@
   "2149773": {
    "form": "S-1",
    "date": "2026-11-17",
-   "url": "https://www.sec.gov/Archives/edgar/data/2149773/000214977326000012/Xdcs13.txt",
-   "read": "2026-12-04",
+   "url": "https://www.sec.gov/Archives/edgar/data/2149773/000214977326000012/EXFILINGFEES.htm",
+   "read": "2026-12-08",
    "result": "not confirmed",
    "notes": [
     "no price range in this filing yet"
@@ -3361,8 +3361,8 @@
   "2095898": {
    "form": "F-1",
    "date": "2026-11-20",
-   "url": "https://www.sec.gov/Archives/edgar/data/2095898/000109991026000317/form_f-1.htm",
-   "read": "2026-11-21",
+   "url": "https://www.sec.gov/Archives/edgar/data/2095898/000109991026000317/ex-107.htm",
+   "read": "2026-12-08",
    "result": "not confirmed",
    "notes": [
     "no price range in this filing yet"
@@ -3410,12 +3410,22 @@
   },
   "2107904": {
    "form": "S-1/A",
-   "date": "2026-12-04",
-   "url": "https://www.sec.gov/Archives/edgar/data/2107904/000162828026077370/libertystream-sx1a1.htm",
-   "read": "2026-12-04",
-   "result": "not confirmed",
+   "date": "2026-12-08",
+   "url": "https://www.sec.gov/Archives/edgar/data/2107904/000162828026077839/libertystream-sx1a2.htm",
+   "read": "2026-12-08",
+   "result": "read",
+   "found": {
+    "low": 6.0,
+    "high": 8.0,
+    "holder_shares": 0,
+    "company_shares": 2857143,
+    "shares_after": 12792920
+   },
+   "left_out": [
+    "the financial statements are printed in the filing but not tagged, and the printed ones have not been read yet"
+   ],
    "notes": [
-    "no price range in this filing yet"
+    "company facts file: the financial statements are not tagged with an operating or net result"
    ]
   },
   "2135148": {
@@ -3512,8 +3522,18 @@
   "1099160": {
    "form": "S-1",
    "date": "2026-11-24",
-   "url": "https://www.sec.gov/Archives/edgar/data/1099160/000119312526475735/d39079ds1.htm",
-   "read": "2026-12-07",
+   "url": "https://www.sec.gov/Archives/edgar/data/1099160/000119312526475735/d39079dexfilingfees.htm",
+   "read": "2026-12-08",
+   "result": "not confirmed",
+   "notes": [
+    "no price range in this filing yet"
+   ]
+  },
+  "1741489": {
+   "form": "S-1",
+   "date": "2026-11-27",
+   "url": "https://www.sec.gov/Archives/edgar/data/1741489/000121390026124391/ea0311704-s1_elvictor.htm",
+   "read": "2026-12-08",
    "result": "not confirmed",
    "notes": [
     "no price range in this filing yet"

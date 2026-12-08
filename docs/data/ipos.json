@@ -10,6 +10,123 @@
  },
  "ipos": [
   {
+   "cik": 2092291,
+   "name": "Timwood Holdings Ltd",
+   "tickers": [
+    "TIWD"
+   ],
+   "exchanges": [],
+   "sic": 4581,
+   "industry": "Airports, Flying Fields & Airport Terminal Services",
+   "sector": "Industrials",
+   "kind": "company",
+   "location": "Hong Kong",
+   "foreign": true,
+   "form": "F-1",
+   "stage": "amended",
+   "stalled": false,
+   "unpriced": false,
+   "first_filed": "2026-07-10",
+   "draft_date": "2025-11-05",
+   "amendments": 5,
+   "marketing": false,
+   "effective_date": null,
+   "listing_date": null,
+   "priced_date": null,
+   "withdrawn_date": null,
+   "last_activity": "2026-12-08",
+   "prior_attempts": 0,
+   "latest": {
+    "form": "F-1/A",
+    "date": "2026-12-08",
+    "url": "https://www.sec.gov/Archives/edgar/data/2092291/000118518526005845/timwoodf1a5120726.htm"
+   },
+   "filings": [
+    {
+     "form": "F-1",
+     "date": "2026-07-10",
+     "url": "https://www.sec.gov/Archives/edgar/data/2092291/000118518526002878/timwoodf1070326.htm"
+    },
+    {
+     "form": "F-1/A",
+     "date": "2026-07-31",
+     "url": "https://www.sec.gov/Archives/edgar/data/2092291/000118518526003196/timwoodf1a1073026.htm"
+    },
+    {
+     "form": "F-1/A",
+     "date": "2026-08-20",
+     "url": "https://www.sec.gov/Archives/edgar/data/2092291/000118518526003639/timwoodf1a2081826.htm"
+    },
+    {
+     "form": "F-1/A",
+     "date": "2026-10-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/2092291/000118518526005095/timwoodf1a3101226.htm"
+    },
+    {
+     "form": "F-1/A",
+     "date": "2026-11-25",
+     "url": "https://www.sec.gov/Archives/edgar/data/2092291/000118518526005610/timwoodf1a4112026.htm"
+    },
+    {
+     "form": "F-1/A",
+     "date": "2026-12-08",
+     "url": "https://www.sec.gov/Archives/edgar/data/2092291/000118518526005845/timwoodf1a5120726.htm"
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2092291"
+  },
+  {
+   "cik": 2107904,
+   "name": "LIBERTYSTREAM INFRASTRUCTURE PARTNERS INC.",
+   "tickers": [
+    "LSTM"
+   ],
+   "exchanges": [],
+   "sic": 2810,
+   "industry": "Industrial Inorganic Chemicals",
+   "sector": "Industrials",
+   "kind": "company",
+   "location": "TX",
+   "foreign": false,
+   "form": "S-1",
+   "stage": "amended",
+   "stalled": false,
+   "unpriced": false,
+   "first_filed": "2026-11-23",
+   "draft_date": "2026-08-10",
+   "amendments": 2,
+   "marketing": false,
+   "effective_date": null,
+   "listing_date": null,
+   "priced_date": null,
+   "withdrawn_date": null,
+   "last_activity": "2026-12-08",
+   "prior_attempts": 0,
+   "latest": {
+    "form": "S-1/A",
+    "date": "2026-12-08",
+    "url": "https://www.sec.gov/Archives/edgar/data/2107904/000162828026077839/libertystream-sx1a2.htm"
+   },
+   "filings": [
+    {
+     "form": "S-1",
+     "date": "2026-11-23",
+     "url": "https://www.sec.gov/Archives/edgar/data/2107904/000162828026075512/libertystream-sx1.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-12-04",
+     "url": "https://www.sec.gov/Archives/edgar/data/2107904/000162828026077370/libertystream-sx1a1.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-12-08",
+     "url": "https://www.sec.gov/Archives/edgar/data/2107904/000162828026077839/libertystream-sx1a2.htm"
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2107904"
+  },
+  {
    "cik": 2160422,
    "name": "Kartoon Studios Acquisition Corp",
    "tickers": [
@@ -76,6 +193,104 @@
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2160422"
   },
   {
+   "cik": 1741489,
+   "name": "Elvictor Group, Inc.",
+   "tickers": [
+    "ELVG"
+   ],
+   "exchanges": [
+    "OTC"
+   ],
+   "sic": 8742,
+   "industry": "Services-Management Consulting Services",
+   "sector": "Business services",
+   "kind": "company",
+   "location": "Greece",
+   "foreign": false,
+   "form": "S-1",
+   "stage": "effective",
+   "stalled": false,
+   "unpriced": false,
+   "first_filed": "2018-05-25",
+   "draft_date": null,
+   "amendments": 4,
+   "marketing": false,
+   "effective_date": "2026-12-07",
+   "listing_date": null,
+   "priced_date": null,
+   "withdrawn_date": null,
+   "last_activity": "2026-12-07",
+   "prior_attempts": 0,
+   "latest": {
+    "form": "S-1",
+    "date": "2026-11-27",
+    "url": "https://www.sec.gov/Archives/edgar/data/1741489/000121390026124391/ea0311704-s1_elvictor.htm"
+   },
+   "filings": [
+    {
+     "form": "S-1/A",
+     "date": "2018-07-05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1741489/000152013818000139/thenablers_s1a1.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2018-08-14",
+     "url": "https://www.sec.gov/Archives/edgar/data/1741489/000152013818000193/thenablers_s1a2.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2018-08-31",
+     "url": "https://www.sec.gov/Archives/edgar/data/1741489/000152013818000223/thenablers_s1a3.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2018-10-10",
+     "url": "https://www.sec.gov/Archives/edgar/data/1741489/000152013818000274/thenablers_s1a4.htm"
+    },
+    {
+     "form": "EFFECT",
+     "date": "2018-10-12",
+     "url": "https://www.sec.gov/Archives/edgar/data/1741489/999999999518002604/xslEFFECTX01/primary_doc.xml"
+    },
+    {
+     "form": "EFFECT",
+     "date": "2019-04-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/1741489/999999999519000923/xslEFFECTX01/primary_doc.xml"
+    },
+    {
+     "form": "EFFECT",
+     "date": "2019-11-26",
+     "url": "https://www.sec.gov/Archives/edgar/data/1741489/999999999519002666/xslEFFECTX01/primary_doc.xml"
+    },
+    {
+     "form": "S-1",
+     "date": "2020-04-07",
+     "url": "https://www.sec.gov/Archives/edgar/data/1741489/000152013820000151/elvg-20200407_s1.htm"
+    },
+    {
+     "form": "EFFECT",
+     "date": "2020-04-17",
+     "url": "https://www.sec.gov/Archives/edgar/data/1741489/999999999520000779/xslEFFECTX01/primary_doc.xml"
+    },
+    {
+     "form": "EFFECT",
+     "date": "2020-04-17",
+     "url": "https://www.sec.gov/Archives/edgar/data/1741489/999999999520000783/xslEFFECTX01/primary_doc.xml"
+    },
+    {
+     "form": "S-1",
+     "date": "2026-11-27",
+     "url": "https://www.sec.gov/Archives/edgar/data/1741489/000121390026124391/ea0311704-s1_elvictor.htm"
+    },
+    {
+     "form": "EFFECT",
+     "date": "2026-12-07",
+     "url": "https://www.sec.gov/Archives/edgar/data/1741489/999999999526003745/xslEFFECTX01/primary_doc.xml"
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=1741489"
+  },
+  {
    "cik": 2155673,
    "name": "Cashlin",
    "tickers": [],
@@ -109,7 +324,7 @@
     {
      "form": "S-1",
      "date": "2026-10-15",
-     "url": "https://www.sec.gov/Archives/edgar/data/2155673/000168316826007889/cashlin_s1.htm"
+     "url": "https://www.sec.gov/Archives/edgar/data/2155673/000168316826007889/cashlin_ex107.htm"
     },
     {
      "form": "S-1/A",
@@ -118,52 +333,6 @@
     }
    ],
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2155673"
-  },
-  {
-   "cik": 2107904,
-   "name": "LIBERTYSTREAM INFRASTRUCTURE PARTNERS INC.",
-   "tickers": [
-    "LSTM"
-   ],
-   "exchanges": [],
-   "sic": 2810,
-   "industry": "Industrial Inorganic Chemicals",
-   "sector": "Industrials",
-   "kind": "company",
-   "location": "TX",
-   "foreign": false,
-   "form": "S-1",
-   "stage": "amended",
-   "stalled": false,
-   "unpriced": false,
-   "first_filed": "2026-11-23",
-   "draft_date": "2026-08-10",
-   "amendments": 1,
-   "marketing": false,
-   "effective_date": null,
-   "listing_date": null,
-   "priced_date": null,
-   "withdrawn_date": null,
-   "last_activity": "2026-12-04",
-   "prior_attempts": 0,
-   "latest": {
-    "form": "S-1/A",
-    "date": "2026-12-04",
-    "url": "https://www.sec.gov/Archives/edgar/data/2107904/000162828026077370/libertystream-sx1a1.htm"
-   },
-   "filings": [
-    {
-     "form": "S-1",
-     "date": "2026-11-23",
-     "url": "https://www.sec.gov/Archives/edgar/data/2107904/000162828026075512/libertystream-sx1.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2026-12-04",
-     "url": "https://www.sec.gov/Archives/edgar/data/2107904/000162828026077370/libertystream-sx1a1.htm"
-    }
-   ],
-   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2107904"
   },
   {
    "cik": 2074409,
@@ -619,7 +788,7 @@
    "latest": {
     "form": "S-1",
     "date": "2026-11-24",
-    "url": "https://www.sec.gov/Archives/edgar/data/1099160/000119312526475735/d39079ds1.htm"
+    "url": "https://www.sec.gov/Archives/edgar/data/1099160/000119312526475735/d39079dexfilingfees.htm"
    },
    "filings": [
     {
@@ -670,7 +839,7 @@
     {
      "form": "S-1",
      "date": "2026-11-24",
-     "url": "https://www.sec.gov/Archives/edgar/data/1099160/000119312526475735/d39079ds1.htm"
+     "url": "https://www.sec.gov/Archives/edgar/data/1099160/000119312526475735/d39079dexfilingfees.htm"
     },
     {
      "form": "EFFECT",
@@ -1151,7 +1320,7 @@
     {
      "form": "S-1",
      "date": "2026-08-17",
-     "url": "https://www.sec.gov/Archives/edgar/data/1793497/000121390026090839/ea0291255-s1_vstrust.htm"
+     "url": "https://www.sec.gov/Archives/edgar/data/1793497/000121390026090839/ea029125503ex-fee.htm"
     },
     {
      "form": "S-1/A",
@@ -1516,7 +1685,7 @@
     {
      "form": "S-1",
      "date": "2026-07-29",
-     "url": "https://www.sec.gov/Archives/edgar/data/2142855/000121390026082502/ea0299258-01.htm"
+     "url": "https://www.sec.gov/Archives/edgar/data/2142855/000121390026082502/ea029925801ex-fee.htm"
     },
     {
      "form": "S-1/A",
@@ -2390,104 +2559,6 @@
    "withdrawn_date": "2026-11-27"
   },
   {
-   "cik": 1741489,
-   "name": "Elvictor Group, Inc.",
-   "tickers": [
-    "ELVG"
-   ],
-   "exchanges": [
-    "OTC"
-   ],
-   "sic": 8742,
-   "industry": "Services-Management Consulting Services",
-   "sector": "Business services",
-   "kind": "company",
-   "location": "Greece",
-   "foreign": false,
-   "form": "S-1",
-   "stage": "effective",
-   "stalled": false,
-   "unpriced": true,
-   "first_filed": "2018-05-25",
-   "draft_date": null,
-   "amendments": 4,
-   "marketing": false,
-   "effective_date": "2020-04-17",
-   "listing_date": null,
-   "priced_date": null,
-   "withdrawn_date": null,
-   "last_activity": "2026-11-27",
-   "prior_attempts": 0,
-   "latest": {
-    "form": "S-1",
-    "date": "2026-11-27",
-    "url": "https://www.sec.gov/Archives/edgar/data/1741489/000121390026124391/ea0311704-s1_elvictor.htm"
-   },
-   "filings": [
-    {
-     "form": "S-1",
-     "date": "2018-05-25",
-     "url": "https://www.sec.gov/Archives/edgar/data/1741489/000152013818000110/thenablers_s1.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2018-07-05",
-     "url": "https://www.sec.gov/Archives/edgar/data/1741489/000152013818000139/thenablers_s1a1.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2018-08-14",
-     "url": "https://www.sec.gov/Archives/edgar/data/1741489/000152013818000193/thenablers_s1a2.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2018-08-31",
-     "url": "https://www.sec.gov/Archives/edgar/data/1741489/000152013818000223/thenablers_s1a3.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2018-10-10",
-     "url": "https://www.sec.gov/Archives/edgar/data/1741489/000152013818000274/thenablers_s1a4.htm"
-    },
-    {
-     "form": "EFFECT",
-     "date": "2018-10-12",
-     "url": "https://www.sec.gov/Archives/edgar/data/1741489/999999999518002604/xslEFFECTX01/primary_doc.xml"
-    },
-    {
-     "form": "EFFECT",
-     "date": "2019-04-30",
-     "url": "https://www.sec.gov/Archives/edgar/data/1741489/999999999519000923/xslEFFECTX01/primary_doc.xml"
-    },
-    {
-     "form": "EFFECT",
-     "date": "2019-11-26",
-     "url": "https://www.sec.gov/Archives/edgar/data/1741489/999999999519002666/xslEFFECTX01/primary_doc.xml"
-    },
-    {
-     "form": "S-1",
-     "date": "2020-04-07",
-     "url": "https://www.sec.gov/Archives/edgar/data/1741489/000152013820000151/elvg-20200407_s1.htm"
-    },
-    {
-     "form": "EFFECT",
-     "date": "2020-04-17",
-     "url": "https://www.sec.gov/Archives/edgar/data/1741489/999999999520000779/xslEFFECTX01/primary_doc.xml"
-    },
-    {
-     "form": "EFFECT",
-     "date": "2020-04-17",
-     "url": "https://www.sec.gov/Archives/edgar/data/1741489/999999999520000783/xslEFFECTX01/primary_doc.xml"
-    },
-    {
-     "form": "S-1",
-     "date": "2026-11-27",
-     "url": "https://www.sec.gov/Archives/edgar/data/1741489/000121390026124391/ea0311704-s1_elvictor.htm"
-    }
-   ],
-   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=1741489"
-  },
-  {
    "cik": 2087087,
    "name": "Black Spade Acquisition III Co",
    "tickers": [
@@ -2573,67 +2644,6 @@
     }
    ],
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2087087"
-  },
-  {
-   "cik": 2092291,
-   "name": "Timwood Holdings Ltd",
-   "tickers": [
-    "TIWD"
-   ],
-   "exchanges": [],
-   "sic": 4581,
-   "industry": "Airports, Flying Fields & Airport Terminal Services",
-   "sector": "Industrials",
-   "kind": "company",
-   "location": "Hong Kong",
-   "foreign": true,
-   "form": "F-1",
-   "stage": "amended",
-   "stalled": false,
-   "unpriced": false,
-   "first_filed": "2026-07-10",
-   "draft_date": "2025-11-05",
-   "amendments": 4,
-   "marketing": false,
-   "effective_date": null,
-   "listing_date": null,
-   "priced_date": null,
-   "withdrawn_date": null,
-   "last_activity": "2026-11-25",
-   "prior_attempts": 0,
-   "latest": {
-    "form": "F-1/A",
-    "date": "2026-11-25",
-    "url": "https://www.sec.gov/Archives/edgar/data/2092291/000118518526005610/timwoodf1a4112026.htm"
-   },
-   "filings": [
-    {
-     "form": "F-1",
-     "date": "2026-07-10",
-     "url": "https://www.sec.gov/Archives/edgar/data/2092291/000118518526002878/timwoodf1070326.htm"
-    },
-    {
-     "form": "F-1/A",
-     "date": "2026-07-31",
-     "url": "https://www.sec.gov/Archives/edgar/data/2092291/000118518526003196/timwoodf1a1073026.htm"
-    },
-    {
-     "form": "F-1/A",
-     "date": "2026-08-20",
-     "url": "https://www.sec.gov/Archives/edgar/data/2092291/000118518526003639/timwoodf1a2081826.htm"
-    },
-    {
-     "form": "F-1/A",
-     "date": "2026-10-30",
-     "url": "https://www.sec.gov/Archives/edgar/data/2092291/000118518526005095/timwoodf1a3101226.htm"
-    },
-    {
-     "form": "F-1/A",
-     "date": "2026-11-25",
-     "url": "https://www.sec.gov/Archives/edgar/data/2092291/000118518526005610/timwoodf1a4112026.htm"
-    }
-   ],
-   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2092291"
   },
   {
    "cik": 2135148,
@@ -3635,18 +3645,18 @@
    "latest": {
     "form": "F-1",
     "date": "2026-11-20",
-    "url": "https://www.sec.gov/Archives/edgar/data/2095898/000109991026000317/form_f-1.htm"
+    "url": "https://www.sec.gov/Archives/edgar/data/2095898/000109991026000317/ex-107.htm"
    },
    "filings": [
     {
      "form": "F-1",
      "date": "2025-11-25",
-     "url": "https://www.sec.gov/Archives/edgar/data/2095898/000109991025000246/tongda.htm"
+     "url": "https://www.sec.gov/Archives/edgar/data/2095898/000109991025000246/ex-107.htm"
     },
     {
      "form": "F-1",
      "date": "2026-11-20",
-     "url": "https://www.sec.gov/Archives/edgar/data/2095898/000109991026000317/form_f-1.htm"
+     "url": "https://www.sec.gov/Archives/edgar/data/2095898/000109991026000317/ex-107.htm"
     }
    ],
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2095898"
@@ -4634,28 +4644,28 @@
    "latest": {
     "form": "S-1",
     "date": "2026-11-17",
-    "url": "https://www.sec.gov/Archives/edgar/data/2149773/000214977326000012/Xdcs13.txt"
+    "url": "https://www.sec.gov/Archives/edgar/data/2149773/000214977326000012/EXFILINGFEES.htm"
    },
    "filings": [
     {
      "form": "S-1",
      "date": "2026-08-31",
-     "url": "https://www.sec.gov/Archives/edgar/data/2149773/000214977326000008/forms1new2.txt"
+     "url": "https://www.sec.gov/Archives/edgar/data/2149773/000214977326000008/EXFILINGFEES.htm"
     },
     {
      "form": "S-1",
      "date": "2026-11-13",
-     "url": "https://www.sec.gov/Archives/edgar/data/2149773/000214977326000010/Xdcs12.txt"
+     "url": "https://www.sec.gov/Archives/edgar/data/2149773/000214977326000010/EXFILINGFEES.htm"
     },
     {
      "form": "S-1",
      "date": "2026-11-16",
-     "url": "https://www.sec.gov/Archives/edgar/data/2149773/000214977326000011/Xdcs13.txt"
+     "url": "https://www.sec.gov/Archives/edgar/data/2149773/000214977326000011/EXFILINGFEES.htm"
     },
     {
      "form": "S-1",
      "date": "2026-11-17",
-     "url": "https://www.sec.gov/Archives/edgar/data/2149773/000214977326000012/Xdcs13.txt"
+     "url": "https://www.sec.gov/Archives/edgar/data/2149773/000214977326000012/EXFILINGFEES.htm"
     }
    ],
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2149773"
@@ -11278,7 +11288,7 @@
     {
      "form": "S-1",
      "date": "2026-07-29",
-     "url": "https://www.sec.gov/Archives/edgar/data/1658678/000121390026082719/ea0299458-s1_biostem.htm"
+     "url": "https://www.sec.gov/Archives/edgar/data/1658678/000121390026082719/ea029945801ex-fee.htm"
     },
     {
      "form": "CERT",
@@ -18008,18 +18018,18 @@
    "latest": {
     "form": "F-1/A",
     "date": "2026-08-18",
-    "url": "https://www.sec.gov/Archives/edgar/data/2113060/000119312526355643/d36013df1a.htm"
+    "url": "https://www.sec.gov/Archives/edgar/data/2113060/000119312526355643/d36013dexfilingfees.htm"
    },
    "filings": [
     {
      "form": "F-1",
      "date": "2026-08-03",
-     "url": "https://www.sec.gov/Archives/edgar/data/2113060/000119312526330877/d36013df1.htm"
+     "url": "https://www.sec.gov/Archives/edgar/data/2113060/000119312526330877/d36013dexfilingfees.htm"
     },
     {
      "form": "F-1/A",
      "date": "2026-08-18",
-     "url": "https://www.sec.gov/Archives/edgar/data/2113060/000119312526355643/d36013df1a.htm"
+     "url": "https://www.sec.gov/Archives/edgar/data/2113060/000119312526355643/d36013dexfilingfees.htm"
     },
     {
      "form": "EFFECT",
@@ -33246,7 +33256,7 @@
     {
      "form": "S-1",
      "date": "2026-03-13",
-     "url": "https://www.sec.gov/Archives/edgar/data/1751783/000110465926027671/tm268293d1_s1.htm"
+     "url": "https://www.sec.gov/Archives/edgar/data/1751783/000110465926027671/tm268293d1_exfilingfees.htm"
     },
     {
      "form": "S-1/A",

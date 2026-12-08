@@ -1,0 +1,146 @@
+{
+ "cik": 2107904,
+ "method": "auto",
+ "loaded": "2026-12-08",
+ "basis": "S-1 amendment filed Dec 8, 2026",
+ "doc": "https://www.sec.gov/Archives/edgar/data/2107904/000162828026077839/libertystream-sx1a2.htm",
+ "doc_date": "2026-12-08",
+ "offer": {
+  "low": 6.0,
+  "high": 8.0,
+  "holder_shares": 0,
+  "company_shares": 2857143,
+  "shares_after": 12792920
+ },
+ "exchange": "Nasdaq",
+ "checks": [
+  {
+   "item": "Price range",
+   "how": "the midpoint used elsewhere in the filing matches the range on the cover"
+  },
+  {
+   "item": "No existing holder is selling",
+   "how": "the cover page and summary do not mention selling holders"
+  },
+  {
+   "item": "Shares sold by the company",
+   "how": "stated on the cover and again in the offering summary"
+  },
+  {
+   "item": "Shares outstanding after the offering",
+   "how": "from the offering summary; larger than the number sold"
+  },
+  {
+   "item": "Revenue and results",
+   "how": "two AI readers gave the same figures, and each is printed in the filing",
+   "by": "model"
+  }
+ ],
+ "hidden": [
+  {
+   "item": "What earlier rounds paid",
+   "why": "the readers found no prices for the company's preferred stock",
+   "by": "model"
+  },
+  {
+   "item": "When insiders can sell",
+   "why": "the two AI readers did not agree on the lock-up, or gave a number that is not in the filing",
+   "by": "model"
+  }
+ ],
+ "range_set": "2026-12-08",
+ "financials": {
+  "unit": "USD millions",
+  "measure": "net",
+  "years": [
+   {
+    "label": "2024",
+    "revenue": null,
+    "operating": -6.028
+   },
+   {
+    "label": "2025",
+    "revenue": null,
+    "operating": -13.526
+   }
+  ],
+  "ytd": {
+   "label": "Jan to Sep 2026",
+   "revenue": null,
+   "operating": -18.659,
+   "prior_label": "Jan to Sep 2025",
+   "prior_revenue": null,
+   "prior_operating": -5.045
+  },
+  "facts": [
+   {
+    "value": 3.164,
+    "label": "cash on Sep 30, 2026"
+   }
+  ],
+  "by": "model"
+ },
+ "others": [
+  {
+   "name": "Alex Wylie",
+   "role": "President, chief executive, director",
+   "before": 628965,
+   "sold": 0
+  },
+  {
+   "name": "Pathfinder Asset Management Ltd.",
+   "role": "Investor holding more than 5%",
+   "before": 511357,
+   "sold": 0
+  },
+  {
+   "name": "Andrew Leslie",
+   "role": "Named executive officer or director",
+   "before": 50000,
+   "sold": 0
+  },
+  {
+   "name": "Eamon Hurley",
+   "role": "Named executive officer or director",
+   "before": 46909,
+   "sold": 0
+  },
+  {
+   "name": "Morgan Tiernan",
+   "role": "Former chief financial officer",
+   "before": 44869,
+   "sold": 0
+  },
+  {
+   "name": "John McEwen",
+   "role": "Former named executive officer or director",
+   "before": 12000,
+   "sold": 0
+  }
+ ],
+ "what": "It is building a business that pulls lithium out of oilfield wastewater and refines it into battery-grade lithium carbonate.",
+ "short": "LibertyStream",
+ "proceeds": "It plans to use the money to build its Freedom 1 lithium plant in the Midland Basin. About $9.9 million is for equipment and construction, $1.2 million for other on-site equipment, and $4.1 million for day-to-day costs.",
+ "risks": [
+  "The company has lost money since it began, expects more losses, and its auditor has doubts it can keep operating.",
+  "It needs a lot of money to expand across the United States and may not be able to raise it.",
+  "It may not be able to carry out its business plan successfully.",
+  "Its technology is new, and may not work at the cost or speed expected, or find a market.",
+  "It may not be able to use its lithium extraction technology on a large commercial scale."
+ ],
+ "risks_note": "The first 5 risk factors, summarised by AI.",
+ "model": {
+  "key": [
+   "https://www.sec.gov/Archives/edgar/data/2107904/000162828026077839/libertystream-sx1a2.htm",
+   [
+    3,
+    1
+   ]
+  ],
+  "readers": [
+   "claude-sonnet-5-5",
+   "claude-haiku-5-5"
+  ],
+  "read": "2026-12-08"
+ }
+}
