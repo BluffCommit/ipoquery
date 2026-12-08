@@ -275,10 +275,22 @@
    "items": []
   },
   "2047859": {
-   "checked": "",
+   "checked": "2026-12-08T04:31",
    "name": "Speed",
-   "items": [],
-   "problem": "HTTPError: HTTP Error 429: Too Many Requests"
+   "items": [
+    {
+     "title": "Trump signs bill to speed up permitting for energy projects, promising $1. 5T in investment",
+     "source": "wyomingnews.com",
+     "date": "2026-12-04",
+     "url": "http://www.wyomingnews.com/news/from_the_wire/trump-signs-bill-to-speed-up-permitting-for-energy-projects-promising-1-5t-in-investment/article_30fb4c4d-7602-51ac-9247-c52ae1949424.html"
+    },
+    {
+     "title": "President Trump signs bill to speed up permitting for energy projects, promising $1. 5T in investment",
+     "source": "gazette.com",
+     "date": "2026-12-04",
+     "url": "https://gazette.com/2026/12/03/120426-news-infrastructure/"
+    }
+   ]
   },
   "2108686": {
    "checked": "2026-12-06T18:02",

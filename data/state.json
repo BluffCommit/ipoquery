@@ -38537,7 +38537,9 @@
    "sic": 7374,
    "stage": "filed",
    "stalled": false,
-   "tickers": [],
+   "tickers": [
+    "TDHG"
+   ],
    "unpriced": false,
    "withdrawn_date": null
   },
@@ -46758,7 +46760,7 @@
    "sector": "Finance",
    "sic": 6770,
    "stage": "filed",
-   "stalled": false,
+   "stalled": true,
    "tickers": [],
    "unpriced": false,
    "withdrawn_date": null
@@ -47857,7 +47859,7 @@
    "sector": "Health care",
    "sic": 8090,
    "stage": "filed",
-   "stalled": false,
+   "stalled": true,
    "tickers": [],
    "unpriced": false,
    "withdrawn_date": null
@@ -53057,7 +53059,9 @@
    "draft_date": null,
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2137779",
    "effective_date": "2026-12-01",
-   "exchanges": [],
+   "exchanges": [
+    "Nasdaq"
+   ],
    "filings": [
     {
      "date": "2026-11-09",
@@ -53106,7 +53110,9 @@
    "sic": 6770,
    "stage": "priced",
    "stalled": false,
-   "tickers": [],
+   "tickers": [
+    "RACV"
+   ],
    "unpriced": false,
    "withdrawn_date": null
   },
@@ -56454,7 +56460,7 @@
    "withdrawn_date": null
   },
   "2155673": {
-   "amendments": 0,
+   "amendments": 1,
    "cik": 2155673,
    "draft_date": null,
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2155673",
@@ -56465,18 +56471,23 @@
      "date": "2026-10-15",
      "form": "S-1",
      "url": "https://www.sec.gov/Archives/edgar/data/2155673/000168316826007889/cashlin_s1.htm"
+    },
+    {
+     "date": "2026-12-07",
+     "form": "S-1/A",
+     "url": "https://www.sec.gov/Archives/edgar/data/2155673/000168316826009332/cashlin_s1a1.htm"
     }
    ],
    "first_filed": "2026-10-15",
    "foreign": true,
    "form": "S-1",
-   "industry": "",
+   "industry": "Services-Prepackaged Software",
    "kind": "company",
-   "last_activity": "2026-10-15",
+   "last_activity": "2026-12-07",
    "latest": {
-    "date": "2026-10-15",
-    "form": "S-1",
-    "url": "https://www.sec.gov/Archives/edgar/data/2155673/000168316826007889/cashlin_s1.htm"
+    "date": "2026-12-07",
+    "form": "S-1/A",
+    "url": "https://www.sec.gov/Archives/edgar/data/2155673/000168316826009332/cashlin_s1a1.htm"
    },
    "listing_date": null,
    "location": "United Kingdom",
@@ -56484,9 +56495,9 @@
    "name": "Cashlin",
    "priced_date": null,
    "prior_attempts": 0,
-   "sector": "Not yet classified",
-   "sic": 0,
-   "stage": "filed",
+   "sector": "Software and internet",
+   "sic": 7372,
+   "stage": "amended",
    "stalled": false,
    "tickers": [],
    "unpriced": false,
@@ -57060,7 +57071,7 @@
    "withdrawn_date": null
   },
   "2160422": {
-   "amendments": 2,
+   "amendments": 3,
    "cik": 2160422,
    "draft_date": "2026-10-16",
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2160422",
@@ -57091,6 +57102,11 @@
      "date": "2026-12-01",
      "form": "CERT",
      "url": "https://www.sec.gov/Archives/edgar/data/2160422/000087666126000976/KACQU120126.pdf"
+    },
+    {
+     "date": "2026-12-07",
+     "form": "S-1/A",
+     "url": "https://www.sec.gov/Archives/edgar/data/2160422/000110465926135046/tmb-20261207xs1a.htm"
     }
    ],
    "first_filed": "2026-11-05",
@@ -57098,11 +57114,11 @@
    "form": "S-1",
    "industry": "Blank Checks",
    "kind": "spac",
-   "last_activity": "2026-12-01",
+   "last_activity": "2026-12-07",
    "latest": {
-    "date": "2026-11-25",
+    "date": "2026-12-07",
     "form": "S-1/A",
-    "url": "https://www.sec.gov/Archives/edgar/data/2160422/000110465926132022/tm2627415-8_s1a.htm"
+    "url": "https://www.sec.gov/Archives/edgar/data/2160422/000110465926135046/tmb-20261207xs1a.htm"
    },
    "listing_date": "2026-12-01",
    "location": "CA",
@@ -57571,7 +57587,7 @@
    "withdrawn_date": "2026-09-16"
   }
  },
- "index_day": "2026-12-07",
+ "index_day": "2026-12-08",
  "quarters_done": [
   "2025Q4",
   "2026Q1",

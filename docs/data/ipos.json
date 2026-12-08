@@ -1,14 +1,124 @@
 {
  "source": "SEC EDGAR",
- "data_changed": "2026-12-07",
+ "data_changed": "2026-12-08",
  "counts": {
-  "amended": 223,
+  "amended": 224,
   "effective": 163,
   "priced": 310,
-  "filed": 131,
+  "filed": 130,
   "withdrawn": 55
  },
  "ipos": [
+  {
+   "cik": 2160422,
+   "name": "Kartoon Studios Acquisition Corp",
+   "tickers": [
+    "KACQ"
+   ],
+   "exchanges": [],
+   "sic": 6770,
+   "industry": "Blank Checks",
+   "sector": "Finance",
+   "kind": "spac",
+   "location": "CA",
+   "foreign": false,
+   "form": "S-1",
+   "stage": "amended",
+   "stalled": false,
+   "unpriced": false,
+   "first_filed": "2026-11-05",
+   "draft_date": "2026-10-16",
+   "amendments": 3,
+   "marketing": false,
+   "effective_date": null,
+   "listing_date": "2026-12-01",
+   "priced_date": null,
+   "withdrawn_date": null,
+   "last_activity": "2026-12-07",
+   "prior_attempts": 0,
+   "latest": {
+    "form": "S-1/A",
+    "date": "2026-12-07",
+    "url": "https://www.sec.gov/Archives/edgar/data/2160422/000110465926135046/tmb-20261207xs1a.htm"
+   },
+   "filings": [
+    {
+     "form": "S-1",
+     "date": "2026-11-05",
+     "url": "https://www.sec.gov/Archives/edgar/data/2160422/000110465926123104/tmb-20261105xs1.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-11-23",
+     "url": "https://www.sec.gov/Archives/edgar/data/2160422/000110465926131085/tmb-20261123xs1a.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-11-25",
+     "url": "https://www.sec.gov/Archives/edgar/data/2160422/000110465926132022/tm2627415-8_s1a.htm"
+    },
+    {
+     "form": "8-A12B",
+     "date": "2026-12-01",
+     "url": "https://www.sec.gov/Archives/edgar/data/2160422/000110465926133195/tm2627415d13_8a12b.htm"
+    },
+    {
+     "form": "CERT",
+     "date": "2026-12-01",
+     "url": "https://www.sec.gov/Archives/edgar/data/2160422/000087666126000976/KACQU120126.pdf"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-12-07",
+     "url": "https://www.sec.gov/Archives/edgar/data/2160422/000110465926135046/tmb-20261207xs1a.htm"
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2160422"
+  },
+  {
+   "cik": 2155673,
+   "name": "Cashlin",
+   "tickers": [],
+   "exchanges": [],
+   "sic": 7372,
+   "industry": "Services-Prepackaged Software",
+   "sector": "Software and internet",
+   "kind": "company",
+   "location": "United Kingdom",
+   "foreign": true,
+   "form": "S-1",
+   "stage": "amended",
+   "stalled": false,
+   "unpriced": false,
+   "first_filed": "2026-10-15",
+   "draft_date": null,
+   "amendments": 1,
+   "marketing": false,
+   "effective_date": null,
+   "listing_date": null,
+   "priced_date": null,
+   "withdrawn_date": null,
+   "last_activity": "2026-12-07",
+   "prior_attempts": 0,
+   "latest": {
+    "form": "S-1/A",
+    "date": "2026-12-07",
+    "url": "https://www.sec.gov/Archives/edgar/data/2155673/000168316826009332/cashlin_s1a1.htm"
+   },
+   "filings": [
+    {
+     "form": "S-1",
+     "date": "2026-10-15",
+     "url": "https://www.sec.gov/Archives/edgar/data/2155673/000168316826007889/cashlin_s1.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-12-07",
+     "url": "https://www.sec.gov/Archives/edgar/data/2155673/000168316826009332/cashlin_s1a1.htm"
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2155673"
+  },
   {
    "cik": 2107904,
    "name": "LIBERTYSTREAM INFRASTRUCTURE PARTNERS INC.",
@@ -1064,8 +1174,12 @@
   {
    "cik": 2137779,
    "name": "Research Alliance Corp V",
-   "tickers": [],
-   "exchanges": [],
+   "tickers": [
+    "RACV"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
    "sic": 6770,
    "industry": "Blank Checks",
    "sector": "Finance",
@@ -1451,67 +1565,6 @@
     }
    ],
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2142855"
-  },
-  {
-   "cik": 2160422,
-   "name": "Kartoon Studios Acquisition Corp",
-   "tickers": [
-    "KACQ"
-   ],
-   "exchanges": [],
-   "sic": 6770,
-   "industry": "Blank Checks",
-   "sector": "Finance",
-   "kind": "spac",
-   "location": "CA",
-   "foreign": false,
-   "form": "S-1",
-   "stage": "amended",
-   "stalled": false,
-   "unpriced": false,
-   "first_filed": "2026-11-05",
-   "draft_date": "2026-10-16",
-   "amendments": 2,
-   "marketing": false,
-   "effective_date": null,
-   "listing_date": "2026-12-01",
-   "priced_date": null,
-   "withdrawn_date": null,
-   "last_activity": "2026-12-01",
-   "prior_attempts": 0,
-   "latest": {
-    "form": "S-1/A",
-    "date": "2026-11-25",
-    "url": "https://www.sec.gov/Archives/edgar/data/2160422/000110465926132022/tm2627415-8_s1a.htm"
-   },
-   "filings": [
-    {
-     "form": "S-1",
-     "date": "2026-11-05",
-     "url": "https://www.sec.gov/Archives/edgar/data/2160422/000110465926123104/tmb-20261105xs1.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2026-11-23",
-     "url": "https://www.sec.gov/Archives/edgar/data/2160422/000110465926131085/tmb-20261123xs1a.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2026-11-25",
-     "url": "https://www.sec.gov/Archives/edgar/data/2160422/000110465926132022/tm2627415-8_s1a.htm"
-    },
-    {
-     "form": "8-A12B",
-     "date": "2026-12-01",
-     "url": "https://www.sec.gov/Archives/edgar/data/2160422/000110465926133195/tm2627415d13_8a12b.htm"
-    },
-    {
-     "form": "CERT",
-     "date": "2026-12-01",
-     "url": "https://www.sec.gov/Archives/edgar/data/2160422/000087666126000976/KACQU120126.pdf"
-    }
-   ],
-   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2160422"
   },
   {
    "amendments": 2,
@@ -3555,7 +3608,9 @@
   {
    "cik": 2095898,
    "name": "Tongda International Group Co., Ltd",
-   "tickers": [],
+   "tickers": [
+    "TDHG"
+   ],
    "exchanges": [],
    "sic": 7374,
    "industry": "Services-Computer Processing & Data Preparation",
@@ -8515,72 +8570,72 @@
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=1941189"
   },
   {
+   "amendments": 1,
    "cik": 1806540,
-   "name": "Lycia Therapeutics, Inc.",
-   "tickers": [
-    "LYCA"
-   ],
+   "draft_date": "2026-07-02",
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=1806540",
+   "effective_date": "2026-10-22",
    "exchanges": [
     "Nasdaq"
    ],
-   "sic": 2836,
-   "industry": "Biological Products, (No Diagnostic Substances)",
-   "sector": "Biotech and pharma",
-   "kind": "company",
-   "location": "CA",
-   "foreign": false,
-   "form": "S-1",
-   "stage": "priced",
-   "stalled": false,
-   "unpriced": false,
-   "first_filed": "2026-10-05",
-   "draft_date": "2026-07-02",
-   "amendments": 1,
-   "marketing": false,
-   "effective_date": "2026-10-22",
-   "listing_date": "2026-10-22",
-   "priced_date": "2026-10-23",
-   "withdrawn_date": null,
-   "last_activity": "2026-10-23",
-   "prior_attempts": 0,
-   "latest": {
-    "form": "424B4",
-    "date": "2026-10-23",
-    "url": "https://www.sec.gov/Archives/edgar/data/1806540/000162828026067048/lyciatherapeutics-424b4.htm"
-   },
    "filings": [
     {
-     "form": "S-1",
      "date": "2026-10-05",
+     "form": "S-1",
      "url": "https://www.sec.gov/Archives/edgar/data/1806540/000162828026064973/lyciatherapeutics-drsa2.htm"
     },
     {
-     "form": "S-1/A",
      "date": "2026-10-20",
+     "form": "S-1/A",
      "url": "https://www.sec.gov/Archives/edgar/data/1806540/000162828026066381/lyciatherapeutics-sx1a.htm"
     },
     {
-     "form": "8-A12B",
      "date": "2026-10-20",
+     "form": "8-A12B",
      "url": "https://www.sec.gov/Archives/edgar/data/1806540/000162828026066384/lyciatherapeutics-form8xa1.htm"
     },
     {
-     "form": "CERT",
      "date": "2026-10-22",
+     "form": "CERT",
      "url": "https://www.sec.gov/Archives/edgar/data/1806540/000135445726001015/LYCA_8A_Cert_0001806540.pdf"
     },
     {
-     "form": "EFFECT",
      "date": "2026-10-22",
+     "form": "EFFECT",
      "url": "https://www.sec.gov/Archives/edgar/data/1806540/999999999526003321/xslEFFECTX01/primary_doc.xml"
     },
     {
-     "form": "424B4",
      "date": "2026-10-23",
+     "form": "424B4",
      "url": "https://www.sec.gov/Archives/edgar/data/1806540/000162828026067048/lyciatherapeutics-424b4.htm"
     }
    ],
-   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=1806540"
+   "first_filed": "2026-10-05",
+   "foreign": false,
+   "form": "S-1",
+   "industry": "Biological Products, (No Diagnostic Substances)",
+   "kind": "company",
+   "last_activity": "2026-10-23",
+   "latest": {
+    "date": "2026-10-23",
+    "form": "424B4",
+    "url": "https://www.sec.gov/Archives/edgar/data/1806540/000162828026067048/lyciatherapeutics-424b4.htm"
+   },
+   "listing_date": "2026-10-22",
+   "location": "CA",
+   "marketing": false,
+   "name": "Lycia Therapeutics, Inc.",
+   "priced_date": "2026-10-23",
+   "prior_attempts": 0,
+   "sector": "Biotech and pharma",
+   "sic": 2836,
+   "stage": "priced",
+   "stalled": false,
+   "tickers": [
+    "LYCA"
+   ],
+   "unpriced": false,
+   "withdrawn_date": null
   },
   {
    "cik": 2029297,
@@ -10328,45 +10383,6 @@
     }
    ],
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2120204"
-  },
-  {
-   "cik": 2155673,
-   "name": "Cashlin",
-   "tickers": [],
-   "exchanges": [],
-   "sic": 0,
-   "industry": "",
-   "sector": "Not yet classified",
-   "kind": "company",
-   "location": "United Kingdom",
-   "foreign": true,
-   "form": "S-1",
-   "stage": "filed",
-   "stalled": false,
-   "unpriced": false,
-   "first_filed": "2026-10-15",
-   "draft_date": null,
-   "amendments": 0,
-   "marketing": false,
-   "effective_date": null,
-   "listing_date": null,
-   "priced_date": null,
-   "withdrawn_date": null,
-   "last_activity": "2026-10-15",
-   "prior_attempts": 0,
-   "latest": {
-    "form": "S-1",
-    "date": "2026-10-15",
-    "url": "https://www.sec.gov/Archives/edgar/data/2155673/000168316826007889/cashlin_s1.htm"
-   },
-   "filings": [
-    {
-     "form": "S-1",
-     "date": "2026-10-15",
-     "url": "https://www.sec.gov/Archives/edgar/data/2155673/000168316826007889/cashlin_s1.htm"
-    }
-   ],
-   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2155673"
   },
   {
    "amendments": 3,
@@ -42787,7 +42803,7 @@
    "foreign": true,
    "form": "F-1",
    "stage": "filed",
-   "stalled": false,
+   "stalled": true,
    "unpriced": false,
    "first_filed": "2026-03-12",
    "draft_date": null,
@@ -43059,7 +43075,7 @@
    "foreign": true,
    "form": "F-1",
    "stage": "filed",
-   "stalled": false,
+   "stalled": true,
    "unpriced": false,
    "first_filed": "2026-03-12",
    "draft_date": null,
