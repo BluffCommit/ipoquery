@@ -3411,21 +3411,11 @@
   "2107904": {
    "form": "S-1/A",
    "date": "2026-12-08",
-   "url": "https://www.sec.gov/Archives/edgar/data/2107904/000162828026077839/libertystream-sx1a2.htm",
-   "read": "2026-12-08",
-   "result": "read",
-   "found": {
-    "low": 6.0,
-    "high": 8.0,
-    "holder_shares": 0,
-    "company_shares": 2857143,
-    "shares_after": 12792920
-   },
-   "left_out": [
-    "the financial statements are printed in the filing but not tagged, and the printed ones have not been read yet"
-   ],
+   "url": "https://www.sec.gov/Archives/edgar/data/2107904/000162828026077839/exfilingfeess1a2.htm",
+   "read": "2026-12-09",
+   "result": "not confirmed",
    "notes": [
-    "company facts file: the financial statements are not tagged with an operating or net result"
+    "no price range in this filing yet"
    ]
   },
   "2135148": {
