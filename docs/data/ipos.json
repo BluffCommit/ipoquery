@@ -2,13 +2,311 @@
  "source": "SEC EDGAR",
  "data_changed": "2026-12-09",
  "counts": {
-  "amended": 224,
   "effective": 163,
+  "amended": 224,
   "priced": 310,
   "filed": 130,
   "withdrawn": 55
  },
  "ipos": [
+  {
+   "cik": 1793497,
+   "name": "VS Trust",
+   "tickers": [
+    "UVIX",
+    "SVIX"
+   ],
+   "exchanges": [
+    "CBOE",
+    "CBOE"
+   ],
+   "sic": 6221,
+   "industry": "Commodity Contracts Brokers & Dealers",
+   "sector": "Finance",
+   "kind": "fund",
+   "location": "FL",
+   "foreign": false,
+   "form": "S-1",
+   "stage": "effective",
+   "stalled": false,
+   "unpriced": true,
+   "first_filed": "2020-08-26",
+   "draft_date": "2019-12-06",
+   "amendments": 8,
+   "marketing": false,
+   "effective_date": "2024-04-29",
+   "listing_date": "2026-12-09",
+   "priced_date": null,
+   "withdrawn_date": null,
+   "last_activity": "2026-12-09",
+   "prior_attempts": 0,
+   "latest": {
+    "form": "S-1/A",
+    "date": "2026-12-02",
+    "url": "https://www.sec.gov/Archives/edgar/data/1793497/000121390026126104/ea0313645-s1a3_vstrust.htm"
+   },
+   "filings": [
+    {
+     "form": "8-A12B",
+     "date": "2022-02-10",
+     "url": "https://www.sec.gov/Archives/edgar/data/1793497/000121390022006276/ea155223-8a12b_vstrust.htm"
+    },
+    {
+     "form": "EFFECT",
+     "date": "2022-02-15",
+     "url": "https://www.sec.gov/Archives/edgar/data/1793497/999999999522000464/xslEFFECTX01/primary_doc.xml"
+    },
+    {
+     "form": "CERT",
+     "date": "2022-03-23",
+     "url": "https://www.sec.gov/Archives/edgar/data/1793497/000141783522000031/8A_Cert_SVIX_UVIX.pdf"
+    },
+    {
+     "form": "EFFECT",
+     "date": "2022-11-01",
+     "url": "https://www.sec.gov/Archives/edgar/data/1793497/999999999522003178/xslEFFECTX01/primary_doc.xml"
+    },
+    {
+     "form": "EFFECT",
+     "date": "2023-04-28",
+     "url": "https://www.sec.gov/Archives/edgar/data/1793497/999999999523001082/xslEFFECTX01/primary_doc.xml"
+    },
+    {
+     "form": "EFFECT",
+     "date": "2024-04-29",
+     "url": "https://www.sec.gov/Archives/edgar/data/1793497/999999999524001162/xslEFFECTX01/primary_doc.xml"
+    },
+    {
+     "form": "S-1",
+     "date": "2026-08-17",
+     "url": "https://www.sec.gov/Archives/edgar/data/1793497/000121390026090839/ea029125503ex-fee.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-10-07",
+     "url": "https://www.sec.gov/Archives/edgar/data/1793497/000121390026107622/ea0307918-s1a1_vstrust.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-10-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/1793497/000121390026113954/ea0310075-s1a2_vstrust.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-12-02",
+     "url": "https://www.sec.gov/Archives/edgar/data/1793497/000121390026126104/ea0313645-s1a3_vstrust.htm"
+    },
+    {
+     "form": "8-A12B",
+     "date": "2026-12-09",
+     "url": "https://www.sec.gov/Archives/edgar/data/1793497/000121390026127880/ea0314924-8a12b_vstrust.htm"
+    },
+    {
+     "form": "CERT",
+     "date": "2026-12-09",
+     "url": "https://www.sec.gov/Archives/edgar/data/1793497/000141783526000401/8A_Cert_VS_Trust.pdf"
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=1793497"
+  },
+  {
+   "cik": 1795851,
+   "name": "Stewards, Inc.",
+   "tickers": [
+    "SWRD"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": 6153,
+   "industry": "Short-Term Business Credit Institutions",
+   "sector": "Finance",
+   "kind": "company",
+   "location": "FL",
+   "foreign": false,
+   "form": "S-1",
+   "stage": "effective",
+   "stalled": false,
+   "unpriced": true,
+   "first_filed": "2025-11-17",
+   "draft_date": "2025-02-13",
+   "amendments": 6,
+   "marketing": false,
+   "effective_date": "2026-07-14",
+   "listing_date": "2026-09-09",
+   "priced_date": null,
+   "withdrawn_date": null,
+   "last_activity": "2026-12-09",
+   "prior_attempts": 0,
+   "latest": {
+    "form": "S-1/A",
+    "date": "2026-12-09",
+    "url": "https://www.sec.gov/Archives/edgar/data/1795851/000166357726000387/swrd_s1a1.htm"
+   },
+   "filings": [
+    {
+     "form": "S-1",
+     "date": "2025-11-17",
+     "url": "https://www.sec.gov/Archives/edgar/data/1795851/000166357725000334/favo_s1a2.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-01-29",
+     "url": "https://www.sec.gov/Archives/edgar/data/1795851/000166357726000027/favo_s1a1.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-04-28",
+     "url": "https://www.sec.gov/Archives/edgar/data/1795851/000166357726000119/favo_s1a2.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-06-01",
+     "url": "https://www.sec.gov/Archives/edgar/data/1795851/000166357726000181/favo_s1a3.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-06-12",
+     "url": "https://www.sec.gov/Archives/edgar/data/1795851/000166357726000189/swrd_s1a4.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-07-01",
+     "url": "https://www.sec.gov/Archives/edgar/data/1795851/000166357726000199/swrd_s1a5.htm"
+    },
+    {
+     "form": "EFFECT",
+     "date": "2026-07-14",
+     "url": "https://www.sec.gov/Archives/edgar/data/1795851/999999999526002287/xslEFFECTX01/primary_doc.xml"
+    },
+    {
+     "form": "8-A12B",
+     "date": "2026-09-09",
+     "url": "https://www.sec.gov/Archives/edgar/data/1795851/000166357726000264/swrd_8a.htm"
+    },
+    {
+     "form": "CERT",
+     "date": "2026-09-09",
+     "url": "https://www.sec.gov/Archives/edgar/data/1795851/000135445726000865/SWRD_8A_Cert_0001795851.pdf"
+    },
+    {
+     "form": "S-1",
+     "date": "2026-11-27",
+     "url": "https://www.sec.gov/Archives/edgar/data/1795851/000166357726000370/ex107.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-12-09",
+     "url": "https://www.sec.gov/Archives/edgar/data/1795851/000166357726000387/swrd_s1a1.htm"
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=1795851"
+  },
+  {
+   "cik": 2078532,
+   "name": "Red Wisdom Creation Ltd",
+   "tickers": [],
+   "exchanges": [],
+   "sic": 7310,
+   "industry": "Services-Advertising",
+   "sector": "Business services",
+   "kind": "company",
+   "location": "Hong Kong",
+   "foreign": true,
+   "form": "F-1",
+   "stage": "amended",
+   "stalled": false,
+   "unpriced": false,
+   "first_filed": "2026-01-16",
+   "draft_date": "2025-08-12",
+   "amendments": 2,
+   "marketing": false,
+   "effective_date": null,
+   "listing_date": null,
+   "priced_date": null,
+   "withdrawn_date": null,
+   "last_activity": "2026-12-09",
+   "prior_attempts": 0,
+   "latest": {
+    "form": "F-1/A",
+    "date": "2026-12-09",
+    "url": "https://www.sec.gov/Archives/edgar/data/2078532/000121390026127940/ea0250270-10.htm"
+   },
+   "filings": [
+    {
+     "form": "F-1",
+     "date": "2026-01-16",
+     "url": "https://www.sec.gov/Archives/edgar/data/2078532/000121390026004999/ea0250270-06.htm"
+    },
+    {
+     "form": "F-1/A",
+     "date": "2026-02-26",
+     "url": "https://www.sec.gov/Archives/edgar/data/2078532/000121390026020805/ea0250270-07.htm"
+    },
+    {
+     "form": "F-1/A",
+     "date": "2026-12-09",
+     "url": "https://www.sec.gov/Archives/edgar/data/2078532/000121390026127940/ea0250270-10.htm"
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2078532"
+  },
+  {
+   "cik": 2107904,
+   "name": "LIBERTYSTREAM INFRASTRUCTURE PARTNERS INC.",
+   "tickers": [
+    "LSTM"
+   ],
+   "exchanges": [],
+   "sic": 2810,
+   "industry": "Industrial Inorganic Chemicals",
+   "sector": "Industrials",
+   "kind": "company",
+   "location": "TX",
+   "foreign": false,
+   "form": "S-1",
+   "stage": "amended",
+   "stalled": false,
+   "unpriced": false,
+   "first_filed": "2026-11-23",
+   "draft_date": "2026-08-10",
+   "amendments": 2,
+   "marketing": false,
+   "effective_date": null,
+   "listing_date": "2026-12-09",
+   "priced_date": null,
+   "withdrawn_date": null,
+   "last_activity": "2026-12-09",
+   "prior_attempts": 0,
+   "latest": {
+    "form": "S-1/A",
+    "date": "2026-12-08",
+    "url": "https://www.sec.gov/Archives/edgar/data/2107904/000162828026077839/exfilingfeess1a2.htm"
+   },
+   "filings": [
+    {
+     "form": "S-1",
+     "date": "2026-11-23",
+     "url": "https://www.sec.gov/Archives/edgar/data/2107904/000162828026075512/libexfilingfees.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-12-04",
+     "url": "https://www.sec.gov/Archives/edgar/data/2107904/000162828026077370/libertystream-sx1a1.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-12-08",
+     "url": "https://www.sec.gov/Archives/edgar/data/2107904/000162828026077839/exfilingfeess1a2.htm"
+    },
+    {
+     "form": "8-A12B",
+     "date": "2026-12-09",
+     "url": "https://www.sec.gov/Archives/edgar/data/2107904/000162828026078074/libertystream-form8xa12b.htm"
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2107904"
+  },
   {
    "cik": 2092291,
    "name": "Timwood Holdings Ltd",
@@ -74,57 +372,6 @@
     }
    ],
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2092291"
-  },
-  {
-   "cik": 2107904,
-   "name": "LIBERTYSTREAM INFRASTRUCTURE PARTNERS INC.",
-   "tickers": [
-    "LSTM"
-   ],
-   "exchanges": [],
-   "sic": 2810,
-   "industry": "Industrial Inorganic Chemicals",
-   "sector": "Industrials",
-   "kind": "company",
-   "location": "TX",
-   "foreign": false,
-   "form": "S-1",
-   "stage": "amended",
-   "stalled": false,
-   "unpriced": false,
-   "first_filed": "2026-11-23",
-   "draft_date": "2026-08-10",
-   "amendments": 2,
-   "marketing": false,
-   "effective_date": null,
-   "listing_date": null,
-   "priced_date": null,
-   "withdrawn_date": null,
-   "last_activity": "2026-12-08",
-   "prior_attempts": 0,
-   "latest": {
-    "form": "S-1/A",
-    "date": "2026-12-08",
-    "url": "https://www.sec.gov/Archives/edgar/data/2107904/000162828026077839/exfilingfeess1a2.htm"
-   },
-   "filings": [
-    {
-     "form": "S-1",
-     "date": "2026-11-23",
-     "url": "https://www.sec.gov/Archives/edgar/data/2107904/000162828026075512/libexfilingfees.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2026-12-04",
-     "url": "https://www.sec.gov/Archives/edgar/data/2107904/000162828026077370/libertystream-sx1a1.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2026-12-08",
-     "url": "https://www.sec.gov/Archives/edgar/data/2107904/000162828026077839/exfilingfeess1a2.htm"
-    }
-   ],
-   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2107904"
   },
   {
    "cik": 2160422,
@@ -1241,106 +1488,6 @@
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2033264"
   },
   {
-   "cik": 1793497,
-   "name": "VS Trust",
-   "tickers": [
-    "UVIX",
-    "SVIX"
-   ],
-   "exchanges": [
-    "CBOE",
-    "CBOE"
-   ],
-   "sic": 6221,
-   "industry": "Commodity Contracts Brokers & Dealers",
-   "sector": "Finance",
-   "kind": "fund",
-   "location": "FL",
-   "foreign": false,
-   "form": "S-1",
-   "stage": "effective",
-   "stalled": false,
-   "unpriced": true,
-   "first_filed": "2020-08-26",
-   "draft_date": "2019-12-06",
-   "amendments": 8,
-   "marketing": false,
-   "effective_date": "2024-04-29",
-   "listing_date": "2022-03-23",
-   "priced_date": null,
-   "withdrawn_date": null,
-   "last_activity": "2026-12-02",
-   "prior_attempts": 0,
-   "latest": {
-    "form": "S-1/A",
-    "date": "2026-12-02",
-    "url": "https://www.sec.gov/Archives/edgar/data/1793497/000121390026126104/ea0313645-s1a3_vstrust.htm"
-   },
-   "filings": [
-    {
-     "form": "S-1/A",
-     "date": "2022-01-20",
-     "url": "https://www.sec.gov/Archives/edgar/data/1793497/000121390022002814/fs12021a4_vstrust.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2022-01-27",
-     "url": "https://www.sec.gov/Archives/edgar/data/1793497/000121390023023142/fs12022a5_vstrust.htm"
-    },
-    {
-     "form": "8-A12B",
-     "date": "2022-02-10",
-     "url": "https://www.sec.gov/Archives/edgar/data/1793497/000121390022006276/ea155223-8a12b_vstrust.htm"
-    },
-    {
-     "form": "EFFECT",
-     "date": "2022-02-15",
-     "url": "https://www.sec.gov/Archives/edgar/data/1793497/999999999522000464/xslEFFECTX01/primary_doc.xml"
-    },
-    {
-     "form": "CERT",
-     "date": "2022-03-23",
-     "url": "https://www.sec.gov/Archives/edgar/data/1793497/000141783522000031/8A_Cert_SVIX_UVIX.pdf"
-    },
-    {
-     "form": "EFFECT",
-     "date": "2022-11-01",
-     "url": "https://www.sec.gov/Archives/edgar/data/1793497/999999999522003178/xslEFFECTX01/primary_doc.xml"
-    },
-    {
-     "form": "EFFECT",
-     "date": "2023-04-28",
-     "url": "https://www.sec.gov/Archives/edgar/data/1793497/999999999523001082/xslEFFECTX01/primary_doc.xml"
-    },
-    {
-     "form": "EFFECT",
-     "date": "2024-04-29",
-     "url": "https://www.sec.gov/Archives/edgar/data/1793497/999999999524001162/xslEFFECTX01/primary_doc.xml"
-    },
-    {
-     "form": "S-1",
-     "date": "2026-08-17",
-     "url": "https://www.sec.gov/Archives/edgar/data/1793497/000121390026090839/ea029125503ex-fee.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2026-10-07",
-     "url": "https://www.sec.gov/Archives/edgar/data/1793497/000121390026107622/ea0307918-s1a1_vstrust.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2026-10-30",
-     "url": "https://www.sec.gov/Archives/edgar/data/1793497/000121390026113954/ea0310075-s1a2_vstrust.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2026-12-02",
-     "url": "https://www.sec.gov/Archives/edgar/data/1793497/000121390026126104/ea0313645-s1a3_vstrust.htm"
-    }
-   ],
-   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=1793497"
-  },
-  {
    "cik": 2137779,
    "name": "Research Alliance Corp V",
    "tickers": [
@@ -2308,94 +2455,6 @@
    "tickers": [],
    "unpriced": false,
    "withdrawn_date": "2026-11-30"
-  },
-  {
-   "cik": 1795851,
-   "name": "Stewards, Inc.",
-   "tickers": [
-    "SWRD"
-   ],
-   "exchanges": [
-    "Nasdaq"
-   ],
-   "sic": 6153,
-   "industry": "Short-Term Business Credit Institutions",
-   "sector": "Finance",
-   "kind": "company",
-   "location": "FL",
-   "foreign": false,
-   "form": "S-1",
-   "stage": "effective",
-   "stalled": false,
-   "unpriced": true,
-   "first_filed": "2025-11-17",
-   "draft_date": "2025-02-13",
-   "amendments": 5,
-   "marketing": false,
-   "effective_date": "2026-07-14",
-   "listing_date": "2026-09-09",
-   "priced_date": null,
-   "withdrawn_date": null,
-   "last_activity": "2026-11-27",
-   "prior_attempts": 0,
-   "latest": {
-    "form": "S-1",
-    "date": "2026-11-27",
-    "url": "https://www.sec.gov/Archives/edgar/data/1795851/000166357726000370/ex107.htm"
-   },
-   "filings": [
-    {
-     "form": "S-1",
-     "date": "2025-11-17",
-     "url": "https://www.sec.gov/Archives/edgar/data/1795851/000166357725000334/favo_s1a2.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2026-01-29",
-     "url": "https://www.sec.gov/Archives/edgar/data/1795851/000166357726000027/favo_s1a1.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2026-04-28",
-     "url": "https://www.sec.gov/Archives/edgar/data/1795851/000166357726000119/favo_s1a2.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2026-06-01",
-     "url": "https://www.sec.gov/Archives/edgar/data/1795851/000166357726000181/favo_s1a3.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2026-06-12",
-     "url": "https://www.sec.gov/Archives/edgar/data/1795851/000166357726000189/swrd_s1a4.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2026-07-01",
-     "url": "https://www.sec.gov/Archives/edgar/data/1795851/000166357726000199/swrd_s1a5.htm"
-    },
-    {
-     "form": "EFFECT",
-     "date": "2026-07-14",
-     "url": "https://www.sec.gov/Archives/edgar/data/1795851/999999999526002287/xslEFFECTX01/primary_doc.xml"
-    },
-    {
-     "form": "8-A12B",
-     "date": "2026-09-09",
-     "url": "https://www.sec.gov/Archives/edgar/data/1795851/000166357726000264/swrd_8a.htm"
-    },
-    {
-     "form": "CERT",
-     "date": "2026-09-09",
-     "url": "https://www.sec.gov/Archives/edgar/data/1795851/000135445726000865/SWRD_8A_Cert_0001795851.pdf"
-    },
-    {
-     "form": "S-1",
-     "date": "2026-11-27",
-     "url": "https://www.sec.gov/Archives/edgar/data/1795851/000166357726000370/ex107.htm"
-    }
-   ],
-   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=1795851"
   },
   {
    "cik": 2152050,
@@ -45060,50 +45119,6 @@
    ],
    "unpriced": false,
    "withdrawn_date": null
-  },
-  {
-   "cik": 2078532,
-   "name": "Red Wisdom Creation Ltd",
-   "tickers": [],
-   "exchanges": [],
-   "sic": 7310,
-   "industry": "Services-Advertising",
-   "sector": "Business services",
-   "kind": "company",
-   "location": "Hong Kong",
-   "foreign": true,
-   "form": "F-1",
-   "stage": "amended",
-   "stalled": true,
-   "unpriced": false,
-   "first_filed": "2026-01-16",
-   "draft_date": "2025-08-12",
-   "amendments": 1,
-   "marketing": false,
-   "effective_date": null,
-   "listing_date": null,
-   "priced_date": null,
-   "withdrawn_date": null,
-   "last_activity": "2026-02-26",
-   "prior_attempts": 0,
-   "latest": {
-    "form": "F-1/A",
-    "date": "2026-02-26",
-    "url": "https://www.sec.gov/Archives/edgar/data/2078532/000121390026020805/ea0250270-07.htm"
-   },
-   "filings": [
-    {
-     "form": "F-1",
-     "date": "2026-01-16",
-     "url": "https://www.sec.gov/Archives/edgar/data/2078532/000121390026004999/ea0250270-06.htm"
-    },
-    {
-     "form": "F-1/A",
-     "date": "2026-02-26",
-     "url": "https://www.sec.gov/Archives/edgar/data/2078532/000121390026020805/ea0250270-07.htm"
-    }
-   ],
-   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2078532"
   },
   {
    "amendments": 2,

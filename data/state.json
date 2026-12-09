@@ -6165,16 +6165,6 @@
    ],
    "filings": [
     {
-     "date": "2022-01-20",
-     "form": "S-1/A",
-     "url": "https://www.sec.gov/Archives/edgar/data/1793497/000121390022002814/fs12021a4_vstrust.htm"
-    },
-    {
-     "date": "2022-01-27",
-     "form": "S-1/A",
-     "url": "https://www.sec.gov/Archives/edgar/data/1793497/000121390023023142/fs12022a5_vstrust.htm"
-    },
-    {
      "date": "2022-02-10",
      "form": "8-A12B",
      "url": "https://www.sec.gov/Archives/edgar/data/1793497/000121390022006276/ea155223-8a12b_vstrust.htm"
@@ -6223,6 +6213,16 @@
      "date": "2026-12-02",
      "form": "S-1/A",
      "url": "https://www.sec.gov/Archives/edgar/data/1793497/000121390026126104/ea0313645-s1a3_vstrust.htm"
+    },
+    {
+     "date": "2026-12-09",
+     "form": "8-A12B",
+     "url": "https://www.sec.gov/Archives/edgar/data/1793497/000121390026127880/ea0314924-8a12b_vstrust.htm"
+    },
+    {
+     "date": "2026-12-09",
+     "form": "CERT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1793497/000141783526000401/8A_Cert_VS_Trust.pdf"
     }
    ],
    "first_filed": "2020-08-26",
@@ -6230,13 +6230,13 @@
    "form": "S-1",
    "industry": "Commodity Contracts Brokers & Dealers",
    "kind": "fund",
-   "last_activity": "2026-12-02",
+   "last_activity": "2026-12-09",
    "latest": {
     "date": "2026-12-02",
     "form": "S-1/A",
     "url": "https://www.sec.gov/Archives/edgar/data/1793497/000121390026126104/ea0313645-s1a3_vstrust.htm"
    },
-   "listing_date": "2022-03-23",
+   "listing_date": "2026-12-09",
    "location": "FL",
    "marketing": false,
    "name": "VS Trust",
@@ -6254,7 +6254,7 @@
    "withdrawn_date": null
   },
   "1795851": {
-   "amendments": 5,
+   "amendments": 6,
    "cik": 1795851,
    "draft_date": "2025-02-13",
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=1795851",
@@ -6312,6 +6312,11 @@
      "date": "2026-11-27",
      "form": "S-1",
      "url": "https://www.sec.gov/Archives/edgar/data/1795851/000166357726000370/ex107.htm"
+    },
+    {
+     "date": "2026-12-09",
+     "form": "S-1/A",
+     "url": "https://www.sec.gov/Archives/edgar/data/1795851/000166357726000387/swrd_s1a1.htm"
     }
    ],
    "first_filed": "2025-11-17",
@@ -6319,11 +6324,11 @@
    "form": "S-1",
    "industry": "Short-Term Business Credit Institutions",
    "kind": "company",
-   "last_activity": "2026-11-27",
+   "last_activity": "2026-12-09",
    "latest": {
-    "date": "2026-11-27",
-    "form": "S-1",
-    "url": "https://www.sec.gov/Archives/edgar/data/1795851/000166357726000370/ex107.htm"
+    "date": "2026-12-09",
+    "form": "S-1/A",
+    "url": "https://www.sec.gov/Archives/edgar/data/1795851/000166357726000387/swrd_s1a1.htm"
    },
    "listing_date": "2026-09-09",
    "location": "FL",
@@ -26315,7 +26320,7 @@
    "withdrawn_date": null
   },
   "2078532": {
-   "amendments": 1,
+   "amendments": 2,
    "cik": 2078532,
    "draft_date": "2025-08-12",
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2078532",
@@ -26331,6 +26336,11 @@
      "date": "2026-02-26",
      "form": "F-1/A",
      "url": "https://www.sec.gov/Archives/edgar/data/2078532/000121390026020805/ea0250270-07.htm"
+    },
+    {
+     "date": "2026-12-09",
+     "form": "F-1/A",
+     "url": "https://www.sec.gov/Archives/edgar/data/2078532/000121390026127940/ea0250270-10.htm"
     }
    ],
    "first_filed": "2026-01-16",
@@ -26338,11 +26348,11 @@
    "form": "F-1",
    "industry": "Services-Advertising",
    "kind": "company",
-   "last_activity": "2026-02-26",
+   "last_activity": "2026-12-09",
    "latest": {
-    "date": "2026-02-26",
+    "date": "2026-12-09",
     "form": "F-1/A",
-    "url": "https://www.sec.gov/Archives/edgar/data/2078532/000121390026020805/ea0250270-07.htm"
+    "url": "https://www.sec.gov/Archives/edgar/data/2078532/000121390026127940/ea0250270-10.htm"
    },
    "listing_date": null,
    "location": "Hong Kong",
@@ -26353,7 +26363,7 @@
    "sector": "Business services",
    "sic": 7310,
    "stage": "amended",
-   "stalled": true,
+   "stalled": false,
    "tickers": [],
    "unpriced": false,
    "withdrawn_date": null
@@ -44573,6 +44583,11 @@
      "date": "2026-12-08",
      "form": "S-1/A",
      "url": "https://www.sec.gov/Archives/edgar/data/2107904/000162828026077839/exfilingfeess1a2.htm"
+    },
+    {
+     "date": "2026-12-09",
+     "form": "8-A12B",
+     "url": "https://www.sec.gov/Archives/edgar/data/2107904/000162828026078074/libertystream-form8xa12b.htm"
     }
    ],
    "first_filed": "2026-11-23",
@@ -44580,13 +44595,13 @@
    "form": "S-1",
    "industry": "Industrial Inorganic Chemicals",
    "kind": "company",
-   "last_activity": "2026-12-08",
+   "last_activity": "2026-12-09",
    "latest": {
     "date": "2026-12-08",
     "form": "S-1/A",
     "url": "https://www.sec.gov/Archives/edgar/data/2107904/000162828026077839/exfilingfeess1a2.htm"
    },
-   "listing_date": null,
+   "listing_date": "2026-12-09",
    "location": "TX",
    "marketing": false,
    "name": "LIBERTYSTREAM INFRASTRUCTURE PARTNERS INC.",
