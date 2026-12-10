@@ -998,9 +998,9 @@
   },
   "2070237": {
    "form": "F-1/A",
-   "date": "2026-10-28",
-   "url": "https://www.sec.gov/Archives/edgar/data/2070237/000121390026113199/ea0243202-20.htm",
-   "read": "2026-11-18",
+   "date": "2026-12-10",
+   "url": "https://www.sec.gov/Archives/edgar/data/2070237/000121390026128116/ea0243202-22.htm",
+   "read": "2026-12-10",
    "result": "not confirmed",
    "notes": [
     "the number of shares the company is selling is not stated the same way twice",
@@ -3310,9 +3310,9 @@
   },
   "2078532": {
    "form": "F-1/A",
-   "date": "2026-12-09",
-   "url": "https://www.sec.gov/Archives/edgar/data/2078532/000121390026127940/ea0250270-10.htm",
-   "read": "2026-12-09",
+   "date": "2026-12-10",
+   "url": "https://www.sec.gov/Archives/edgar/data/2078532/000121390026128136/ea0250270-11.htm",
+   "read": "2026-12-10",
    "result": "not confirmed",
    "notes": [
     "no price range in this filing yet"
@@ -3409,10 +3409,10 @@
    ]
   },
   "2135148": {
-   "form": "S-1",
-   "date": "2026-11-25",
-   "url": "https://www.sec.gov/Archives/edgar/data/2135148/000149315226054198/forms-1.htm",
-   "read": "2026-11-26",
+   "form": "S-1/A",
+   "date": "2026-12-09",
+   "url": "https://www.sec.gov/Archives/edgar/data/2135148/000149315226056063/forms-1a.htm",
+   "read": "2026-12-10",
    "result": "not confirmed",
    "notes": [
     "no price range in this filing yet"
@@ -3514,6 +3514,26 @@
    "date": "2026-11-27",
    "url": "https://www.sec.gov/Archives/edgar/data/1741489/000121390026124391/ea0311704-s1_elvictor.htm",
    "read": "2026-12-08",
+   "result": "not confirmed",
+   "notes": [
+    "no price range in this filing yet"
+   ]
+  },
+  "2033264": {
+   "form": "S-1",
+   "date": "2026-12-02",
+   "url": "https://www.sec.gov/Archives/edgar/data/2033264/000149315226054904/forms-1.htm",
+   "read": "2026-12-10",
+   "result": "not confirmed",
+   "notes": [
+    "no price range in this filing yet"
+   ]
+  },
+  "2081284": {
+   "form": "S-1",
+   "date": "2026-12-08",
+   "url": "https://www.sec.gov/Archives/edgar/data/2081284/000149315226055860/ex107.htm",
+   "read": "2026-12-10",
    "result": "not confirmed",
    "notes": [
     "no price range in this filing yet"

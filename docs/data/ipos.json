@@ -1,14 +1,331 @@
 {
  "source": "SEC EDGAR",
- "data_changed": "2026-12-09",
+ "data_changed": "2026-12-10",
  "counts": {
-  "effective": 163,
   "amended": 224,
+  "effective": 164,
+  "filed": 131,
   "priced": 310,
-  "filed": 130,
   "withdrawn": 55
  },
  "ipos": [
+  {
+   "cik": 2078532,
+   "name": "Red Wisdom Creation Ltd",
+   "tickers": [],
+   "exchanges": [],
+   "sic": 7310,
+   "industry": "Services-Advertising",
+   "sector": "Business services",
+   "kind": "company",
+   "location": "Hong Kong",
+   "foreign": true,
+   "form": "F-1",
+   "stage": "amended",
+   "stalled": false,
+   "unpriced": false,
+   "first_filed": "2026-01-16",
+   "draft_date": "2025-08-12",
+   "amendments": 3,
+   "marketing": false,
+   "effective_date": null,
+   "listing_date": null,
+   "priced_date": null,
+   "withdrawn_date": null,
+   "last_activity": "2026-12-10",
+   "prior_attempts": 0,
+   "latest": {
+    "form": "F-1/A",
+    "date": "2026-12-10",
+    "url": "https://www.sec.gov/Archives/edgar/data/2078532/000121390026128136/ea0250270-11.htm"
+   },
+   "filings": [
+    {
+     "form": "F-1",
+     "date": "2026-01-16",
+     "url": "https://www.sec.gov/Archives/edgar/data/2078532/000121390026004999/ea025027006ex-fee_redwisdom.htm"
+    },
+    {
+     "form": "F-1/A",
+     "date": "2026-02-26",
+     "url": "https://www.sec.gov/Archives/edgar/data/2078532/000121390026020805/ea025027007ex-fee_redwisdom.htm"
+    },
+    {
+     "form": "F-1/A",
+     "date": "2026-12-09",
+     "url": "https://www.sec.gov/Archives/edgar/data/2078532/000121390026127940/ea0250270-10.htm"
+    },
+    {
+     "form": "F-1/A",
+     "date": "2026-12-10",
+     "url": "https://www.sec.gov/Archives/edgar/data/2078532/000121390026128136/ea0250270-11.htm"
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2078532"
+  },
+  {
+   "cik": 2070237,
+   "name": "Hacker Interstellar Inc.",
+   "tickers": [
+    "SOUD"
+   ],
+   "exchanges": [],
+   "sic": 7370,
+   "industry": "Services-Computer Programming, Data Processing, Etc.",
+   "sector": "Software and internet",
+   "kind": "company",
+   "location": "China",
+   "foreign": true,
+   "form": "F-1",
+   "stage": "amended",
+   "stalled": false,
+   "unpriced": false,
+   "first_filed": "2026-02-13",
+   "draft_date": "2025-07-18",
+   "amendments": 6,
+   "marketing": false,
+   "effective_date": null,
+   "listing_date": null,
+   "priced_date": null,
+   "withdrawn_date": null,
+   "last_activity": "2026-12-10",
+   "prior_attempts": 0,
+   "latest": {
+    "form": "F-1/A",
+    "date": "2026-12-10",
+    "url": "https://www.sec.gov/Archives/edgar/data/2070237/000121390026128116/ea0243202-22.htm"
+   },
+   "filings": [
+    {
+     "form": "F-1",
+     "date": "2026-02-13",
+     "url": "https://www.sec.gov/Archives/edgar/data/2070237/000121390026015852/ea0243202-08.htm"
+    },
+    {
+     "form": "F-1/A",
+     "date": "2026-05-12",
+     "url": "https://www.sec.gov/Archives/edgar/data/2070237/000121390026054761/ea0243202-10.htm"
+    },
+    {
+     "form": "F-1/A",
+     "date": "2026-06-15",
+     "url": "https://www.sec.gov/Archives/edgar/data/2070237/000121390026068442/ea0243202-12.htm"
+    },
+    {
+     "form": "F-1/A",
+     "date": "2026-07-02",
+     "url": "https://www.sec.gov/Archives/edgar/data/2070237/000121390026074553/ea0243202-15.htm"
+    },
+    {
+     "form": "F-1/A",
+     "date": "2026-09-24",
+     "url": "https://www.sec.gov/Archives/edgar/data/2070237/000121390026102806/ea0243202-19.htm"
+    },
+    {
+     "form": "F-1/A",
+     "date": "2026-10-28",
+     "url": "https://www.sec.gov/Archives/edgar/data/2070237/000121390026113199/ea0243202-20.htm"
+    },
+    {
+     "form": "F-1/A",
+     "date": "2026-12-10",
+     "url": "https://www.sec.gov/Archives/edgar/data/2070237/000121390026128116/ea0243202-22.htm"
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2070237"
+  },
+  {
+   "cik": 1838003,
+   "name": "Encore Medical, Inc.",
+   "tickers": [],
+   "exchanges": [],
+   "sic": 3841,
+   "industry": "Surgical & Medical Instruments & Apparatus",
+   "sector": "Health care",
+   "kind": "company",
+   "location": "MN",
+   "foreign": false,
+   "form": "S-1",
+   "stage": "amended",
+   "stalled": false,
+   "unpriced": false,
+   "first_filed": "2025-09-15",
+   "draft_date": null,
+   "amendments": 10,
+   "marketing": true,
+   "effective_date": null,
+   "listing_date": null,
+   "priced_date": null,
+   "withdrawn_date": null,
+   "last_activity": "2026-12-10",
+   "prior_attempts": 0,
+   "latest": {
+    "form": "S-1/A",
+    "date": "2026-12-03",
+    "url": "https://www.sec.gov/Archives/edgar/data/1838003/000110465926134394/tm2525595-34_s1a.htm"
+   },
+   "filings": [
+    {
+     "form": "FWP",
+     "date": "2026-04-03",
+     "url": "https://www.sec.gov/Archives/edgar/data/1838003/000110465926039680/tm2525595d14_fwp.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-04-06",
+     "url": "https://www.sec.gov/Archives/edgar/data/1838003/000110465926039715/tm2525595d15_ex-filingfees.htm"
+    },
+    {
+     "form": "FWP",
+     "date": "2026-04-09",
+     "url": "https://www.sec.gov/Archives/edgar/data/1838003/000110465926041557/tm2525595d17_fwp.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-07-01",
+     "url": "https://www.sec.gov/Archives/edgar/data/1838003/000110465926079489/tm2525595-12_s1a.htm"
+    },
+    {
+     "form": "FWP",
+     "date": "2026-07-01",
+     "url": "https://www.sec.gov/Archives/edgar/data/1838003/000110465926079500/tm2525595d22_fwp.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-07-15",
+     "url": "https://www.sec.gov/Archives/edgar/data/1838003/000110465926083917/tm2525595-23_s1a.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-08-10",
+     "url": "https://www.sec.gov/Archives/edgar/data/1838003/000110465926093252/tm2525595-26_s1a.htm"
+    },
+    {
+     "form": "FWP",
+     "date": "2026-08-11",
+     "url": "https://www.sec.gov/Archives/edgar/data/1838003/000110465926093527/tm2525595d29_fwp.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-09-28",
+     "url": "https://www.sec.gov/Archives/edgar/data/1838003/000110465926111104/tm2525595-30_s1a.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-11-16",
+     "url": "https://www.sec.gov/Archives/edgar/data/1838003/000110465926128582/tm2525595d32_ex-filingfees.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-12-03",
+     "url": "https://www.sec.gov/Archives/edgar/data/1838003/000110465926134394/tm2525595-34_s1a.htm"
+    },
+    {
+     "form": "FWP",
+     "date": "2026-12-10",
+     "url": "https://www.sec.gov/Archives/edgar/data/1838003/000110465926136062/tm2525595d39_fwp.htm"
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=1838003"
+  },
+  {
+   "cik": 2033264,
+   "name": "Vertical Data Inc.",
+   "tickers": [
+    "VDTA"
+   ],
+   "exchanges": [
+    "OTC"
+   ],
+   "sic": 8742,
+   "industry": "Services-Management Consulting Services",
+   "sector": "Business services",
+   "kind": "company",
+   "location": "NV",
+   "foreign": false,
+   "form": "S-1",
+   "stage": "effective",
+   "stalled": false,
+   "unpriced": false,
+   "first_filed": "2025-01-10",
+   "draft_date": null,
+   "amendments": 6,
+   "marketing": false,
+   "effective_date": "2026-12-09",
+   "listing_date": null,
+   "priced_date": null,
+   "withdrawn_date": null,
+   "last_activity": "2026-12-09",
+   "prior_attempts": 0,
+   "latest": {
+    "form": "S-1",
+    "date": "2026-12-02",
+    "url": "https://www.sec.gov/Archives/edgar/data/2033264/000149315226054904/forms-1.htm"
+   },
+   "filings": [
+    {
+     "form": "S-1/A",
+     "date": "2025-03-20",
+     "url": "https://www.sec.gov/Archives/edgar/data/2033264/000149315225011044/forms-1a.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2025-05-02",
+     "url": "https://www.sec.gov/Archives/edgar/data/2033264/000164117225008151/forms-1a.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2025-05-22",
+     "url": "https://www.sec.gov/Archives/edgar/data/2033264/000164117225012114/forms-1a.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2025-06-05",
+     "url": "https://www.sec.gov/Archives/edgar/data/2033264/000164117225013817/forms-1a.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2025-06-18",
+     "url": "https://www.sec.gov/Archives/edgar/data/2033264/000164117225015592/forms-1a.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2025-06-25",
+     "url": "https://www.sec.gov/Archives/edgar/data/2033264/000164117225016517/forms-1a.htm"
+    },
+    {
+     "form": "EFFECT",
+     "date": "2025-07-09",
+     "url": "https://www.sec.gov/Archives/edgar/data/2033264/999999999525002200/xslEFFECTX01/primary_doc.xml"
+    },
+    {
+     "form": "EFFECT",
+     "date": "2026-06-11",
+     "url": "https://www.sec.gov/Archives/edgar/data/2033264/999999999526001956/xslEFFECTX01/primary_doc.xml"
+    },
+    {
+     "form": "S-1",
+     "date": "2026-10-02",
+     "url": "https://www.sec.gov/Archives/edgar/data/2033264/000149315226045574/forms-1.htm"
+    },
+    {
+     "form": "EFFECT",
+     "date": "2026-10-13",
+     "url": "https://www.sec.gov/Archives/edgar/data/2033264/999999999526003232/xslEFFECTX01/primary_doc.xml"
+    },
+    {
+     "form": "S-1",
+     "date": "2026-12-02",
+     "url": "https://www.sec.gov/Archives/edgar/data/2033264/000149315226054904/forms-1.htm"
+    },
+    {
+     "form": "EFFECT",
+     "date": "2026-12-09",
+     "url": "https://www.sec.gov/Archives/edgar/data/2033264/999999999526003781/xslEFFECTX01/primary_doc.xml"
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2033264"
+  },
   {
    "cik": 1793497,
    "name": "VS Trust",
@@ -29,12 +346,12 @@
    "form": "S-1",
    "stage": "effective",
    "stalled": false,
-   "unpriced": true,
+   "unpriced": false,
    "first_filed": "2020-08-26",
    "draft_date": "2019-12-06",
    "amendments": 8,
    "marketing": false,
-   "effective_date": "2024-04-29",
+   "effective_date": "2026-12-09",
    "listing_date": "2026-12-09",
    "priced_date": null,
    "withdrawn_date": null,
@@ -46,11 +363,6 @@
     "url": "https://www.sec.gov/Archives/edgar/data/1793497/000121390026126104/ea0313645-s1a3_vstrust.htm"
    },
    "filings": [
-    {
-     "form": "8-A12B",
-     "date": "2022-02-10",
-     "url": "https://www.sec.gov/Archives/edgar/data/1793497/000121390022006276/ea155223-8a12b_vstrust.htm"
-    },
     {
      "form": "EFFECT",
      "date": "2022-02-15",
@@ -105,9 +417,63 @@
      "form": "CERT",
      "date": "2026-12-09",
      "url": "https://www.sec.gov/Archives/edgar/data/1793497/000141783526000401/8A_Cert_VS_Trust.pdf"
+    },
+    {
+     "form": "EFFECT",
+     "date": "2026-12-09",
+     "url": "https://www.sec.gov/Archives/edgar/data/1793497/999999999526003773/xslEFFECTX01/primary_doc.xml"
     }
    ],
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=1793497"
+  },
+  {
+   "cik": 2153476,
+   "name": "Tattvance Corp",
+   "tickers": [],
+   "exchanges": [],
+   "sic": 7371,
+   "industry": "Services-Computer Programming Services",
+   "sector": "Software and internet",
+   "kind": "company",
+   "location": "WY",
+   "foreign": false,
+   "form": "S-1",
+   "stage": "effective",
+   "stalled": false,
+   "unpriced": false,
+   "first_filed": "2026-10-14",
+   "draft_date": null,
+   "amendments": 1,
+   "marketing": false,
+   "effective_date": "2026-12-09",
+   "listing_date": null,
+   "priced_date": null,
+   "withdrawn_date": null,
+   "last_activity": "2026-12-09",
+   "prior_attempts": 0,
+   "latest": {
+    "form": "S-1/A",
+    "date": "2026-11-13",
+    "url": "https://www.sec.gov/Archives/edgar/data/2153476/000117152026000334/eps12962_tatt.htm"
+   },
+   "filings": [
+    {
+     "form": "S-1",
+     "date": "2026-10-14",
+     "url": "https://www.sec.gov/Archives/edgar/data/2153476/000117152026000307/eps12870_tatt.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-11-13",
+     "url": "https://www.sec.gov/Archives/edgar/data/2153476/000117152026000334/eps12962_tatt.htm"
+    },
+    {
+     "form": "EFFECT",
+     "date": "2026-12-09",
+     "url": "https://www.sec.gov/Archives/edgar/data/2153476/999999999526003774/xslEFFECTX01/primary_doc.xml"
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2153476"
   },
   {
    "cik": 1795851,
@@ -203,55 +569,6 @@
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=1795851"
   },
   {
-   "cik": 2078532,
-   "name": "Red Wisdom Creation Ltd",
-   "tickers": [],
-   "exchanges": [],
-   "sic": 7310,
-   "industry": "Services-Advertising",
-   "sector": "Business services",
-   "kind": "company",
-   "location": "Hong Kong",
-   "foreign": true,
-   "form": "F-1",
-   "stage": "amended",
-   "stalled": false,
-   "unpriced": false,
-   "first_filed": "2026-01-16",
-   "draft_date": "2025-08-12",
-   "amendments": 2,
-   "marketing": false,
-   "effective_date": null,
-   "listing_date": null,
-   "priced_date": null,
-   "withdrawn_date": null,
-   "last_activity": "2026-12-09",
-   "prior_attempts": 0,
-   "latest": {
-    "form": "F-1/A",
-    "date": "2026-12-09",
-    "url": "https://www.sec.gov/Archives/edgar/data/2078532/000121390026127940/ea0250270-10.htm"
-   },
-   "filings": [
-    {
-     "form": "F-1",
-     "date": "2026-01-16",
-     "url": "https://www.sec.gov/Archives/edgar/data/2078532/000121390026004999/ea0250270-06.htm"
-    },
-    {
-     "form": "F-1/A",
-     "date": "2026-02-26",
-     "url": "https://www.sec.gov/Archives/edgar/data/2078532/000121390026020805/ea0250270-07.htm"
-    },
-    {
-     "form": "F-1/A",
-     "date": "2026-12-09",
-     "url": "https://www.sec.gov/Archives/edgar/data/2078532/000121390026127940/ea0250270-10.htm"
-    }
-   ],
-   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2078532"
-  },
-  {
    "cik": 2107904,
    "name": "LIBERTYSTREAM INFRASTRUCTURE PARTNERS INC.",
    "tickers": [
@@ -306,6 +623,187 @@
     }
    ],
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2107904"
+  },
+  {
+   "cik": 2135148,
+   "name": "Kalohexis, Inc.",
+   "tickers": [],
+   "exchanges": [],
+   "sic": 2834,
+   "industry": "Pharmaceutical Preparations",
+   "sector": "Biotech and pharma",
+   "kind": "company",
+   "location": "IL",
+   "foreign": false,
+   "form": "S-1",
+   "stage": "amended",
+   "stalled": false,
+   "unpriced": false,
+   "first_filed": "2026-11-25",
+   "draft_date": "2026-07-02",
+   "amendments": 1,
+   "marketing": false,
+   "effective_date": null,
+   "listing_date": null,
+   "priced_date": null,
+   "withdrawn_date": null,
+   "last_activity": "2026-12-09",
+   "prior_attempts": 0,
+   "latest": {
+    "form": "S-1/A",
+    "date": "2026-12-09",
+    "url": "https://www.sec.gov/Archives/edgar/data/2135148/000149315226056063/forms-1a.htm"
+   },
+   "filings": [
+    {
+     "form": "S-1",
+     "date": "2026-11-25",
+     "url": "https://www.sec.gov/Archives/edgar/data/2135148/000149315226054198/ex107.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-12-09",
+     "url": "https://www.sec.gov/Archives/edgar/data/2135148/000149315226056063/forms-1a.htm"
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2135148"
+  },
+  {
+   "cik": 2163649,
+   "name": "Judys Acquisition",
+   "tickers": [],
+   "exchanges": [],
+   "sic": 0,
+   "industry": "",
+   "sector": "Not yet classified",
+   "kind": "spac",
+   "location": "Cayman Islands",
+   "foreign": true,
+   "form": "S-1",
+   "stage": "filed",
+   "stalled": false,
+   "unpriced": false,
+   "first_filed": "2026-12-09",
+   "draft_date": null,
+   "amendments": 0,
+   "marketing": false,
+   "effective_date": null,
+   "listing_date": null,
+   "priced_date": null,
+   "withdrawn_date": null,
+   "last_activity": "2026-12-09",
+   "prior_attempts": 0,
+   "latest": {
+    "form": "S-1",
+    "date": "2026-12-09",
+    "url": "https://www.sec.gov/Archives/edgar/data/2163649/000118518526005904/judyss1110526.htm"
+   },
+   "filings": [
+    {
+     "form": "S-1",
+     "date": "2026-12-09",
+     "url": "https://www.sec.gov/Archives/edgar/data/2163649/000118518526005904/judyss1110526.htm"
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2163649"
+  },
+  {
+   "cik": 2032341,
+   "name": "CYABRA, INC.",
+   "tickers": [
+    "CYAB"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": 7372,
+   "industry": "Services-Prepackaged Software",
+   "sector": "Software and internet",
+   "kind": "company",
+   "location": "Israel",
+   "foreign": true,
+   "form": "S-1",
+   "stage": "effective",
+   "stalled": false,
+   "unpriced": true,
+   "first_filed": "2026-01-29",
+   "draft_date": null,
+   "amendments": 3,
+   "marketing": false,
+   "effective_date": "2026-10-16",
+   "listing_date": "2026-03-27",
+   "priced_date": null,
+   "withdrawn_date": null,
+   "last_activity": "2026-12-09",
+   "prior_attempts": 0,
+   "latest": {
+    "form": "S-1",
+    "date": "2026-12-09",
+    "url": "https://www.sec.gov/Archives/edgar/data/2032341/000121390026128080/ea0314006-s1_cyabra.htm"
+   },
+   "filings": [
+    {
+     "form": "S-1",
+     "date": "2026-01-29",
+     "url": "https://www.sec.gov/Archives/edgar/data/2032341/000121390026009190/ea027404001ex-fee_trailblaze.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-03-23",
+     "url": "https://www.sec.gov/Archives/edgar/data/2032341/000121390026032679/ea0274040-02.htm"
+    },
+    {
+     "form": "8-A12B",
+     "date": "2026-03-27",
+     "url": "https://www.sec.gov/Archives/edgar/data/2032341/000121390026035147/ea0283360-8a12b_cyabra.htm"
+    },
+    {
+     "form": "CERT",
+     "date": "2026-03-27",
+     "url": "https://www.sec.gov/Archives/edgar/data/2032341/000135445726000304/CYAB_8A_Cert_0002032341.pdf"
+    },
+    {
+     "form": "EFFECT",
+     "date": "2026-03-27",
+     "url": "https://www.sec.gov/Archives/edgar/data/2032341/999999999526000963/xslEFFECTX01/primary_doc.xml"
+    },
+    {
+     "form": "S-1",
+     "date": "2026-07-31",
+     "url": "https://www.sec.gov/Archives/edgar/data/2032341/000121390026083475/ea0299303-s1_cyabra.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-09-01",
+     "url": "https://www.sec.gov/Archives/edgar/data/2032341/000121390026096300/ea0304131-s1a1_cyabra.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-09-16",
+     "url": "https://www.sec.gov/Archives/edgar/data/2032341/000121390026100260/ea0305546-s1a2_cyabra.htm"
+    },
+    {
+     "form": "EFFECT",
+     "date": "2026-09-18",
+     "url": "https://www.sec.gov/Archives/edgar/data/2032341/999999999526003005/xslEFFECTX01/primary_doc.xml"
+    },
+    {
+     "form": "S-1",
+     "date": "2026-10-08",
+     "url": "https://www.sec.gov/Archives/edgar/data/2032341/000121390026107694/ea0307932-s1_cyabra.htm"
+    },
+    {
+     "form": "EFFECT",
+     "date": "2026-10-16",
+     "url": "https://www.sec.gov/Archives/edgar/data/2032341/999999999526003279/xslEFFECTX01/primary_doc.xml"
+    },
+    {
+     "form": "S-1",
+     "date": "2026-12-09",
+     "url": "https://www.sec.gov/Archives/edgar/data/2032341/000121390026128080/ea0314006-s1_cyabra.htm"
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2032341"
   },
   {
    "cik": 2092291,
@@ -372,6 +870,45 @@
     }
    ],
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2092291"
+  },
+  {
+   "cik": 2081284,
+   "name": "CPL Biopharma, Inc./NY",
+   "tickers": [],
+   "exchanges": [],
+   "sic": 0,
+   "industry": "",
+   "sector": "Not yet classified",
+   "kind": "company",
+   "location": "NY",
+   "foreign": false,
+   "form": "S-1",
+   "stage": "filed",
+   "stalled": false,
+   "unpriced": false,
+   "first_filed": "2026-12-08",
+   "draft_date": null,
+   "amendments": 0,
+   "marketing": false,
+   "effective_date": null,
+   "listing_date": null,
+   "priced_date": null,
+   "withdrawn_date": null,
+   "last_activity": "2026-12-08",
+   "prior_attempts": 0,
+   "latest": {
+    "form": "S-1",
+    "date": "2026-12-08",
+    "url": "https://www.sec.gov/Archives/edgar/data/2081284/000149315226055860/ex107.htm"
+   },
+   "filings": [
+    {
+     "form": "S-1",
+     "date": "2026-12-08",
+     "url": "https://www.sec.gov/Archives/edgar/data/2081284/000149315226055860/ex107.htm"
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2081284"
   },
   {
    "cik": 2160422,
@@ -1245,102 +1782,6 @@
    "withdrawn_date": "2026-12-03"
   },
   {
-   "cik": 1838003,
-   "name": "Encore Medical, Inc.",
-   "tickers": [
-    "EMI"
-   ],
-   "exchanges": [],
-   "sic": 3841,
-   "industry": "Surgical & Medical Instruments & Apparatus",
-   "sector": "Health care",
-   "kind": "company",
-   "location": "MN",
-   "foreign": false,
-   "form": "S-1",
-   "stage": "amended",
-   "stalled": false,
-   "unpriced": false,
-   "first_filed": "2025-09-15",
-   "draft_date": null,
-   "amendments": 10,
-   "marketing": true,
-   "effective_date": null,
-   "listing_date": null,
-   "priced_date": null,
-   "withdrawn_date": null,
-   "last_activity": "2026-12-03",
-   "prior_attempts": 0,
-   "latest": {
-    "form": "S-1/A",
-    "date": "2026-12-03",
-    "url": "https://www.sec.gov/Archives/edgar/data/1838003/000110465926134394/tm2525595-34_s1a.htm"
-   },
-   "filings": [
-    {
-     "form": "FWP",
-     "date": "2026-03-25",
-     "url": "https://www.sec.gov/Archives/edgar/data/1838003/000110465926034401/tm2525595d13_fwp.htm"
-    },
-    {
-     "form": "FWP",
-     "date": "2026-04-03",
-     "url": "https://www.sec.gov/Archives/edgar/data/1838003/000110465926039680/tm2525595d14_fwp.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2026-04-06",
-     "url": "https://www.sec.gov/Archives/edgar/data/1838003/000110465926039715/tm2525595d15_ex-filingfees.htm"
-    },
-    {
-     "form": "FWP",
-     "date": "2026-04-09",
-     "url": "https://www.sec.gov/Archives/edgar/data/1838003/000110465926041557/tm2525595d17_fwp.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2026-07-01",
-     "url": "https://www.sec.gov/Archives/edgar/data/1838003/000110465926079489/tm2525595-12_s1a.htm"
-    },
-    {
-     "form": "FWP",
-     "date": "2026-07-01",
-     "url": "https://www.sec.gov/Archives/edgar/data/1838003/000110465926079500/tm2525595d22_fwp.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2026-07-15",
-     "url": "https://www.sec.gov/Archives/edgar/data/1838003/000110465926083917/tm2525595-23_s1a.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2026-08-10",
-     "url": "https://www.sec.gov/Archives/edgar/data/1838003/000110465926093252/tm2525595-26_s1a.htm"
-    },
-    {
-     "form": "FWP",
-     "date": "2026-08-11",
-     "url": "https://www.sec.gov/Archives/edgar/data/1838003/000110465926093527/tm2525595d29_fwp.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2026-09-28",
-     "url": "https://www.sec.gov/Archives/edgar/data/1838003/000110465926111104/tm2525595-30_s1a.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2026-11-16",
-     "url": "https://www.sec.gov/Archives/edgar/data/1838003/000110465926128582/tm2525595d32_ex-filingfees.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2026-12-03",
-     "url": "https://www.sec.gov/Archives/edgar/data/1838003/000110465926134394/tm2525595-34_s1a.htm"
-    }
-   ],
-   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=1838003"
-  },
-  {
    "cik": 2156248,
    "name": "B & T Global Holding Ltd.",
    "tickers": [],
@@ -1388,104 +1829,6 @@
     }
    ],
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2156248"
-  },
-  {
-   "cik": 2033264,
-   "name": "Vertical Data Inc.",
-   "tickers": [
-    "VDTA"
-   ],
-   "exchanges": [
-    "OTC"
-   ],
-   "sic": 8742,
-   "industry": "Services-Management Consulting Services",
-   "sector": "Business services",
-   "kind": "company",
-   "location": "NV",
-   "foreign": false,
-   "form": "S-1",
-   "stage": "effective",
-   "stalled": false,
-   "unpriced": true,
-   "first_filed": "2025-01-10",
-   "draft_date": null,
-   "amendments": 6,
-   "marketing": false,
-   "effective_date": "2026-10-13",
-   "listing_date": null,
-   "priced_date": null,
-   "withdrawn_date": null,
-   "last_activity": "2026-12-02",
-   "prior_attempts": 0,
-   "latest": {
-    "form": "S-1",
-    "date": "2026-12-02",
-    "url": "https://www.sec.gov/Archives/edgar/data/2033264/000149315226054904/forms-1.htm"
-   },
-   "filings": [
-    {
-     "form": "S-1",
-     "date": "2025-01-10",
-     "url": "https://www.sec.gov/Archives/edgar/data/2033264/000149315225001537/forms-1.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2025-03-20",
-     "url": "https://www.sec.gov/Archives/edgar/data/2033264/000149315225011044/forms-1a.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2025-05-02",
-     "url": "https://www.sec.gov/Archives/edgar/data/2033264/000164117225008151/forms-1a.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2025-05-22",
-     "url": "https://www.sec.gov/Archives/edgar/data/2033264/000164117225012114/forms-1a.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2025-06-05",
-     "url": "https://www.sec.gov/Archives/edgar/data/2033264/000164117225013817/forms-1a.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2025-06-18",
-     "url": "https://www.sec.gov/Archives/edgar/data/2033264/000164117225015592/forms-1a.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2025-06-25",
-     "url": "https://www.sec.gov/Archives/edgar/data/2033264/000164117225016517/forms-1a.htm"
-    },
-    {
-     "form": "EFFECT",
-     "date": "2025-07-09",
-     "url": "https://www.sec.gov/Archives/edgar/data/2033264/999999999525002200/xslEFFECTX01/primary_doc.xml"
-    },
-    {
-     "form": "EFFECT",
-     "date": "2026-06-11",
-     "url": "https://www.sec.gov/Archives/edgar/data/2033264/999999999526001956/xslEFFECTX01/primary_doc.xml"
-    },
-    {
-     "form": "S-1",
-     "date": "2026-10-02",
-     "url": "https://www.sec.gov/Archives/edgar/data/2033264/000149315226045574/forms-1.htm"
-    },
-    {
-     "form": "EFFECT",
-     "date": "2026-10-13",
-     "url": "https://www.sec.gov/Archives/edgar/data/2033264/999999999526003232/xslEFFECTX01/primary_doc.xml"
-    },
-    {
-     "form": "S-1",
-     "date": "2026-12-02",
-     "url": "https://www.sec.gov/Archives/edgar/data/2033264/000149315226054904/forms-1.htm"
-    }
-   ],
-   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2033264"
   },
   {
    "cik": 2137779,
@@ -2703,45 +3046,6 @@
     }
    ],
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2087087"
-  },
-  {
-   "cik": 2135148,
-   "name": "Kalohexis, Inc.",
-   "tickers": [],
-   "exchanges": [],
-   "sic": 2834,
-   "industry": "Pharmaceutical Preparations",
-   "sector": "Biotech and pharma",
-   "kind": "company",
-   "location": "IL",
-   "foreign": false,
-   "form": "S-1",
-   "stage": "filed",
-   "stalled": false,
-   "unpriced": false,
-   "first_filed": "2026-11-25",
-   "draft_date": "2026-07-02",
-   "amendments": 0,
-   "marketing": false,
-   "effective_date": null,
-   "listing_date": null,
-   "priced_date": null,
-   "withdrawn_date": null,
-   "last_activity": "2026-11-25",
-   "prior_attempts": 0,
-   "latest": {
-    "form": "S-1",
-    "date": "2026-11-25",
-    "url": "https://www.sec.gov/Archives/edgar/data/2135148/000149315226054198/forms-1.htm"
-   },
-   "filings": [
-    {
-     "form": "S-1",
-     "date": "2026-11-25",
-     "url": "https://www.sec.gov/Archives/edgar/data/2135148/000149315226054198/forms-1.htm"
-    }
-   ],
-   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2135148"
   },
   {
    "cik": 1889417,
@@ -4852,17 +5156,17 @@
     {
      "form": "F-1",
      "date": "2026-10-09",
-     "url": "https://www.sec.gov/Archives/edgar/data/1907709/000114036126039234/ny20076472x6_f1.htm"
+     "url": "https://www.sec.gov/Archives/edgar/data/1907709/000114036126039234/ny20076472x6_ex107.htm"
     },
     {
      "form": "F-1/A",
      "date": "2026-11-06",
-     "url": "https://www.sec.gov/Archives/edgar/data/1907709/000114036126042406/ny20076472x13_f1a.htm"
+     "url": "https://www.sec.gov/Archives/edgar/data/1907709/000114036126042406/ny20076472x13_ex107.htm"
     },
     {
      "form": "F-1/A",
      "date": "2026-11-12",
-     "url": "https://www.sec.gov/Archives/edgar/data/1907709/000114036126043309/ny20076472x16_f1a.htm"
+     "url": "https://www.sec.gov/Archives/edgar/data/1907709/000114036126043309/ny20076472x16_ex107.htm"
     },
     {
      "form": "8-A12B",
@@ -5205,50 +5509,6 @@
     }
    ],
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2125056"
-  },
-  {
-   "cik": 2153476,
-   "name": "Tattvance Corp",
-   "tickers": [],
-   "exchanges": [],
-   "sic": 7371,
-   "industry": "Services-Computer Programming Services",
-   "sector": "Software and internet",
-   "kind": "company",
-   "location": "WY",
-   "foreign": false,
-   "form": "S-1",
-   "stage": "amended",
-   "stalled": false,
-   "unpriced": false,
-   "first_filed": "2026-10-14",
-   "draft_date": null,
-   "amendments": 1,
-   "marketing": false,
-   "effective_date": null,
-   "listing_date": null,
-   "priced_date": null,
-   "withdrawn_date": null,
-   "last_activity": "2026-11-13",
-   "prior_attempts": 0,
-   "latest": {
-    "form": "S-1/A",
-    "date": "2026-11-13",
-    "url": "https://www.sec.gov/Archives/edgar/data/2153476/000117152026000334/eps12962_tatt.htm"
-   },
-   "filings": [
-    {
-     "form": "S-1",
-     "date": "2026-10-14",
-     "url": "https://www.sec.gov/Archives/edgar/data/2153476/000117152026000307/eps12870_tatt.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2026-11-13",
-     "url": "https://www.sec.gov/Archives/edgar/data/2153476/000117152026000334/eps12962_tatt.htm"
-    }
-   ],
-   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2153476"
   },
   {
    "cik": 2088223,
@@ -6271,7 +6531,7 @@
    "form": "S-1",
    "stage": "effective",
    "stalled": false,
-   "unpriced": false,
+   "unpriced": true,
    "first_filed": "2026-10-23",
    "draft_date": "2025-11-13",
    "amendments": 0,
@@ -7493,12 +7753,12 @@
     {
      "form": "S-1",
      "date": "2026-10-09",
-     "url": "https://www.sec.gov/Archives/edgar/data/2044950/000162828026065557/bambusa-sx1.htm"
+     "url": "https://www.sec.gov/Archives/edgar/data/2044950/000162828026065557/bbtxexfilingfees10826.htm"
     },
     {
      "form": "S-1/A",
      "date": "2026-10-26",
-     "url": "https://www.sec.gov/Archives/edgar/data/2044950/000162828026067119/bambusa-sx1a1.htm"
+     "url": "https://www.sec.gov/Archives/edgar/data/2044950/000162828026067119/bambusas1a-exfilingfees.htm"
     },
     {
      "form": "8-A12B",
@@ -8088,72 +8348,6 @@
     }
    ],
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2084031"
-  },
-  {
-   "cik": 2070237,
-   "name": "Hacker Interstellar Inc.",
-   "tickers": [
-    "SOUD"
-   ],
-   "exchanges": [],
-   "sic": 7370,
-   "industry": "Services-Computer Programming, Data Processing, Etc.",
-   "sector": "Software and internet",
-   "kind": "company",
-   "location": "China",
-   "foreign": true,
-   "form": "F-1",
-   "stage": "amended",
-   "stalled": false,
-   "unpriced": false,
-   "first_filed": "2026-02-13",
-   "draft_date": "2025-07-18",
-   "amendments": 5,
-   "marketing": false,
-   "effective_date": null,
-   "listing_date": null,
-   "priced_date": null,
-   "withdrawn_date": null,
-   "last_activity": "2026-10-28",
-   "prior_attempts": 0,
-   "latest": {
-    "form": "F-1/A",
-    "date": "2026-10-28",
-    "url": "https://www.sec.gov/Archives/edgar/data/2070237/000121390026113199/ea0243202-20.htm"
-   },
-   "filings": [
-    {
-     "form": "F-1",
-     "date": "2026-02-13",
-     "url": "https://www.sec.gov/Archives/edgar/data/2070237/000121390026015852/ea0243202-08.htm"
-    },
-    {
-     "form": "F-1/A",
-     "date": "2026-05-12",
-     "url": "https://www.sec.gov/Archives/edgar/data/2070237/000121390026054761/ea0243202-10.htm"
-    },
-    {
-     "form": "F-1/A",
-     "date": "2026-06-15",
-     "url": "https://www.sec.gov/Archives/edgar/data/2070237/000121390026068442/ea0243202-12.htm"
-    },
-    {
-     "form": "F-1/A",
-     "date": "2026-07-02",
-     "url": "https://www.sec.gov/Archives/edgar/data/2070237/000121390026074553/ea0243202-15.htm"
-    },
-    {
-     "form": "F-1/A",
-     "date": "2026-09-24",
-     "url": "https://www.sec.gov/Archives/edgar/data/2070237/000121390026102806/ea0243202-19.htm"
-    },
-    {
-     "form": "F-1/A",
-     "date": "2026-10-28",
-     "url": "https://www.sec.gov/Archives/edgar/data/2070237/000121390026113199/ea0243202-20.htm"
-    }
-   ],
-   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2070237"
   },
   {
    "cik": 2131303,
@@ -10032,99 +10226,6 @@
     }
    ],
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2004385"
-  },
-  {
-   "cik": 2032341,
-   "name": "CYABRA, INC.",
-   "tickers": [
-    "CYAB"
-   ],
-   "exchanges": [
-    "Nasdaq"
-   ],
-   "sic": 7372,
-   "industry": "Services-Prepackaged Software",
-   "sector": "Software and internet",
-   "kind": "company",
-   "location": "Israel",
-   "foreign": true,
-   "form": "S-1",
-   "stage": "effective",
-   "stalled": false,
-   "unpriced": true,
-   "first_filed": "2026-01-29",
-   "draft_date": null,
-   "amendments": 3,
-   "marketing": false,
-   "effective_date": "2026-10-16",
-   "listing_date": "2026-03-27",
-   "priced_date": null,
-   "withdrawn_date": null,
-   "last_activity": "2026-10-16",
-   "prior_attempts": 0,
-   "latest": {
-    "form": "S-1",
-    "date": "2026-10-08",
-    "url": "https://www.sec.gov/Archives/edgar/data/2032341/000121390026107694/ea0307932-s1_cyabra.htm"
-   },
-   "filings": [
-    {
-     "form": "S-1",
-     "date": "2026-01-29",
-     "url": "https://www.sec.gov/Archives/edgar/data/2032341/000121390026009190/ea0274040-s1_trailblaze.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2026-03-23",
-     "url": "https://www.sec.gov/Archives/edgar/data/2032341/000121390026032679/ea0274040-02.htm"
-    },
-    {
-     "form": "8-A12B",
-     "date": "2026-03-27",
-     "url": "https://www.sec.gov/Archives/edgar/data/2032341/000121390026035147/ea0283360-8a12b_cyabra.htm"
-    },
-    {
-     "form": "CERT",
-     "date": "2026-03-27",
-     "url": "https://www.sec.gov/Archives/edgar/data/2032341/000135445726000304/CYAB_8A_Cert_0002032341.pdf"
-    },
-    {
-     "form": "EFFECT",
-     "date": "2026-03-27",
-     "url": "https://www.sec.gov/Archives/edgar/data/2032341/999999999526000963/xslEFFECTX01/primary_doc.xml"
-    },
-    {
-     "form": "S-1",
-     "date": "2026-07-31",
-     "url": "https://www.sec.gov/Archives/edgar/data/2032341/000121390026083475/ea0299303-s1_cyabra.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2026-09-01",
-     "url": "https://www.sec.gov/Archives/edgar/data/2032341/000121390026096300/ea0304131-s1a1_cyabra.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2026-09-16",
-     "url": "https://www.sec.gov/Archives/edgar/data/2032341/000121390026100260/ea0305546-s1a2_cyabra.htm"
-    },
-    {
-     "form": "EFFECT",
-     "date": "2026-09-18",
-     "url": "https://www.sec.gov/Archives/edgar/data/2032341/999999999526003005/xslEFFECTX01/primary_doc.xml"
-    },
-    {
-     "form": "S-1",
-     "date": "2026-10-08",
-     "url": "https://www.sec.gov/Archives/edgar/data/2032341/000121390026107694/ea0307932-s1_cyabra.htm"
-    },
-    {
-     "form": "EFFECT",
-     "date": "2026-10-16",
-     "url": "https://www.sec.gov/Archives/edgar/data/2032341/999999999526003279/xslEFFECTX01/primary_doc.xml"
-    }
-   ],
-   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2032341"
   },
   {
    "amendments": 1,
@@ -12909,7 +13010,7 @@
     {
      "form": "F-1",
      "date": "2026-03-12",
-     "url": "https://www.sec.gov/Archives/edgar/data/2088375/000121390026026605/ea0278223-f1_turbogen.htm"
+     "url": "https://www.sec.gov/Archives/edgar/data/2088375/000121390026026605/ea027822301ex-fee.htm"
     },
     {
      "form": "F-1/A",
