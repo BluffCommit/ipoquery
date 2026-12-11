@@ -303,10 +303,9 @@
    "items": []
   },
   "1851535": {
-   "checked": "",
+   "checked": "2026-12-11T07:42",
    "name": "Lannister Mining",
-   "items": [],
-   "problem": "HTTPError: HTTP Error 429: Too Many Requests"
+   "items": []
   },
   "1953988": {
    "checked": "",
@@ -347,6 +346,30 @@
   "2070237": {
    "checked": "",
    "name": "Hacker Interstellar",
+   "items": [],
+   "problem": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  "2097702": {
+   "checked": "2026-12-11T07:42",
+   "name": "GOWell Energy Technology",
+   "items": [
+    {
+     "title": "GOWell Energy Technology Reports Operating Subsidiary First Half 2026 Financial Results and Provides Corporate Update",
+     "source": "manilatimes.net",
+     "date": "2026-10-21",
+     "url": "https://www.manilatimes.net/2026/10/21/tmt-newswire/globenewswire/gowell-energy-technology-reports-operating-subsidiarys-first-half-2026-financial-results-and-provides-corporate-update/2450665"
+    }
+   ]
+  },
+  "2033264": {
+   "checked": "",
+   "name": "Vertical Data",
+   "items": [],
+   "problem": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  "1099160": {
+   "checked": "",
+   "name": "BEASLEY BROADCAST",
    "items": [],
    "problem": "HTTPError: HTTP Error 429: Too Many Requests"
   }

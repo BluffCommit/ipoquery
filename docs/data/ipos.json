@@ -1,10 +1,10 @@
 {
  "source": "SEC EDGAR",
- "data_changed": "2026-12-10",
+ "data_changed": "2026-12-11",
  "counts": {
-  "amended": 224,
+  "amended": 225,
+  "filed": 132,
   "effective": 164,
-  "filed": 131,
   "priced": 310,
   "withdrawn": 55
  },
@@ -64,6 +64,111 @@
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2078532"
   },
   {
+   "cik": 2070087,
+   "name": "Koei Group Co., Ltd.",
+   "tickers": [
+    "KOEI"
+   ],
+   "exchanges": [],
+   "sic": 4953,
+   "industry": "Refuse Systems",
+   "sector": "Energy and utilities",
+   "kind": "company",
+   "location": "Japan",
+   "foreign": true,
+   "form": "F-1",
+   "stage": "amended",
+   "stalled": false,
+   "unpriced": false,
+   "first_filed": "2026-06-29",
+   "draft_date": "2025-05-29",
+   "amendments": 4,
+   "marketing": false,
+   "effective_date": null,
+   "listing_date": null,
+   "priced_date": null,
+   "withdrawn_date": null,
+   "last_activity": "2026-12-10",
+   "prior_attempts": 0,
+   "latest": {
+    "form": "F-1/A",
+    "date": "2026-12-10",
+    "url": "https://www.sec.gov/Archives/edgar/data/2070087/000149315226056126/ex107.htm"
+   },
+   "filings": [
+    {
+     "form": "F-1",
+     "date": "2026-06-29",
+     "url": "https://www.sec.gov/Archives/edgar/data/2070087/000149315226031115/ex107.htm"
+    },
+    {
+     "form": "F-1/A",
+     "date": "2026-08-06",
+     "url": "https://www.sec.gov/Archives/edgar/data/2070087/000149315226036409/formf-1a.htm"
+    },
+    {
+     "form": "F-1/A",
+     "date": "2026-09-16",
+     "url": "https://www.sec.gov/Archives/edgar/data/2070087/000149315226042913/formf-1a.htm"
+    },
+    {
+     "form": "F-1/A",
+     "date": "2026-11-24",
+     "url": "https://www.sec.gov/Archives/edgar/data/2070087/000149315226053976/ex107.htm"
+    },
+    {
+     "form": "F-1/A",
+     "date": "2026-12-10",
+     "url": "https://www.sec.gov/Archives/edgar/data/2070087/000149315226056126/ex107.htm"
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2070087"
+  },
+  {
+   "cik": 2161470,
+   "name": "Holvek Technologies Corp",
+   "tickers": [],
+   "exchanges": [],
+   "sic": 7372,
+   "industry": "Services-Prepackaged Software",
+   "sector": "Software and internet",
+   "kind": "company",
+   "location": "WY",
+   "foreign": false,
+   "form": "S-1",
+   "stage": "amended",
+   "stalled": false,
+   "unpriced": false,
+   "first_filed": "2026-11-05",
+   "draft_date": null,
+   "amendments": 1,
+   "marketing": false,
+   "effective_date": null,
+   "listing_date": null,
+   "priced_date": null,
+   "withdrawn_date": null,
+   "last_activity": "2026-12-10",
+   "prior_attempts": 0,
+   "latest": {
+    "form": "S-1/A",
+    "date": "2026-12-10",
+    "url": "https://www.sec.gov/Archives/edgar/data/2161470/000216147026000004/form_s1a1.htm"
+   },
+   "filings": [
+    {
+     "form": "S-1",
+     "date": "2026-11-05",
+     "url": "https://www.sec.gov/Archives/edgar/data/2161470/000216147026000002/filing_fee.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-12-10",
+     "url": "https://www.sec.gov/Archives/edgar/data/2161470/000216147026000004/form_s1a1.htm"
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2161470"
+  },
+  {
    "cik": 2070237,
    "name": "Hacker Interstellar Inc.",
    "tickers": [
@@ -99,7 +204,7 @@
     {
      "form": "F-1",
      "date": "2026-02-13",
-     "url": "https://www.sec.gov/Archives/edgar/data/2070237/000121390026015852/ea0243202-08.htm"
+     "url": "https://www.sec.gov/Archives/edgar/data/2070237/000121390026015852/ea024320208ex-fee_hacker.htm"
     },
     {
      "form": "F-1/A",
@@ -133,6 +238,49 @@
     }
    ],
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2070237"
+  },
+  {
+   "cik": 2097702,
+   "name": "GOWell Energy Technology",
+   "tickers": [
+    "GOW"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": 3533,
+   "industry": "Oil & Gas Field Machinery & Equipment",
+   "sector": "Industrials",
+   "kind": "company",
+   "location": "Singapore",
+   "foreign": true,
+   "form": "F-1",
+   "stage": "filed",
+   "stalled": false,
+   "unpriced": false,
+   "first_filed": "2026-12-10",
+   "draft_date": "2025-12-23",
+   "amendments": 0,
+   "marketing": false,
+   "effective_date": null,
+   "listing_date": null,
+   "priced_date": null,
+   "withdrawn_date": null,
+   "last_activity": "2026-12-10",
+   "prior_attempts": 0,
+   "latest": {
+    "form": "F-1",
+    "date": "2026-12-10",
+    "url": "https://www.sec.gov/Archives/edgar/data/2097702/000121390026128123/ea030976204ex-fee.htm"
+   },
+   "filings": [
+    {
+     "form": "F-1",
+     "date": "2026-12-10",
+     "url": "https://www.sec.gov/Archives/edgar/data/2097702/000121390026128123/ea030976204ex-fee.htm"
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2097702"
   },
   {
    "cik": 1838003,
@@ -227,6 +375,126 @@
     }
    ],
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=1838003"
+  },
+  {
+   "cik": 2115027,
+   "name": "Cryptex Digital Market Cap ETF",
+   "tickers": [
+    "BAGZ"
+   ],
+   "exchanges": [],
+   "sic": 6221,
+   "industry": "Commodity Contracts Brokers & Dealers",
+   "sector": "Finance",
+   "kind": "fund",
+   "location": "WY",
+   "foreign": false,
+   "form": "S-1",
+   "stage": "amended",
+   "stalled": false,
+   "unpriced": false,
+   "first_filed": "2026-03-25",
+   "draft_date": null,
+   "amendments": 7,
+   "marketing": false,
+   "effective_date": null,
+   "listing_date": "2026-12-10",
+   "priced_date": null,
+   "withdrawn_date": null,
+   "last_activity": "2026-12-10",
+   "prior_attempts": 0,
+   "latest": {
+    "form": "S-1/A",
+    "date": "2026-11-10",
+    "url": "https://www.sec.gov/Archives/edgar/data/2115027/000121390026117956/ea0311625-s1a7_cryptex.htm"
+   },
+   "filings": [
+    {
+     "form": "S-1",
+     "date": "2026-03-25",
+     "url": "https://www.sec.gov/Archives/edgar/data/2115027/000121390026034064/ea027981601ex-fee.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-06-25",
+     "url": "https://www.sec.gov/Archives/edgar/data/2115027/000121390026071931/ea0295582-s1a1_cryptex.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-07-24",
+     "url": "https://www.sec.gov/Archives/edgar/data/2115027/000121390026081379/ea0299142-s1a2_cryptex.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-08-24",
+     "url": "https://www.sec.gov/Archives/edgar/data/2115027/000121390026092828/ea0302622-s1a3_cryptex.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-09-11",
+     "url": "https://www.sec.gov/Archives/edgar/data/2115027/000121390026099328/ea0305219-s1a4_cryptex.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-09-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/2115027/000121390026105231/ea0307021-s1a5_cryptex.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-10-23",
+     "url": "https://www.sec.gov/Archives/edgar/data/2115027/000121390026112016/ea0309477-s1a6_cryptex.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-11-10",
+     "url": "https://www.sec.gov/Archives/edgar/data/2115027/000121390026117956/ea0311625-s1a7_cryptex.htm"
+    },
+    {
+     "form": "8-A12B",
+     "date": "2026-12-10",
+     "url": "https://www.sec.gov/Archives/edgar/data/2115027/000121390026128454/ea0315150-8a12b_cryptex.htm"
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2115027"
+  },
+  {
+   "cik": 2057930,
+   "name": "CITYLIFE CREATOR Ltd",
+   "tickers": [],
+   "exchanges": [],
+   "sic": 5080,
+   "industry": "Wholesale-Machinery, Equipment & Supplies",
+   "sector": "Industrials",
+   "kind": "company",
+   "location": "China",
+   "foreign": true,
+   "form": "F-1",
+   "stage": "filed",
+   "stalled": false,
+   "unpriced": false,
+   "first_filed": "2026-12-10",
+   "draft_date": "2025-03-07",
+   "amendments": 0,
+   "marketing": false,
+   "effective_date": null,
+   "listing_date": null,
+   "priced_date": null,
+   "withdrawn_date": null,
+   "last_activity": "2026-12-10",
+   "prior_attempts": 0,
+   "latest": {
+    "form": "F-1",
+    "date": "2026-12-10",
+    "url": "https://www.sec.gov/Archives/edgar/data/2057930/000168316826009399/citylife_ex107.htm"
+   },
+   "filings": [
+    {
+     "form": "F-1",
+     "date": "2026-12-10",
+     "url": "https://www.sec.gov/Archives/edgar/data/2057930/000168316826009399/citylife_ex107.htm"
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2057930"
   },
   {
    "cik": 2033264,
@@ -454,18 +722,18 @@
    "latest": {
     "form": "S-1/A",
     "date": "2026-11-13",
-    "url": "https://www.sec.gov/Archives/edgar/data/2153476/000117152026000334/eps12962_tatt.htm"
+    "url": "https://www.sec.gov/Archives/edgar/data/2153476/000117152026000334/ex107.htm"
    },
    "filings": [
     {
      "form": "S-1",
      "date": "2026-10-14",
-     "url": "https://www.sec.gov/Archives/edgar/data/2153476/000117152026000307/eps12870_tatt.htm"
+     "url": "https://www.sec.gov/Archives/edgar/data/2153476/000117152026000307/ex107.htm"
     },
     {
      "form": "S-1/A",
      "date": "2026-11-13",
-     "url": "https://www.sec.gov/Archives/edgar/data/2153476/000117152026000334/eps12962_tatt.htm"
+     "url": "https://www.sec.gov/Archives/edgar/data/2153476/000117152026000334/ex107.htm"
     },
     {
      "form": "EFFECT",
@@ -3399,62 +3667,6 @@
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2148546"
   },
   {
-   "cik": 2070087,
-   "name": "Koei Group Co., Ltd.",
-   "tickers": [
-    "KOEI"
-   ],
-   "exchanges": [],
-   "sic": 4953,
-   "industry": "Refuse Systems",
-   "sector": "Energy and utilities",
-   "kind": "company",
-   "location": "Japan",
-   "foreign": true,
-   "form": "F-1",
-   "stage": "amended",
-   "stalled": false,
-   "unpriced": false,
-   "first_filed": "2026-06-29",
-   "draft_date": "2025-05-29",
-   "amendments": 3,
-   "marketing": false,
-   "effective_date": null,
-   "listing_date": null,
-   "priced_date": null,
-   "withdrawn_date": null,
-   "last_activity": "2026-11-24",
-   "prior_attempts": 0,
-   "latest": {
-    "form": "F-1/A",
-    "date": "2026-11-24",
-    "url": "https://www.sec.gov/Archives/edgar/data/2070087/000149315226053976/formf-1a.htm"
-   },
-   "filings": [
-    {
-     "form": "F-1",
-     "date": "2026-06-29",
-     "url": "https://www.sec.gov/Archives/edgar/data/2070087/000149315226031115/formf-1.htm"
-    },
-    {
-     "form": "F-1/A",
-     "date": "2026-08-06",
-     "url": "https://www.sec.gov/Archives/edgar/data/2070087/000149315226036409/formf-1a.htm"
-    },
-    {
-     "form": "F-1/A",
-     "date": "2026-09-16",
-     "url": "https://www.sec.gov/Archives/edgar/data/2070087/000149315226042913/formf-1a.htm"
-    },
-    {
-     "form": "F-1/A",
-     "date": "2026-11-24",
-     "url": "https://www.sec.gov/Archives/edgar/data/2070087/000149315226053976/formf-1a.htm"
-    }
-   ],
-   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2070087"
-  },
-  {
    "cik": 2123920,
    "name": "Focus Media Network Ltd",
    "tickers": [
@@ -6136,7 +6348,7 @@
    "form": "S-1",
    "stage": "effective",
    "stalled": false,
-   "unpriced": false,
+   "unpriced": true,
    "first_filed": "2026-09-14",
    "draft_date": null,
    "amendments": 2,
@@ -6190,7 +6402,7 @@
    "form": "S-1",
    "stage": "effective",
    "stalled": false,
-   "unpriced": false,
+   "unpriced": true,
    "first_filed": "2026-07-31",
    "draft_date": null,
    "amendments": 2,
@@ -6229,82 +6441,6 @@
     }
    ],
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2136571"
-  },
-  {
-   "cik": 2115027,
-   "name": "Cryptex Digital Market Cap ETF",
-   "tickers": [
-    "BAGZ"
-   ],
-   "exchanges": [],
-   "sic": 6221,
-   "industry": "Commodity Contracts Brokers & Dealers",
-   "sector": "Finance",
-   "kind": "fund",
-   "location": "WY",
-   "foreign": false,
-   "form": "S-1",
-   "stage": "amended",
-   "stalled": false,
-   "unpriced": false,
-   "first_filed": "2026-03-25",
-   "draft_date": null,
-   "amendments": 7,
-   "marketing": false,
-   "effective_date": null,
-   "listing_date": null,
-   "priced_date": null,
-   "withdrawn_date": null,
-   "last_activity": "2026-11-10",
-   "prior_attempts": 0,
-   "latest": {
-    "form": "S-1/A",
-    "date": "2026-11-10",
-    "url": "https://www.sec.gov/Archives/edgar/data/2115027/000121390026117956/ea0311625-s1a7_cryptex.htm"
-   },
-   "filings": [
-    {
-     "form": "S-1",
-     "date": "2026-03-25",
-     "url": "https://www.sec.gov/Archives/edgar/data/2115027/000121390026034064/ea0279816-s1_cryptex.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2026-06-25",
-     "url": "https://www.sec.gov/Archives/edgar/data/2115027/000121390026071931/ea0295582-s1a1_cryptex.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2026-07-24",
-     "url": "https://www.sec.gov/Archives/edgar/data/2115027/000121390026081379/ea0299142-s1a2_cryptex.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2026-08-24",
-     "url": "https://www.sec.gov/Archives/edgar/data/2115027/000121390026092828/ea0302622-s1a3_cryptex.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2026-09-11",
-     "url": "https://www.sec.gov/Archives/edgar/data/2115027/000121390026099328/ea0305219-s1a4_cryptex.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2026-09-30",
-     "url": "https://www.sec.gov/Archives/edgar/data/2115027/000121390026105231/ea0307021-s1a5_cryptex.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2026-10-23",
-     "url": "https://www.sec.gov/Archives/edgar/data/2115027/000121390026112016/ea0309477-s1a6_cryptex.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2026-11-10",
-     "url": "https://www.sec.gov/Archives/edgar/data/2115027/000121390026117956/ea0311625-s1a7_cryptex.htm"
-    }
-   ],
-   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2115027"
   },
   {
    "cik": 2162540,
@@ -6951,45 +7087,6 @@
     }
    ],
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2114402"
-  },
-  {
-   "cik": 2161470,
-   "name": "Holvek Technologies Corp",
-   "tickers": [],
-   "exchanges": [],
-   "sic": 0,
-   "industry": "",
-   "sector": "Not yet classified",
-   "kind": "company",
-   "location": "WY",
-   "foreign": false,
-   "form": "S-1",
-   "stage": "filed",
-   "stalled": false,
-   "unpriced": false,
-   "first_filed": "2026-11-05",
-   "draft_date": null,
-   "amendments": 0,
-   "marketing": false,
-   "effective_date": null,
-   "listing_date": null,
-   "priced_date": null,
-   "withdrawn_date": null,
-   "last_activity": "2026-11-05",
-   "prior_attempts": 0,
-   "latest": {
-    "form": "S-1",
-    "date": "2026-11-05",
-    "url": "https://www.sec.gov/Archives/edgar/data/2161470/000216147026000002/form_s1.htm"
-   },
-   "filings": [
-    {
-     "form": "S-1",
-     "date": "2026-11-05",
-     "url": "https://www.sec.gov/Archives/edgar/data/2161470/000216147026000002/form_s1.htm"
-    }
-   ],
-   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2161470"
   },
   {
    "cik": 2073616,
@@ -7890,7 +7987,7 @@
     {
      "form": "S-1",
      "date": "2026-10-09",
-     "url": "https://www.sec.gov/Archives/edgar/data/2124080/000119312526419104/na-20261009.htm"
+     "url": "https://www.sec.gov/Archives/edgar/data/2124080/000119312526419104/na-exfiling_fees.htm"
     },
     {
      "form": "S-1/A",
@@ -7900,7 +7997,7 @@
     {
      "form": "S-1/A",
      "date": "2026-10-26",
-     "url": "https://www.sec.gov/Archives/edgar/data/2124080/000119312526431023/na-20261026.htm"
+     "url": "https://www.sec.gov/Archives/edgar/data/2124080/000119312526431023/na-exfiling_fees.htm"
     },
     {
      "form": "8-A12B",
@@ -8354,9 +8451,14 @@
    "name": "SPACCircle Acquisition Corp.",
    "tickers": [
     "SCQC",
-    "SCQCU"
+    "SCQCR",
+    "SCQCU",
+    "SCQCW"
    ],
    "exchanges": [
+    "Nasdaq",
+    "Nasdaq",
+    "Nasdaq",
     "Nasdaq"
    ],
    "sic": 6770,
@@ -49643,8 +49745,7 @@
    "cik": 1463208,
    "name": "Transportation & Logistics Systems, Inc.",
    "tickers": [
-    "TLSS",
-    "TLSSD"
+    "TLSS"
    ],
    "exchanges": [
     "OTC"
@@ -49672,7 +49773,7 @@
    "latest": {
     "form": "S-1",
     "date": "2026-01-13",
-    "url": "https://www.sec.gov/Archives/edgar/data/1463208/000149315226002094/forms-1.htm"
+    "url": "https://www.sec.gov/Archives/edgar/data/1463208/000149315226002094/ex107.htm"
    },
    "filings": [
     {
@@ -49728,7 +49829,7 @@
     {
      "form": "S-1",
      "date": "2026-01-13",
-     "url": "https://www.sec.gov/Archives/edgar/data/1463208/000149315226002094/forms-1.htm"
+     "url": "https://www.sec.gov/Archives/edgar/data/1463208/000149315226002094/ex107.htm"
     },
     {
      "form": "EFFECT",
