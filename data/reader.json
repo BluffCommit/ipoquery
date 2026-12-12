@@ -1426,9 +1426,9 @@
   },
   "2045151": {
    "form": "S-1/A",
-   "date": "2026-08-31",
-   "url": "https://www.sec.gov/Archives/edgar/data/2045151/000121390026095715/ea0285017-07.htm",
-   "read": "2026-11-18",
+   "date": "2026-12-11",
+   "url": "https://www.sec.gov/Archives/edgar/data/2045151/000121390026128889/ea0285017-09.htm",
+   "read": "2026-12-12",
    "result": "not confirmed",
    "notes": [
     "no price range in this filing yet"
@@ -1758,10 +1758,10 @@
    ]
   },
   "2162540": {
-   "form": "S-1",
-   "date": "2026-11-10",
-   "url": "https://www.sec.gov/Archives/edgar/data/2162540/000119312526455481/d338869ds1.htm",
-   "read": "2026-11-18",
+   "form": "S-1/A",
+   "date": "2026-12-11",
+   "url": "https://www.sec.gov/Archives/edgar/data/2162540/000119312526494442/d338869ds1a.htm",
+   "read": "2026-12-12",
    "result": "not confirmed",
    "notes": [
     "price range 55 to 81 is not confirmed anywhere else in the filing"
@@ -1869,10 +1869,10 @@
    ]
   },
   "2158764": {
-   "form": "S-1",
-   "date": "2026-11-02",
-   "url": "https://www.sec.gov/Archives/edgar/data/2158764/000117152026000318/eps12907_jalika.htm",
-   "read": "2026-11-18",
+   "form": "S-1/A",
+   "date": "2026-12-11",
+   "url": "https://www.sec.gov/Archives/edgar/data/2158764/000117152026000350/eps12989_jalika.htm",
+   "read": "2026-12-12",
    "result": "not confirmed",
    "notes": [
     "no price range in this filing yet"
@@ -1910,13 +1910,12 @@
   },
   "2049977": {
    "form": "S-1/A",
-   "date": "2026-10-28",
-   "url": "https://www.sec.gov/Archives/edgar/data/2049977/000121390026113388/ea0225405-18.htm",
-   "read": "2026-11-18",
+   "date": "2026-12-11",
+   "url": "https://www.sec.gov/Archives/edgar/data/2049977/000121390026128488/ea0225405-20.htm",
+   "read": "2026-12-12",
    "result": "not confirmed",
    "notes": [
-    "the number of shares the company is selling is not stated the same way twice",
-    "near:  5,000,000 shares of common stock this prospectus (\"prospectus\") relates to the initial public offering of 5,000,000 shares of common stock by starton holdings, inc., a delaware corporation (\"we\", \"our\", \"us\", \"starton\" or the \"company\"). prior to this offering, there has been no"
+    "no price range in this filing yet"
    ]
   },
   "2159516": {

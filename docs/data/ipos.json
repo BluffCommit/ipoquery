@@ -1,14 +1,354 @@
 {
  "source": "SEC EDGAR",
- "data_changed": "2026-12-11",
+ "data_changed": "2026-12-12",
  "counts": {
-  "amended": 225,
-  "filed": 132,
+  "amended": 227,
+  "filed": 130,
   "effective": 164,
   "priced": 310,
   "withdrawn": 55
  },
  "ipos": [
+  {
+   "cik": 2045151,
+   "name": "Tailored Brands, Inc. / DE",
+   "tickers": [],
+   "exchanges": [],
+   "sic": 5600,
+   "industry": "Retail-Apparel & Accessory Stores",
+   "sector": "Consumer and retail",
+   "kind": "company",
+   "location": "NY",
+   "foreign": false,
+   "form": "S-1",
+   "stage": "amended",
+   "stalled": false,
+   "unpriced": false,
+   "first_filed": "2026-07-10",
+   "draft_date": "2026-04-21",
+   "amendments": 2,
+   "marketing": false,
+   "effective_date": null,
+   "listing_date": null,
+   "priced_date": null,
+   "withdrawn_date": null,
+   "last_activity": "2026-12-11",
+   "prior_attempts": 0,
+   "latest": {
+    "form": "S-1/A",
+    "date": "2026-12-11",
+    "url": "https://www.sec.gov/Archives/edgar/data/2045151/000121390026128889/ea0285017-09.htm"
+   },
+   "filings": [
+    {
+     "form": "S-1",
+     "date": "2026-07-10",
+     "url": "https://www.sec.gov/Archives/edgar/data/2045151/000121390026077111/ea0285017-05.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-08-31",
+     "url": "https://www.sec.gov/Archives/edgar/data/2045151/000121390026095715/ea0285017-07.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-12-11",
+     "url": "https://www.sec.gov/Archives/edgar/data/2045151/000121390026128889/ea0285017-09.htm"
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2045151"
+  },
+  {
+   "cik": 2049977,
+   "name": "Starton Holdings, Inc.",
+   "tickers": [],
+   "exchanges": [],
+   "sic": 2834,
+   "industry": "Pharmaceutical Preparations",
+   "sector": "Biotech and pharma",
+   "kind": "company",
+   "location": "NJ",
+   "foreign": false,
+   "form": "S-1",
+   "stage": "amended",
+   "stalled": false,
+   "unpriced": false,
+   "first_filed": "2025-12-11",
+   "draft_date": "2024-12-31",
+   "amendments": 7,
+   "marketing": false,
+   "effective_date": null,
+   "listing_date": null,
+   "priced_date": null,
+   "withdrawn_date": null,
+   "last_activity": "2026-12-11",
+   "prior_attempts": 0,
+   "latest": {
+    "form": "S-1/A",
+    "date": "2026-12-11",
+    "url": "https://www.sec.gov/Archives/edgar/data/2049977/000121390026128488/ea0225405-20.htm"
+   },
+   "filings": [
+    {
+     "form": "S-1",
+     "date": "2025-12-11",
+     "url": "https://www.sec.gov/Archives/edgar/data/2049977/000121390025120206/ea0225405-06.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-01-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/2049977/000121390026009696/ea0225405-08.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-03-13",
+     "url": "https://www.sec.gov/Archives/edgar/data/2049977/000121390026027771/ea0225405-10.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-04-07",
+     "url": "https://www.sec.gov/Archives/edgar/data/2049977/000121390026040616/ea0225405-12.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-06-09",
+     "url": "https://www.sec.gov/Archives/edgar/data/2049977/000121390026066466/ea0225405-15.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-07-13",
+     "url": "https://www.sec.gov/Archives/edgar/data/2049977/000121390026077653/ea0225405-16.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-10-28",
+     "url": "https://www.sec.gov/Archives/edgar/data/2049977/000121390026113388/ea0225405-18.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-12-11",
+     "url": "https://www.sec.gov/Archives/edgar/data/2049977/000121390026128488/ea0225405-20.htm"
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2049977"
+  },
+  {
+   "cik": 2140589,
+   "name": "Laris Growth Acquisition Corp.",
+   "tickers": [
+    "LARS"
+   ],
+   "exchanges": [],
+   "sic": 6770,
+   "industry": "Blank Checks",
+   "sector": "Finance",
+   "kind": "spac",
+   "location": "Cayman Islands",
+   "foreign": true,
+   "form": "S-1",
+   "stage": "amended",
+   "stalled": false,
+   "unpriced": false,
+   "first_filed": "2026-07-02",
+   "draft_date": null,
+   "amendments": 2,
+   "marketing": false,
+   "effective_date": null,
+   "listing_date": null,
+   "priced_date": null,
+   "withdrawn_date": null,
+   "last_activity": "2026-12-11",
+   "prior_attempts": 0,
+   "latest": {
+    "form": "S-1/A",
+    "date": "2026-12-11",
+    "url": "https://www.sec.gov/Archives/edgar/data/2140589/000121390026128951/ea0294724-03.htm"
+   },
+   "filings": [
+    {
+     "form": "S-1",
+     "date": "2026-07-02",
+     "url": "https://www.sec.gov/Archives/edgar/data/2140589/000121390026075107/ea0294724-01.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-09-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/2140589/000121390026105340/ea0294724-02.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-12-11",
+     "url": "https://www.sec.gov/Archives/edgar/data/2140589/000121390026128951/ea0294724-03.htm"
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2140589"
+  },
+  {
+   "cik": 1973276,
+   "name": "LIS Technologies Inc",
+   "tickers": [
+    "LIS"
+   ],
+   "exchanges": [],
+   "sic": 2810,
+   "industry": "Industrial Inorganic Chemicals",
+   "sector": "Industrials",
+   "kind": "company",
+   "location": "NY",
+   "foreign": false,
+   "form": "S-1",
+   "stage": "amended",
+   "stalled": false,
+   "unpriced": false,
+   "first_filed": "2026-10-26",
+   "draft_date": "2026-07-20",
+   "amendments": 3,
+   "marketing": true,
+   "effective_date": null,
+   "listing_date": "2026-12-11",
+   "priced_date": null,
+   "withdrawn_date": null,
+   "last_activity": "2026-12-11",
+   "prior_attempts": 0,
+   "latest": {
+    "form": "S-1/A",
+    "date": "2026-11-20",
+    "url": "https://www.sec.gov/Archives/edgar/data/1973276/000149315226053406/forms-1a.htm"
+   },
+   "filings": [
+    {
+     "form": "S-1",
+     "date": "2026-10-26",
+     "url": "https://www.sec.gov/Archives/edgar/data/1973276/000149315226048438/forms-1.htm"
+    },
+    {
+     "form": "FWP",
+     "date": "2026-10-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/1973276/000149315226049430/formfwp.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-11-05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1973276/000149315226050287/forms-1a.htm"
+    },
+    {
+     "form": "FWP",
+     "date": "2026-11-06",
+     "url": "https://www.sec.gov/Archives/edgar/data/1973276/000149315226050302/formfwp.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-11-18",
+     "url": "https://www.sec.gov/Archives/edgar/data/1973276/000149315226052907/forms-1a.htm"
+    },
+    {
+     "form": "FWP",
+     "date": "2026-11-18",
+     "url": "https://www.sec.gov/Archives/edgar/data/1973276/000149315226053019/formfwp.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-11-20",
+     "url": "https://www.sec.gov/Archives/edgar/data/1973276/000149315226053406/forms-1a.htm"
+    },
+    {
+     "form": "8-A12B",
+     "date": "2026-12-11",
+     "url": "https://www.sec.gov/Archives/edgar/data/1973276/000149315226056364/form8-a12b.htm"
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=1973276"
+  },
+  {
+   "cik": 2158764,
+   "name": "Ja-Lika Corp",
+   "tickers": [],
+   "exchanges": [],
+   "sic": 7371,
+   "industry": "Services-Computer Programming Services",
+   "sector": "Software and internet",
+   "kind": "company",
+   "location": "WY",
+   "foreign": false,
+   "form": "S-1",
+   "stage": "amended",
+   "stalled": false,
+   "unpriced": false,
+   "first_filed": "2026-11-02",
+   "draft_date": null,
+   "amendments": 1,
+   "marketing": false,
+   "effective_date": null,
+   "listing_date": null,
+   "priced_date": null,
+   "withdrawn_date": null,
+   "last_activity": "2026-12-11",
+   "prior_attempts": 0,
+   "latest": {
+    "form": "S-1/A",
+    "date": "2026-12-11",
+    "url": "https://www.sec.gov/Archives/edgar/data/2158764/000117152026000350/eps12989_jalika.htm"
+   },
+   "filings": [
+    {
+     "form": "S-1",
+     "date": "2026-11-02",
+     "url": "https://www.sec.gov/Archives/edgar/data/2158764/000117152026000318/eps12907_jalika.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-12-11",
+     "url": "https://www.sec.gov/Archives/edgar/data/2158764/000117152026000350/eps12989_jalika.htm"
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2158764"
+  },
+  {
+   "cik": 2162540,
+   "name": "American Barrick Gold Corp",
+   "tickers": [
+    "ABGC"
+   ],
+   "exchanges": [],
+   "sic": 1040,
+   "industry": "Gold and Silver Ores",
+   "sector": "Energy and utilities",
+   "kind": "company",
+   "location": "NV",
+   "foreign": false,
+   "form": "S-1",
+   "stage": "amended",
+   "stalled": false,
+   "unpriced": false,
+   "first_filed": "2026-11-10",
+   "draft_date": null,
+   "amendments": 1,
+   "marketing": false,
+   "effective_date": null,
+   "listing_date": null,
+   "priced_date": null,
+   "withdrawn_date": null,
+   "last_activity": "2026-12-11",
+   "prior_attempts": 0,
+   "latest": {
+    "form": "S-1/A",
+    "date": "2026-12-11",
+    "url": "https://www.sec.gov/Archives/edgar/data/2162540/000119312526494442/d338869ds1a.htm"
+   },
+   "filings": [
+    {
+     "form": "S-1",
+     "date": "2026-11-10",
+     "url": "https://www.sec.gov/Archives/edgar/data/2162540/000119312526455481/d338869ds1.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-12-11",
+     "url": "https://www.sec.gov/Archives/edgar/data/2162540/000119312526494442/d338869ds1a.htm"
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2162540"
+  },
   {
    "cik": 2078532,
    "name": "Red Wisdom Creation Ltd",
@@ -4330,77 +4670,6 @@
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=1770069"
   },
   {
-   "cik": 1973276,
-   "name": "LIS Technologies Inc",
-   "tickers": [
-    "LIS"
-   ],
-   "exchanges": [],
-   "sic": 2810,
-   "industry": "Industrial Inorganic Chemicals",
-   "sector": "Industrials",
-   "kind": "company",
-   "location": "NY",
-   "foreign": false,
-   "form": "S-1",
-   "stage": "amended",
-   "stalled": false,
-   "unpriced": false,
-   "first_filed": "2026-10-26",
-   "draft_date": "2026-07-20",
-   "amendments": 3,
-   "marketing": true,
-   "effective_date": null,
-   "listing_date": null,
-   "priced_date": null,
-   "withdrawn_date": null,
-   "last_activity": "2026-11-20",
-   "prior_attempts": 0,
-   "latest": {
-    "form": "S-1/A",
-    "date": "2026-11-20",
-    "url": "https://www.sec.gov/Archives/edgar/data/1973276/000149315226053406/forms-1a.htm"
-   },
-   "filings": [
-    {
-     "form": "S-1",
-     "date": "2026-10-26",
-     "url": "https://www.sec.gov/Archives/edgar/data/1973276/000149315226048438/forms-1.htm"
-    },
-    {
-     "form": "FWP",
-     "date": "2026-10-30",
-     "url": "https://www.sec.gov/Archives/edgar/data/1973276/000149315226049430/formfwp.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2026-11-05",
-     "url": "https://www.sec.gov/Archives/edgar/data/1973276/000149315226050287/forms-1a.htm"
-    },
-    {
-     "form": "FWP",
-     "date": "2026-11-06",
-     "url": "https://www.sec.gov/Archives/edgar/data/1973276/000149315226050302/formfwp.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2026-11-18",
-     "url": "https://www.sec.gov/Archives/edgar/data/1973276/000149315226052907/forms-1a.htm"
-    },
-    {
-     "form": "FWP",
-     "date": "2026-11-18",
-     "url": "https://www.sec.gov/Archives/edgar/data/1973276/000149315226053019/formfwp.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2026-11-20",
-     "url": "https://www.sec.gov/Archives/edgar/data/1973276/000149315226053406/forms-1a.htm"
-    }
-   ],
-   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=1973276"
-  },
-  {
    "amendments": 4,
    "cik": 2046216,
    "draft_date": "2024-12-13",
@@ -6443,45 +6712,6 @@
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2136571"
   },
   {
-   "cik": 2162540,
-   "name": "American Barrick Gold Corp",
-   "tickers": [],
-   "exchanges": [],
-   "sic": 0,
-   "industry": "",
-   "sector": "Not yet classified",
-   "kind": "company",
-   "location": "NV",
-   "foreign": false,
-   "form": "S-1",
-   "stage": "filed",
-   "stalled": false,
-   "unpriced": false,
-   "first_filed": "2026-11-10",
-   "draft_date": null,
-   "amendments": 0,
-   "marketing": false,
-   "effective_date": null,
-   "listing_date": null,
-   "priced_date": null,
-   "withdrawn_date": null,
-   "last_activity": "2026-11-10",
-   "prior_attempts": 0,
-   "latest": {
-    "form": "S-1",
-    "date": "2026-11-10",
-    "url": "https://www.sec.gov/Archives/edgar/data/2162540/000119312526455481/d338869ds1.htm"
-   },
-   "filings": [
-    {
-     "form": "S-1",
-     "date": "2026-11-10",
-     "url": "https://www.sec.gov/Archives/edgar/data/2162540/000119312526455481/d338869ds1.htm"
-    }
-   ],
-   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2162540"
-  },
-  {
    "cik": 2127714,
    "name": "ZA Acquisition Corp. I",
    "tickers": [],
@@ -7558,45 +7788,6 @@
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2138186"
   },
   {
-   "cik": 2158764,
-   "name": "Ja-Lika Corp",
-   "tickers": [],
-   "exchanges": [],
-   "sic": 0,
-   "industry": "",
-   "sector": "Not yet classified",
-   "kind": "company",
-   "location": "WY",
-   "foreign": false,
-   "form": "S-1",
-   "stage": "filed",
-   "stalled": false,
-   "unpriced": false,
-   "first_filed": "2026-11-02",
-   "draft_date": null,
-   "amendments": 0,
-   "marketing": false,
-   "effective_date": null,
-   "listing_date": null,
-   "priced_date": null,
-   "withdrawn_date": null,
-   "last_activity": "2026-11-02",
-   "prior_attempts": 0,
-   "latest": {
-    "form": "S-1",
-    "date": "2026-11-02",
-    "url": "https://www.sec.gov/Archives/edgar/data/2158764/000117152026000318/eps12907_jalika.htm"
-   },
-   "filings": [
-    {
-     "form": "S-1",
-     "date": "2026-11-02",
-     "url": "https://www.sec.gov/Archives/edgar/data/2158764/000117152026000318/eps12907_jalika.htm"
-    }
-   ],
-   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2158764"
-  },
-  {
    "amendments": 13,
    "cik": 1983897,
    "draft_date": "2023-11-09",
@@ -8327,75 +8518,6 @@
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2091349"
   },
   {
-   "cik": 2049977,
-   "name": "Starton Holdings, Inc.",
-   "tickers": [],
-   "exchanges": [],
-   "sic": 2834,
-   "industry": "Pharmaceutical Preparations",
-   "sector": "Biotech and pharma",
-   "kind": "company",
-   "location": "NJ",
-   "foreign": false,
-   "form": "S-1",
-   "stage": "amended",
-   "stalled": false,
-   "unpriced": false,
-   "first_filed": "2025-12-11",
-   "draft_date": "2024-12-31",
-   "amendments": 6,
-   "marketing": false,
-   "effective_date": null,
-   "listing_date": null,
-   "priced_date": null,
-   "withdrawn_date": null,
-   "last_activity": "2026-10-28",
-   "prior_attempts": 0,
-   "latest": {
-    "form": "S-1/A",
-    "date": "2026-10-28",
-    "url": "https://www.sec.gov/Archives/edgar/data/2049977/000121390026113388/ea0225405-18.htm"
-   },
-   "filings": [
-    {
-     "form": "S-1",
-     "date": "2025-12-11",
-     "url": "https://www.sec.gov/Archives/edgar/data/2049977/000121390025120206/ea0225405-06.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2026-01-30",
-     "url": "https://www.sec.gov/Archives/edgar/data/2049977/000121390026009696/ea0225405-08.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2026-03-13",
-     "url": "https://www.sec.gov/Archives/edgar/data/2049977/000121390026027771/ea0225405-10.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2026-04-07",
-     "url": "https://www.sec.gov/Archives/edgar/data/2049977/000121390026040616/ea0225405-12.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2026-06-09",
-     "url": "https://www.sec.gov/Archives/edgar/data/2049977/000121390026066466/ea0225405-15.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2026-07-13",
-     "url": "https://www.sec.gov/Archives/edgar/data/2049977/000121390026077653/ea0225405-16.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2026-10-28",
-     "url": "https://www.sec.gov/Archives/edgar/data/2049977/000121390026113388/ea0225405-18.htm"
-    }
-   ],
-   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2049977"
-  },
-  {
    "cik": 2084031,
    "name": "Regenlab USA Inc.",
    "tickers": [
@@ -8447,88 +8569,88 @@
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2084031"
   },
   {
+   "amendments": 3,
    "cik": 2131303,
-   "name": "SPACCircle Acquisition Corp.",
-   "tickers": [
-    "SCQC",
-    "SCQCR",
-    "SCQCU",
-    "SCQCW"
-   ],
+   "draft_date": "2026-06-08",
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2131303",
+   "effective_date": "2026-10-26",
    "exchanges": [
     "Nasdaq",
     "Nasdaq",
     "Nasdaq",
     "Nasdaq"
    ],
-   "sic": 6770,
-   "industry": "Blank Checks",
-   "sector": "Finance",
-   "kind": "spac",
-   "location": "CA",
-   "foreign": false,
-   "form": "S-1",
-   "stage": "priced",
-   "stalled": false,
-   "unpriced": false,
-   "first_filed": "2026-09-15",
-   "draft_date": "2026-06-08",
-   "amendments": 3,
-   "marketing": false,
-   "effective_date": "2026-10-26",
-   "listing_date": "2026-10-26",
-   "priced_date": "2026-10-27",
-   "withdrawn_date": null,
-   "last_activity": "2026-10-27",
-   "prior_attempts": 0,
-   "latest": {
-    "form": "424B4",
-    "date": "2026-10-27",
-    "url": "https://www.sec.gov/Archives/edgar/data/2131303/000118518526005030/spac424b4102626.htm"
-   },
    "filings": [
     {
-     "form": "S-1",
      "date": "2026-09-15",
+     "form": "S-1",
      "url": "https://www.sec.gov/Archives/edgar/data/2131303/000118518526004030/spacs1091326.htm"
     },
     {
-     "form": "S-1/A",
      "date": "2026-09-30",
+     "form": "S-1/A",
      "url": "https://www.sec.gov/Archives/edgar/data/2131303/000118518526004412/spacs1a1092826.htm"
     },
     {
-     "form": "S-1/A",
      "date": "2026-10-13",
+     "form": "S-1/A",
      "url": "https://www.sec.gov/Archives/edgar/data/2131303/000118518526004687/spacs1a2100926.htm"
     },
     {
-     "form": "8-A12B",
      "date": "2026-10-14",
+     "form": "8-A12B",
      "url": "https://www.sec.gov/Archives/edgar/data/2131303/000118518526004738/spac8a12b101326.htm"
     },
     {
-     "form": "S-1/A",
      "date": "2026-10-19",
+     "form": "S-1/A",
      "url": "https://www.sec.gov/Archives/edgar/data/2131303/000118518526004843/spacs1a3101626.htm"
     },
     {
-     "form": "CERT",
      "date": "2026-10-26",
+     "form": "CERT",
      "url": "https://www.sec.gov/Archives/edgar/data/2131303/000135445726001027/8A_Cert_SCQC_2131303.pdf"
     },
     {
-     "form": "EFFECT",
      "date": "2026-10-26",
+     "form": "EFFECT",
      "url": "https://www.sec.gov/Archives/edgar/data/2131303/999999999526003344/xslEFFECTX01/primary_doc.xml"
     },
     {
-     "form": "424B4",
      "date": "2026-10-27",
+     "form": "424B4",
      "url": "https://www.sec.gov/Archives/edgar/data/2131303/000118518526005030/spac424b4102626.htm"
     }
    ],
-   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2131303"
+   "first_filed": "2026-09-15",
+   "foreign": false,
+   "form": "S-1",
+   "industry": "Blank Checks",
+   "kind": "spac",
+   "last_activity": "2026-10-27",
+   "latest": {
+    "date": "2026-10-27",
+    "form": "424B4",
+    "url": "https://www.sec.gov/Archives/edgar/data/2131303/000118518526005030/spac424b4102626.htm"
+   },
+   "listing_date": "2026-10-26",
+   "location": "CA",
+   "marketing": false,
+   "name": "SPACCircle Acquisition Corp.",
+   "priced_date": "2026-10-27",
+   "prior_attempts": 0,
+   "sector": "Finance",
+   "sic": 6770,
+   "stage": "priced",
+   "stalled": false,
+   "tickers": [
+    "SCQC",
+    "SCQCR",
+    "SCQCU",
+    "SCQCW"
+   ],
+   "unpriced": false,
+   "withdrawn_date": null
   },
   {
    "cik": 1912165,
@@ -10896,11 +11018,9 @@
    "cik": 1602409,
    "name": "BLUEFLARE, INC.",
    "tickers": [
-    "BFLR",
-    "FNGR"
+    "BFLR"
    ],
    "exchanges": [
-    "Nasdaq",
     "Nasdaq"
    ],
    "sic": 7372,
@@ -13311,52 +13431,6 @@
     }
    ],
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2083125"
-  },
-  {
-   "cik": 2140589,
-   "name": "Laris Growth Acquisition Corp.",
-   "tickers": [
-    "LARS"
-   ],
-   "exchanges": [],
-   "sic": 6770,
-   "industry": "Blank Checks",
-   "sector": "Finance",
-   "kind": "spac",
-   "location": "Cayman Islands",
-   "foreign": true,
-   "form": "S-1",
-   "stage": "amended",
-   "stalled": false,
-   "unpriced": false,
-   "first_filed": "2026-07-02",
-   "draft_date": null,
-   "amendments": 1,
-   "marketing": false,
-   "effective_date": null,
-   "listing_date": null,
-   "priced_date": null,
-   "withdrawn_date": null,
-   "last_activity": "2026-09-30",
-   "prior_attempts": 0,
-   "latest": {
-    "form": "S-1/A",
-    "date": "2026-09-30",
-    "url": "https://www.sec.gov/Archives/edgar/data/2140589/000121390026105340/ea0294724-02.htm"
-   },
-   "filings": [
-    {
-     "form": "S-1",
-     "date": "2026-07-02",
-     "url": "https://www.sec.gov/Archives/edgar/data/2140589/000121390026075107/ea0294724-01.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2026-09-30",
-     "url": "https://www.sec.gov/Archives/edgar/data/2140589/000121390026105340/ea0294724-02.htm"
-    }
-   ],
-   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2140589"
   },
   {
    "cik": 2119287,
@@ -17625,52 +17699,6 @@
    "tickers": [],
    "unpriced": false,
    "withdrawn_date": null
-  },
-  {
-   "cik": 2045151,
-   "name": "Tailored Brands, Inc. / DE",
-   "tickers": [
-    "MW"
-   ],
-   "exchanges": [],
-   "sic": 5600,
-   "industry": "Retail-Apparel & Accessory Stores",
-   "sector": "Consumer and retail",
-   "kind": "company",
-   "location": "NY",
-   "foreign": false,
-   "form": "S-1",
-   "stage": "amended",
-   "stalled": false,
-   "unpriced": false,
-   "first_filed": "2026-07-10",
-   "draft_date": "2026-04-21",
-   "amendments": 1,
-   "marketing": false,
-   "effective_date": null,
-   "listing_date": null,
-   "priced_date": null,
-   "withdrawn_date": null,
-   "last_activity": "2026-08-31",
-   "prior_attempts": 0,
-   "latest": {
-    "form": "S-1/A",
-    "date": "2026-08-31",
-    "url": "https://www.sec.gov/Archives/edgar/data/2045151/000121390026095715/ea0285017-07.htm"
-   },
-   "filings": [
-    {
-     "form": "S-1",
-     "date": "2026-07-10",
-     "url": "https://www.sec.gov/Archives/edgar/data/2045151/000121390026077111/ea0285017-05.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2026-08-31",
-     "url": "https://www.sec.gov/Archives/edgar/data/2045151/000121390026095715/ea0285017-07.htm"
-    }
-   ],
-   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2045151"
   },
   {
    "cik": 1718728,
@@ -42516,7 +42544,7 @@
    "foreign": false,
    "form": "S-1",
    "stage": "amended",
-   "stalled": false,
+   "stalled": true,
    "unpriced": false,
    "first_filed": "2026-01-26",
    "draft_date": "2025-09-05",
@@ -42560,7 +42588,7 @@
    "foreign": true,
    "form": "F-1",
    "stage": "filed",
-   "stalled": false,
+   "stalled": true,
    "unpriced": false,
    "first_filed": "2026-03-16",
    "draft_date": "2025-04-22",

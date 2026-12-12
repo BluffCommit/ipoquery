@@ -2189,7 +2189,6 @@
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=1602409",
    "effective_date": "2026-10-14",
    "exchanges": [
-    "Nasdaq",
     "Nasdaq"
    ],
    "filings": [
@@ -2246,8 +2245,7 @@
    "stage": "effective",
    "stalled": false,
    "tickers": [
-    "BFLR",
-    "FNGR"
+    "BFLR"
    ],
    "unpriced": true,
    "withdrawn_date": null
@@ -12267,6 +12265,11 @@
      "date": "2026-11-20",
      "form": "S-1/A",
      "url": "https://www.sec.gov/Archives/edgar/data/1973276/000149315226053406/forms-1a.htm"
+    },
+    {
+     "date": "2026-12-11",
+     "form": "8-A12B",
+     "url": "https://www.sec.gov/Archives/edgar/data/1973276/000149315226056364/form8-a12b.htm"
     }
    ],
    "first_filed": "2026-10-26",
@@ -12274,13 +12277,13 @@
    "form": "S-1",
    "industry": "Industrial Inorganic Chemicals",
    "kind": "company",
-   "last_activity": "2026-11-20",
+   "last_activity": "2026-12-11",
    "latest": {
     "date": "2026-11-20",
     "form": "S-1/A",
     "url": "https://www.sec.gov/Archives/edgar/data/1973276/000149315226053406/forms-1a.htm"
    },
-   "listing_date": null,
+   "listing_date": "2026-12-11",
    "location": "NY",
    "marketing": true,
    "name": "LIS Technologies Inc",
@@ -18219,7 +18222,7 @@
    "withdrawn_date": null
   },
   "2045151": {
-   "amendments": 1,
+   "amendments": 2,
    "cik": 2045151,
    "draft_date": "2026-04-21",
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2045151",
@@ -18235,6 +18238,11 @@
      "date": "2026-08-31",
      "form": "S-1/A",
      "url": "https://www.sec.gov/Archives/edgar/data/2045151/000121390026095715/ea0285017-07.htm"
+    },
+    {
+     "date": "2026-12-11",
+     "form": "S-1/A",
+     "url": "https://www.sec.gov/Archives/edgar/data/2045151/000121390026128889/ea0285017-09.htm"
     }
    ],
    "first_filed": "2026-07-10",
@@ -18242,11 +18250,11 @@
    "form": "S-1",
    "industry": "Retail-Apparel & Accessory Stores",
    "kind": "company",
-   "last_activity": "2026-08-31",
+   "last_activity": "2026-12-11",
    "latest": {
-    "date": "2026-08-31",
+    "date": "2026-12-11",
     "form": "S-1/A",
-    "url": "https://www.sec.gov/Archives/edgar/data/2045151/000121390026095715/ea0285017-07.htm"
+    "url": "https://www.sec.gov/Archives/edgar/data/2045151/000121390026128889/ea0285017-09.htm"
    },
    "listing_date": null,
    "location": "NY",
@@ -18258,9 +18266,7 @@
    "sic": 5600,
    "stage": "amended",
    "stalled": false,
-   "tickers": [
-    "MW"
-   ],
+   "tickers": [],
    "unpriced": false,
    "withdrawn_date": null
   },
@@ -19165,7 +19171,7 @@
    "withdrawn_date": null
   },
   "2049977": {
-   "amendments": 6,
+   "amendments": 7,
    "cik": 2049977,
    "draft_date": "2024-12-31",
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2049977",
@@ -19206,6 +19212,11 @@
      "date": "2026-10-28",
      "form": "S-1/A",
      "url": "https://www.sec.gov/Archives/edgar/data/2049977/000121390026113388/ea0225405-18.htm"
+    },
+    {
+     "date": "2026-12-11",
+     "form": "S-1/A",
+     "url": "https://www.sec.gov/Archives/edgar/data/2049977/000121390026128488/ea0225405-20.htm"
     }
    ],
    "first_filed": "2025-12-11",
@@ -19213,11 +19224,11 @@
    "form": "S-1",
    "industry": "Pharmaceutical Preparations",
    "kind": "company",
-   "last_activity": "2026-10-28",
+   "last_activity": "2026-12-11",
    "latest": {
-    "date": "2026-10-28",
+    "date": "2026-12-11",
     "form": "S-1/A",
-    "url": "https://www.sec.gov/Archives/edgar/data/2049977/000121390026113388/ea0225405-18.htm"
+    "url": "https://www.sec.gov/Archives/edgar/data/2049977/000121390026128488/ea0225405-20.htm"
    },
    "listing_date": null,
    "location": "NJ",
@@ -21866,7 +21877,7 @@
    "sector": "Business services",
    "sic": 8742,
    "stage": "filed",
-   "stalled": false,
+   "stalled": true,
    "tickers": [],
    "unpriced": false,
    "withdrawn_date": null
@@ -24014,7 +24025,7 @@
    "sector": "Biotech and pharma",
    "sic": 2834,
    "stage": "amended",
-   "stalled": false,
+   "stalled": true,
    "tickers": [],
    "unpriced": false,
    "withdrawn_date": null
@@ -53860,7 +53871,7 @@
    "withdrawn_date": null
   },
   "2140589": {
-   "amendments": 1,
+   "amendments": 2,
    "cik": 2140589,
    "draft_date": null,
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2140589",
@@ -53876,6 +53887,11 @@
      "date": "2026-09-30",
      "form": "S-1/A",
      "url": "https://www.sec.gov/Archives/edgar/data/2140589/000121390026105340/ea0294724-02.htm"
+    },
+    {
+     "date": "2026-12-11",
+     "form": "S-1/A",
+     "url": "https://www.sec.gov/Archives/edgar/data/2140589/000121390026128951/ea0294724-03.htm"
     }
    ],
    "first_filed": "2026-07-02",
@@ -53883,11 +53899,11 @@
    "form": "S-1",
    "industry": "Blank Checks",
    "kind": "spac",
-   "last_activity": "2026-09-30",
+   "last_activity": "2026-12-11",
    "latest": {
-    "date": "2026-09-30",
+    "date": "2026-12-11",
     "form": "S-1/A",
-    "url": "https://www.sec.gov/Archives/edgar/data/2140589/000121390026105340/ea0294724-02.htm"
+    "url": "https://www.sec.gov/Archives/edgar/data/2140589/000121390026128951/ea0294724-03.htm"
    },
    "listing_date": null,
    "location": "Cayman Islands",
@@ -56901,7 +56917,7 @@
    "withdrawn_date": null
   },
   "2158764": {
-   "amendments": 0,
+   "amendments": 1,
    "cik": 2158764,
    "draft_date": null,
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2158764",
@@ -56912,18 +56928,23 @@
      "date": "2026-11-02",
      "form": "S-1",
      "url": "https://www.sec.gov/Archives/edgar/data/2158764/000117152026000318/eps12907_jalika.htm"
+    },
+    {
+     "date": "2026-12-11",
+     "form": "S-1/A",
+     "url": "https://www.sec.gov/Archives/edgar/data/2158764/000117152026000350/eps12989_jalika.htm"
     }
    ],
    "first_filed": "2026-11-02",
    "foreign": false,
    "form": "S-1",
-   "industry": "",
+   "industry": "Services-Computer Programming Services",
    "kind": "company",
-   "last_activity": "2026-11-02",
+   "last_activity": "2026-12-11",
    "latest": {
-    "date": "2026-11-02",
-    "form": "S-1",
-    "url": "https://www.sec.gov/Archives/edgar/data/2158764/000117152026000318/eps12907_jalika.htm"
+    "date": "2026-12-11",
+    "form": "S-1/A",
+    "url": "https://www.sec.gov/Archives/edgar/data/2158764/000117152026000350/eps12989_jalika.htm"
    },
    "listing_date": null,
    "location": "WY",
@@ -56931,9 +56952,9 @@
    "name": "Ja-Lika Corp",
    "priced_date": null,
    "prior_attempts": 0,
-   "sector": "Not yet classified",
-   "sic": 0,
-   "stage": "filed",
+   "sector": "Software and internet",
+   "sic": 7371,
+   "stage": "amended",
    "stalled": false,
    "tickers": [],
    "unpriced": false,
@@ -57403,7 +57424,7 @@
    "withdrawn_date": null
   },
   "2162540": {
-   "amendments": 0,
+   "amendments": 1,
    "cik": 2162540,
    "draft_date": null,
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2162540",
@@ -57414,18 +57435,23 @@
      "date": "2026-11-10",
      "form": "S-1",
      "url": "https://www.sec.gov/Archives/edgar/data/2162540/000119312526455481/d338869ds1.htm"
+    },
+    {
+     "date": "2026-12-11",
+     "form": "S-1/A",
+     "url": "https://www.sec.gov/Archives/edgar/data/2162540/000119312526494442/d338869ds1a.htm"
     }
    ],
    "first_filed": "2026-11-10",
    "foreign": false,
    "form": "S-1",
-   "industry": "",
+   "industry": "Gold and Silver Ores",
    "kind": "company",
-   "last_activity": "2026-11-10",
+   "last_activity": "2026-12-11",
    "latest": {
-    "date": "2026-11-10",
-    "form": "S-1",
-    "url": "https://www.sec.gov/Archives/edgar/data/2162540/000119312526455481/d338869ds1.htm"
+    "date": "2026-12-11",
+    "form": "S-1/A",
+    "url": "https://www.sec.gov/Archives/edgar/data/2162540/000119312526494442/d338869ds1a.htm"
    },
    "listing_date": null,
    "location": "NV",
@@ -57433,11 +57459,13 @@
    "name": "American Barrick Gold Corp",
    "priced_date": null,
    "prior_attempts": 0,
-   "sector": "Not yet classified",
-   "sic": 0,
-   "stage": "filed",
+   "sector": "Energy and utilities",
+   "sic": 1040,
+   "stage": "amended",
    "stalled": false,
-   "tickers": [],
+   "tickers": [
+    "ABGC"
+   ],
    "unpriced": false,
    "withdrawn_date": null
   },
@@ -57814,7 +57842,7 @@
    "withdrawn_date": "2026-09-16"
   }
  },
- "index_day": "2026-12-11",
+ "index_day": "2026-12-12",
  "quarters_done": [
   "2025Q4",
   "2026Q1",
