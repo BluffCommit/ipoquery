@@ -344,10 +344,9 @@
    ]
   },
   "1741489": {
-   "checked": "",
+   "checked": "2026-12-12T18:36",
    "name": "Elvictor",
-   "items": [],
-   "problem": "HTTPError: HTTP Error 429: Too Many Requests"
+   "items": []
   },
   "2070237": {
    "checked": "2026-12-12T02:39",
@@ -367,10 +366,16 @@
    ]
   },
   "2033264": {
-   "checked": "",
+   "checked": "2026-12-12T18:36",
    "name": "Vertical Data",
-   "items": [],
-   "problem": "HTTPError: HTTP Error 429: Too Many Requests"
+   "items": [
+    {
+     "title": "Vertical Data Closes $4. 24 Million Private Placement of Common Stock",
+     "source": "hawaiitelegraph.com",
+     "date": "2026-11-06",
+     "url": "http://www.hawaiitelegraph.com/news/279415028/vertical-data-closes-424-million-private-placement-of-common-stock"
+    }
+   ]
   },
   "1099160": {
    "checked": "",
@@ -381,6 +386,18 @@
   "2162540": {
    "checked": "",
    "name": "American Barrick Gold",
+   "items": [],
+   "problem": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  "1711754": {
+   "checked": "",
+   "name": "Inmune Bio",
+   "items": [],
+   "problem": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  "1114859": {
+   "checked": "",
+   "name": "Glow",
    "items": [],
    "problem": "HTTPError: HTTP Error 429: Too Many Requests"
   }
