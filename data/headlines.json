@@ -384,10 +384,9 @@
    "problem": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "2162540": {
-   "checked": "",
+   "checked": "2026-12-13T09:12",
    "name": "American Barrick Gold",
-   "items": [],
-   "problem": "HTTPError: HTTP Error 429: Too Many Requests"
+   "items": []
   },
   "1711754": {
    "checked": "",
@@ -396,8 +395,43 @@
    "problem": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "1114859": {
-   "checked": "",
+   "checked": "2026-12-13T09:12",
    "name": "Glow",
+   "items": [
+    {
+     "title": "Tampa To Glow Purple on Nov. 14 for Grandmaxing Day",
+     "source": "925maxima.com",
+     "date": "2026-11-12",
+     "url": "https://925maxima.com/2026/11/11/tampa-to-glow-purple-on-nov-14-for-grandmaxing-day/"
+    },
+    {
+     "title": "Give skin natural glow with £66 Home Bargains skincare now £13",
+     "source": "mirror.co.uk",
+     "date": "2026-10-23",
+     "url": "https://www.mirror.co.uk/money/shopping-deals/give-skin-natural-glow-66-37803561"
+    }
+   ]
+  },
+  "2065232": {
+   "checked": "2026-12-13T09:12",
+   "name": "Fitness Fanatics",
+   "items": []
+  },
+  "2048740": {
+   "checked": "",
+   "name": "EUROEV",
+   "items": [],
+   "problem": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  "2053365": {
+   "checked": "",
+   "name": "Biointra",
+   "items": [],
+   "problem": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  "2095898": {
+   "checked": "",
+   "name": "Tongda International",
    "items": [],
    "problem": "HTTPError: HTTP Error 429: Too Many Requests"
   }

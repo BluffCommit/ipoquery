@@ -1,10 +1,10 @@
 {
  "source": "SEC EDGAR",
- "data_changed": "2026-12-12",
+ "data_changed": "2026-12-13",
  "counts": {
   "amended": 227,
-  "filed": 130,
-  "effective": 164,
+  "filed": 131,
+  "effective": 165,
   "priced": 310,
   "withdrawn": 55
  },
@@ -260,6 +260,45 @@
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=1973276"
   },
   {
+   "cik": 2168935,
+   "name": "KeySavings Bancorp, Inc.",
+   "tickers": [],
+   "exchanges": [],
+   "sic": 0,
+   "industry": "",
+   "sector": "Not yet classified",
+   "kind": "company",
+   "location": "WI",
+   "foreign": false,
+   "form": "S-1",
+   "stage": "filed",
+   "stalled": false,
+   "unpriced": false,
+   "first_filed": "2026-12-11",
+   "draft_date": null,
+   "amendments": 0,
+   "marketing": false,
+   "effective_date": null,
+   "listing_date": null,
+   "priced_date": null,
+   "withdrawn_date": null,
+   "last_activity": "2026-12-11",
+   "prior_attempts": 0,
+   "latest": {
+    "form": "S-1",
+    "date": "2026-12-11",
+    "url": "https://www.sec.gov/Archives/edgar/data/2168935/000110465926136591/tm2631312d1_ex-filingfees.htm"
+   },
+   "filings": [
+    {
+     "form": "S-1",
+     "date": "2026-12-11",
+     "url": "https://www.sec.gov/Archives/edgar/data/2168935/000110465926136591/tm2631312d1_ex-filingfees.htm"
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2168935"
+  },
+  {
    "cik": 2158764,
    "name": "Ja-Lika Corp",
    "tickers": [],
@@ -302,6 +341,104 @@
     }
    ],
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2158764"
+  },
+  {
+   "cik": 1690842,
+   "name": "GraniteShares Platinum Trust",
+   "tickers": [
+    "PLTM"
+   ],
+   "exchanges": [
+    "NYSE"
+   ],
+   "sic": 6221,
+   "industry": "Commodity Contracts Brokers & Dealers",
+   "sector": "Finance",
+   "kind": "fund",
+   "location": "NY",
+   "foreign": false,
+   "form": "S-1",
+   "stage": "effective",
+   "stalled": false,
+   "unpriced": true,
+   "first_filed": "2017-11-03",
+   "draft_date": "2017-09-08",
+   "amendments": 1,
+   "marketing": false,
+   "effective_date": "2024-01-23",
+   "listing_date": "2018-01-19",
+   "priced_date": null,
+   "withdrawn_date": null,
+   "last_activity": "2026-12-11",
+   "prior_attempts": 0,
+   "latest": {
+    "form": "S-1",
+    "date": "2026-12-11",
+    "url": "https://www.sec.gov/Archives/edgar/data/1690842/000149315226056354/ex107.htm"
+   },
+   "filings": [
+    {
+     "form": "S-1/A",
+     "date": "2018-01-12",
+     "url": "https://www.sec.gov/Archives/edgar/data/1690842/000149315218000464/forms-1a.htm"
+    },
+    {
+     "form": "EFFECT",
+     "date": "2018-01-17",
+     "url": "https://www.sec.gov/Archives/edgar/data/1690842/999999999518000135/xslEFFECTX01/primary_doc.xml"
+    },
+    {
+     "form": "8-A12B",
+     "date": "2018-01-18",
+     "url": "https://www.sec.gov/Archives/edgar/data/1690842/000149315218000673/form8-a12b.htm"
+    },
+    {
+     "form": "CERT",
+     "date": "2018-01-19",
+     "url": "https://www.sec.gov/Archives/edgar/data/1690842/000114336218000033/PLTM.8A.01.19.18.pdf"
+    },
+    {
+     "form": "EFFECT",
+     "date": "2019-04-08",
+     "url": "https://www.sec.gov/Archives/edgar/data/1690842/999999999519000631/xslEFFECTX01/primary_doc.xml"
+    },
+    {
+     "form": "EFFECT",
+     "date": "2019-10-28",
+     "url": "https://www.sec.gov/Archives/edgar/data/1690842/999999999519002404/xslEFFECTX01/primary_doc.xml"
+    },
+    {
+     "form": "EFFECT",
+     "date": "2020-12-21",
+     "url": "https://www.sec.gov/Archives/edgar/data/1690842/999999999520003593/xslEFFECTX01/primary_doc.xml"
+    },
+    {
+     "form": "S-1",
+     "date": "2021-01-11",
+     "url": "https://www.sec.gov/Archives/edgar/data/1690842/000149315221000752/forms-1.htm"
+    },
+    {
+     "form": "EFFECT",
+     "date": "2021-01-22",
+     "url": "https://www.sec.gov/Archives/edgar/data/1690842/999999999521000248/xslEFFECTX01/primary_doc.xml"
+    },
+    {
+     "form": "S-1",
+     "date": "2024-01-17",
+     "url": "https://www.sec.gov/Archives/edgar/data/1690842/000149315224002519/forms-1.htm"
+    },
+    {
+     "form": "EFFECT",
+     "date": "2024-01-23",
+     "url": "https://www.sec.gov/Archives/edgar/data/1690842/999999999524000185/xslEFFECTX01/primary_doc.xml"
+    },
+    {
+     "form": "S-1",
+     "date": "2026-12-11",
+     "url": "https://www.sec.gov/Archives/edgar/data/1690842/000149315226056354/ex107.htm"
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=1690842"
   },
   {
    "cik": 2162540,
@@ -6087,7 +6224,7 @@
    "form": "S-1",
    "stage": "effective",
    "stalled": false,
-   "unpriced": false,
+   "unpriced": true,
    "first_filed": "2025-10-03",
    "draft_date": "2025-07-15",
    "amendments": 3,
@@ -6342,7 +6479,7 @@
    "form": "S-1",
    "stage": "effective",
    "stalled": false,
-   "unpriced": false,
+   "unpriced": true,
    "first_filed": "2026-09-10",
    "draft_date": null,
    "amendments": 2,
@@ -42455,7 +42592,7 @@
    "foreign": false,
    "form": "S-1",
    "stage": "amended",
-   "stalled": false,
+   "stalled": true,
    "unpriced": false,
    "first_filed": "2025-09-18",
    "draft_date": "2025-05-09",
