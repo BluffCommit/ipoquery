@@ -1,6 +1,6 @@
 {
  "source": "SEC EDGAR",
- "data_changed": "2026-12-13",
+ "data_changed": "2026-12-14",
  "counts": {
   "amended": 227,
   "filed": 131,
@@ -8509,92 +8509,92 @@
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=1966126"
   },
   {
+   "amendments": 3,
    "cik": 1070965,
-   "name": "GEORGIA BANKING CO INC",
-   "tickers": [
-    "GBC"
-   ],
+   "draft_date": "2026-07-28",
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=1070965",
+   "effective_date": "2026-10-27",
    "exchanges": [
     "Nasdaq"
    ],
-   "sic": 6022,
-   "industry": "State Commercial Banks",
-   "sector": "Finance",
-   "kind": "company",
-   "location": "GA",
-   "foreign": false,
-   "form": "S-1",
-   "stage": "priced",
-   "stalled": false,
-   "unpriced": false,
-   "first_filed": "2026-10-02",
-   "draft_date": "2026-07-28",
-   "amendments": 3,
-   "marketing": true,
-   "effective_date": "2026-10-27",
-   "listing_date": "2026-10-26",
-   "priced_date": "2026-10-29",
-   "withdrawn_date": null,
-   "last_activity": "2026-10-29",
-   "prior_attempts": 0,
-   "latest": {
-    "form": "424B4",
-    "date": "2026-10-29",
-    "url": "https://www.sec.gov/Archives/edgar/data/1070965/000110465926119890/tm2620318-22_424b4.htm"
-   },
    "filings": [
     {
-     "form": "S-1",
      "date": "2026-10-02",
+     "form": "S-1",
      "url": "https://www.sec.gov/Archives/edgar/data/1070965/000110465926113366/tm2620318d7_ex-filingfees.htm"
     },
     {
-     "form": "S-1/A",
      "date": "2026-10-14",
+     "form": "S-1/A",
      "url": "https://www.sec.gov/Archives/edgar/data/1070965/000110465926115863/tm2620318-11_s1a.htm"
     },
     {
-     "form": "S-1/A",
      "date": "2026-10-20",
+     "form": "S-1/A",
      "url": "https://www.sec.gov/Archives/edgar/data/1070965/000110465926117474/tm2620318d14_ex-filingfees.htm"
     },
     {
-     "form": "8-A12B",
      "date": "2026-10-21",
+     "form": "8-A12B",
      "url": "https://www.sec.gov/Archives/edgar/data/1070965/000110465926117851/tm2620318d17_8a12b.htm"
     },
     {
-     "form": "S-1/A",
      "date": "2026-10-26",
+     "form": "S-1/A",
      "url": "https://www.sec.gov/Archives/edgar/data/1070965/000110465926118704/tm2620318-18_s1a.htm"
     },
     {
-     "form": "CERT",
      "date": "2026-10-26",
+     "form": "CERT",
      "url": "https://www.sec.gov/Archives/edgar/data/1070965/000135445726001025/GBC_8A_Cert_0001070965.pdf"
     },
     {
-     "form": "FWP",
      "date": "2026-10-27",
+     "form": "FWP",
      "url": "https://www.sec.gov/Archives/edgar/data/1070965/000110465926119191/tm2628327d3_fwp.htm"
     },
     {
-     "form": "EFFECT",
      "date": "2026-10-27",
+     "form": "EFFECT",
      "url": "https://www.sec.gov/Archives/edgar/data/1070965/999999999526003348/xslEFFECTX01/primary_doc.xml"
     },
     {
-     "form": "FWP",
      "date": "2026-10-28",
+     "form": "FWP",
      "url": "https://www.sec.gov/Archives/edgar/data/1070965/000110465926119412/tm2628327d5_fwp.htm"
     },
     {
-     "form": "424B4",
      "date": "2026-10-29",
+     "form": "424B4",
      "url": "https://www.sec.gov/Archives/edgar/data/1070965/000110465926119890/tm2620318-22_424b4.htm"
     }
    ],
-   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=1070965"
+   "first_filed": "2026-10-02",
+   "foreign": false,
+   "form": "S-1",
+   "industry": "State Commercial Banks",
+   "kind": "company",
+   "last_activity": "2026-10-29",
+   "latest": {
+    "date": "2026-10-29",
+    "form": "424B4",
+    "url": "https://www.sec.gov/Archives/edgar/data/1070965/000110465926119890/tm2620318-22_424b4.htm"
+   },
+   "listing_date": "2026-10-26",
+   "location": "GA",
+   "marketing": true,
+   "name": "GEORGIA BANKING CO INC",
+   "priced_date": "2026-10-29",
+   "prior_attempts": 0,
+   "sector": "Finance",
+   "sic": 6022,
+   "stage": "priced",
+   "stalled": false,
+   "tickers": [
+    "GBC"
+   ],
+   "unpriced": false,
+   "withdrawn_date": null
   },
   {
    "cik": 2091349,
@@ -42455,7 +42455,7 @@
    "foreign": false,
    "form": "S-1",
    "stage": "amended",
-   "stalled": false,
+   "stalled": true,
    "unpriced": false,
    "first_filed": "2025-08-29",
    "draft_date": "2025-05-05",
