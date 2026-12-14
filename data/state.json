@@ -6353,7 +6353,7 @@
    "cik": 1795851,
    "draft_date": "2025-02-13",
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=1795851",
-   "effective_date": "2026-07-14",
+   "effective_date": "2026-12-11",
    "exchanges": [
     "Nasdaq"
    ],
@@ -6412,6 +6412,11 @@
      "date": "2026-12-09",
      "form": "S-1/A",
      "url": "https://www.sec.gov/Archives/edgar/data/1795851/000166357726000387/swrd_s1a1.htm"
+    },
+    {
+     "date": "2026-12-11",
+     "form": "EFFECT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1795851/999999999526003810/xslEFFECTX01/primary_doc.xml"
     }
    ],
    "first_filed": "2025-11-17",
@@ -6419,7 +6424,7 @@
    "form": "S-1",
    "industry": "Short-Term Business Credit Institutions",
    "kind": "company",
-   "last_activity": "2026-12-09",
+   "last_activity": "2026-12-11",
    "latest": {
     "date": "2026-12-09",
     "form": "S-1/A",
@@ -6438,7 +6443,7 @@
    "tickers": [
     "SWRD"
    ],
-   "unpriced": true,
+   "unpriced": false,
    "withdrawn_date": null
   },
   "1796949": {
@@ -12326,7 +12331,7 @@
    "cik": 1973276,
    "draft_date": "2026-07-20",
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=1973276",
-   "effective_date": null,
+   "effective_date": "2026-12-11",
    "exchanges": [],
    "filings": [
     {
@@ -12368,6 +12373,11 @@
      "date": "2026-12-11",
      "form": "8-A12B",
      "url": "https://www.sec.gov/Archives/edgar/data/1973276/000149315226056364/form8-a12b.htm"
+    },
+    {
+     "date": "2026-12-11",
+     "form": "EFFECT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1973276/999999999526003802/xslEFFECTX01/primary_doc.xml"
     }
    ],
    "first_filed": "2026-10-26",
@@ -12389,7 +12399,7 @@
    "prior_attempts": 0,
    "sector": "Industrials",
    "sic": 2810,
-   "stage": "amended",
+   "stage": "effective",
    "stalled": false,
    "tickers": [
     "LIS"
@@ -51599,7 +51609,7 @@
    "cik": 2131813,
    "draft_date": "2026-06-02",
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2131813",
-   "effective_date": "2026-10-16",
+   "effective_date": "2026-12-11",
    "exchanges": [
     "Nasdaq",
     "Nasdaq"
@@ -51614,6 +51624,11 @@
      "date": "2026-10-16",
      "form": "EFFECT",
      "url": "https://www.sec.gov/Archives/edgar/data/2131813/999999999526003277/xslEFFECTX01/primary_doc.xml"
+    },
+    {
+     "date": "2026-12-11",
+     "form": "EFFECT",
+     "url": "https://www.sec.gov/Archives/edgar/data/2131813/999999999526003801/xslEFFECTX01/primary_doc.xml"
     }
    ],
    "first_filed": "2026-10-06",
@@ -51621,7 +51636,7 @@
    "form": "F-1",
    "industry": "Fabricated Plate Work (Boiler Shops)",
    "kind": "company",
-   "last_activity": "2026-10-16",
+   "last_activity": "2026-12-11",
    "latest": {
     "date": "2026-10-06",
     "form": "F-1",
@@ -51641,7 +51656,7 @@
     "NWCL",
     "NWCLW"
    ],
-   "unpriced": true,
+   "unpriced": false,
    "withdrawn_date": null
   },
   "2131853": {
@@ -54961,7 +54976,7 @@
    "withdrawn_date": null
   },
   "2144445": {
-   "amendments": 0,
+   "amendments": 1,
    "cik": 2144445,
    "draft_date": "2026-08-14",
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2144445",
@@ -54972,6 +54987,11 @@
      "date": "2026-11-06",
      "form": "F-1",
      "url": "https://www.sec.gov/Archives/edgar/data/2144445/000121390026116925/ea0297040-04.htm"
+    },
+    {
+     "date": "2026-12-14",
+     "form": "F-1/A",
+     "url": "https://www.sec.gov/Archives/edgar/data/2144445/000121390026129209/ea0297040-07.htm"
     }
    ],
    "first_filed": "2026-11-06",
@@ -54979,11 +54999,11 @@
    "form": "F-1",
    "industry": "Retail-Auto Dealers & Gasoline Stations",
    "kind": "company",
-   "last_activity": "2026-11-06",
+   "last_activity": "2026-12-14",
    "latest": {
-    "date": "2026-11-06",
-    "form": "F-1",
-    "url": "https://www.sec.gov/Archives/edgar/data/2144445/000121390026116925/ea0297040-04.htm"
+    "date": "2026-12-14",
+    "form": "F-1/A",
+    "url": "https://www.sec.gov/Archives/edgar/data/2144445/000121390026129209/ea0297040-07.htm"
    },
    "listing_date": null,
    "location": "British Columbia, Canada",
@@ -54993,7 +55013,7 @@
    "prior_attempts": 0,
    "sector": "Consumer and retail",
    "sic": 5500,
-   "stage": "filed",
+   "stage": "amended",
    "stalled": false,
    "tickers": [],
    "unpriced": false,
@@ -56932,7 +56952,7 @@
    "cik": 2158099,
    "draft_date": null,
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2158099",
-   "effective_date": null,
+   "effective_date": "2026-12-11",
    "exchanges": [],
    "filings": [
     {
@@ -56944,6 +56964,11 @@
      "date": "2026-11-25",
      "form": "S-1/A",
      "url": "https://www.sec.gov/Archives/edgar/data/2158099/000149315226054294/forms-1a.htm"
+    },
+    {
+     "date": "2026-12-11",
+     "form": "EFFECT",
+     "url": "https://www.sec.gov/Archives/edgar/data/2158099/999999999526003805/xslEFFECTX01/primary_doc.xml"
     }
    ],
    "first_filed": "2026-11-13",
@@ -56951,7 +56976,7 @@
    "form": "S-1",
    "industry": "Blank Checks",
    "kind": "spac",
-   "last_activity": "2026-11-25",
+   "last_activity": "2026-12-11",
    "latest": {
     "date": "2026-11-25",
     "form": "S-1/A",
@@ -56965,7 +56990,7 @@
    "prior_attempts": 0,
    "sector": "Finance",
    "sic": 6770,
-   "stage": "amended",
+   "stage": "effective",
    "stalled": false,
    "tickers": [
     "AICP"

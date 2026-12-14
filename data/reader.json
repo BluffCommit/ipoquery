@@ -1788,10 +1788,10 @@
    ]
   },
   "2144445": {
-   "form": "F-1",
-   "date": "2026-11-06",
-   "url": "https://www.sec.gov/Archives/edgar/data/2144445/000121390026116925/ea0297040-04.htm",
-   "read": "2026-11-18",
+   "form": "F-1/A",
+   "date": "2026-12-14",
+   "url": "https://www.sec.gov/Archives/edgar/data/2144445/000121390026129209/ea0297040-07.htm",
+   "read": "2026-12-14",
    "result": "not confirmed",
    "notes": [
     "no price range in this filing yet"
@@ -3553,6 +3553,26 @@
    "date": "2026-12-11",
    "url": "https://www.sec.gov/Archives/edgar/data/2168935/000110465926136591/tm2631312d1_ex-filingfees.htm",
    "read": "2026-12-13",
+   "result": "not confirmed",
+   "notes": [
+    "no price range in this filing yet"
+   ]
+  },
+  "1795851": {
+   "form": "S-1/A",
+   "date": "2026-12-09",
+   "url": "https://www.sec.gov/Archives/edgar/data/1795851/000166357726000387/swrd_s1a1.htm",
+   "read": "2026-12-14",
+   "result": "not confirmed",
+   "notes": [
+    "no price range in this filing yet"
+   ]
+  },
+  "2131813": {
+   "form": "F-1",
+   "date": "2026-10-06",
+   "url": "https://www.sec.gov/Archives/edgar/data/2131813/000114036126038802/ny20082989x1_ex107.htm",
+   "read": "2026-12-14",
    "result": "not confirmed",
    "notes": [
     "no price range in this filing yet"

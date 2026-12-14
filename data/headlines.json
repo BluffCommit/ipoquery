@@ -388,10 +388,9 @@
    "items": []
   },
   "1711754": {
-   "checked": "",
+   "checked": "2026-12-14T19:45",
    "name": "Inmune Bio",
-   "items": [],
-   "problem": "HTTPError: HTTP Error 429: Too Many Requests"
+   "items": []
   },
   "1114859": {
    "checked": "2026-12-13T09:12",
@@ -423,14 +422,37 @@
    "problem": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "2053365": {
-   "checked": "",
+   "checked": "2026-12-14T19:45",
    "name": "Biointra",
-   "items": [],
-   "problem": "HTTPError: HTTP Error 429: Too Many Requests"
+   "items": []
   },
   "2095898": {
    "checked": "",
    "name": "Tongda International",
+   "items": [],
+   "problem": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  "2131813": {
+   "checked": "",
+   "name": "newcleo",
+   "items": [],
+   "problem": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  "1795851": {
+   "checked": "",
+   "name": "Stewards",
+   "items": [],
+   "problem": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  "1770069": {
+   "checked": "",
+   "name": "MapLight Therapeutics",
+   "items": [],
+   "problem": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  "2133037": {
+   "checked": "",
+   "name": "SB Energy",
    "items": [],
    "problem": "HTTPError: HTTP Error 429: Too Many Requests"
   }

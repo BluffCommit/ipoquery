@@ -2,13 +2,112 @@
  "source": "SEC EDGAR",
  "data_changed": "2026-12-14",
  "counts": {
-  "amended": 227,
-  "filed": 131,
-  "effective": 165,
+  "amended": 226,
+  "effective": 167,
+  "filed": 130,
   "priced": 310,
   "withdrawn": 55
  },
  "ipos": [
+  {
+   "cik": 2144445,
+   "name": "UC Automotive Holdings Inc.",
+   "tickers": [],
+   "exchanges": [],
+   "sic": 5500,
+   "industry": "Retail-Auto Dealers & Gasoline Stations",
+   "sector": "Consumer and retail",
+   "kind": "company",
+   "location": "British Columbia, Canada",
+   "foreign": true,
+   "form": "F-1",
+   "stage": "amended",
+   "stalled": false,
+   "unpriced": false,
+   "first_filed": "2026-11-06",
+   "draft_date": "2026-08-14",
+   "amendments": 1,
+   "marketing": false,
+   "effective_date": null,
+   "listing_date": null,
+   "priced_date": null,
+   "withdrawn_date": null,
+   "last_activity": "2026-12-14",
+   "prior_attempts": 0,
+   "latest": {
+    "form": "F-1/A",
+    "date": "2026-12-14",
+    "url": "https://www.sec.gov/Archives/edgar/data/2144445/000121390026129209/ea0297040-07.htm"
+   },
+   "filings": [
+    {
+     "form": "F-1",
+     "date": "2026-11-06",
+     "url": "https://www.sec.gov/Archives/edgar/data/2144445/000121390026116925/ea0297040-04.htm"
+    },
+    {
+     "form": "F-1/A",
+     "date": "2026-12-14",
+     "url": "https://www.sec.gov/Archives/edgar/data/2144445/000121390026129209/ea0297040-07.htm"
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2144445"
+  },
+  {
+   "cik": 2131813,
+   "name": "newcleo plc",
+   "tickers": [
+    "NWCL",
+    "NWCLW"
+   ],
+   "exchanges": [
+    "Nasdaq",
+    "Nasdaq"
+   ],
+   "sic": 3443,
+   "industry": "Fabricated Plate Work (Boiler Shops)",
+   "sector": "Industrials",
+   "kind": "company",
+   "location": "United Kingdom",
+   "foreign": true,
+   "form": "F-1",
+   "stage": "effective",
+   "stalled": false,
+   "unpriced": false,
+   "first_filed": "2026-10-06",
+   "draft_date": "2026-06-02",
+   "amendments": 0,
+   "marketing": false,
+   "effective_date": "2026-12-11",
+   "listing_date": null,
+   "priced_date": null,
+   "withdrawn_date": null,
+   "last_activity": "2026-12-11",
+   "prior_attempts": 0,
+   "latest": {
+    "form": "F-1",
+    "date": "2026-10-06",
+    "url": "https://www.sec.gov/Archives/edgar/data/2131813/000114036126038802/ny20082989x1_ex107.htm"
+   },
+   "filings": [
+    {
+     "form": "F-1",
+     "date": "2026-10-06",
+     "url": "https://www.sec.gov/Archives/edgar/data/2131813/000114036126038802/ny20082989x1_ex107.htm"
+    },
+    {
+     "form": "EFFECT",
+     "date": "2026-10-16",
+     "url": "https://www.sec.gov/Archives/edgar/data/2131813/999999999526003277/xslEFFECTX01/primary_doc.xml"
+    },
+    {
+     "form": "EFFECT",
+     "date": "2026-12-11",
+     "url": "https://www.sec.gov/Archives/edgar/data/2131813/999999999526003801/xslEFFECTX01/primary_doc.xml"
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2131813"
+  },
   {
    "cik": 2045151,
    "name": "Tailored Brands, Inc. / DE",
@@ -57,6 +156,104 @@
     }
    ],
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2045151"
+  },
+  {
+   "cik": 1795851,
+   "name": "Stewards, Inc.",
+   "tickers": [
+    "SWRD"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": 6153,
+   "industry": "Short-Term Business Credit Institutions",
+   "sector": "Finance",
+   "kind": "company",
+   "location": "FL",
+   "foreign": false,
+   "form": "S-1",
+   "stage": "effective",
+   "stalled": false,
+   "unpriced": false,
+   "first_filed": "2025-11-17",
+   "draft_date": "2025-02-13",
+   "amendments": 6,
+   "marketing": false,
+   "effective_date": "2026-12-11",
+   "listing_date": "2026-09-09",
+   "priced_date": null,
+   "withdrawn_date": null,
+   "last_activity": "2026-12-11",
+   "prior_attempts": 0,
+   "latest": {
+    "form": "S-1/A",
+    "date": "2026-12-09",
+    "url": "https://www.sec.gov/Archives/edgar/data/1795851/000166357726000387/swrd_s1a1.htm"
+   },
+   "filings": [
+    {
+     "form": "S-1",
+     "date": "2025-11-17",
+     "url": "https://www.sec.gov/Archives/edgar/data/1795851/000166357725000334/favo_s1a2.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-01-29",
+     "url": "https://www.sec.gov/Archives/edgar/data/1795851/000166357726000027/favo_s1a1.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-04-28",
+     "url": "https://www.sec.gov/Archives/edgar/data/1795851/000166357726000119/favo_s1a2.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-06-01",
+     "url": "https://www.sec.gov/Archives/edgar/data/1795851/000166357726000181/favo_s1a3.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-06-12",
+     "url": "https://www.sec.gov/Archives/edgar/data/1795851/000166357726000189/swrd_s1a4.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-07-01",
+     "url": "https://www.sec.gov/Archives/edgar/data/1795851/000166357726000199/swrd_s1a5.htm"
+    },
+    {
+     "form": "EFFECT",
+     "date": "2026-07-14",
+     "url": "https://www.sec.gov/Archives/edgar/data/1795851/999999999526002287/xslEFFECTX01/primary_doc.xml"
+    },
+    {
+     "form": "8-A12B",
+     "date": "2026-09-09",
+     "url": "https://www.sec.gov/Archives/edgar/data/1795851/000166357726000264/swrd_8a.htm"
+    },
+    {
+     "form": "CERT",
+     "date": "2026-09-09",
+     "url": "https://www.sec.gov/Archives/edgar/data/1795851/000135445726000865/SWRD_8A_Cert_0001795851.pdf"
+    },
+    {
+     "form": "S-1",
+     "date": "2026-11-27",
+     "url": "https://www.sec.gov/Archives/edgar/data/1795851/000166357726000370/ex107.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-12-09",
+     "url": "https://www.sec.gov/Archives/edgar/data/1795851/000166357726000387/swrd_s1a1.htm"
+    },
+    {
+     "form": "EFFECT",
+     "date": "2026-12-11",
+     "url": "https://www.sec.gov/Archives/edgar/data/1795851/999999999526003810/xslEFFECTX01/primary_doc.xml"
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=1795851"
   },
   {
    "cik": 2049977,
@@ -197,14 +394,14 @@
    "location": "NY",
    "foreign": false,
    "form": "S-1",
-   "stage": "amended",
+   "stage": "effective",
    "stalled": false,
    "unpriced": false,
    "first_filed": "2026-10-26",
    "draft_date": "2026-07-20",
    "amendments": 3,
    "marketing": true,
-   "effective_date": null,
+   "effective_date": "2026-12-11",
    "listing_date": "2026-12-11",
    "priced_date": null,
    "withdrawn_date": null,
@@ -255,6 +452,11 @@
      "form": "8-A12B",
      "date": "2026-12-11",
      "url": "https://www.sec.gov/Archives/edgar/data/1973276/000149315226056364/form8-a12b.htm"
+    },
+    {
+     "form": "EFFECT",
+     "date": "2026-12-11",
+     "url": "https://www.sec.gov/Archives/edgar/data/1973276/999999999526003802/xslEFFECTX01/primary_doc.xml"
     }
    ],
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=1973276"
@@ -439,6 +641,57 @@
     }
    ],
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=1690842"
+  },
+  {
+   "cik": 2158099,
+   "name": "Compute AI Acquisition Corp.",
+   "tickers": [
+    "AICP"
+   ],
+   "exchanges": [],
+   "sic": 6770,
+   "industry": "Blank Checks",
+   "sector": "Finance",
+   "kind": "spac",
+   "location": "NY",
+   "foreign": false,
+   "form": "S-1",
+   "stage": "effective",
+   "stalled": false,
+   "unpriced": false,
+   "first_filed": "2026-11-13",
+   "draft_date": null,
+   "amendments": 1,
+   "marketing": false,
+   "effective_date": "2026-12-11",
+   "listing_date": null,
+   "priced_date": null,
+   "withdrawn_date": null,
+   "last_activity": "2026-12-11",
+   "prior_attempts": 0,
+   "latest": {
+    "form": "S-1/A",
+    "date": "2026-11-25",
+    "url": "https://www.sec.gov/Archives/edgar/data/2158099/000149315226054294/forms-1a.htm"
+   },
+   "filings": [
+    {
+     "form": "S-1",
+     "date": "2026-11-13",
+     "url": "https://www.sec.gov/Archives/edgar/data/2158099/000149315226051694/forms-1.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-11-25",
+     "url": "https://www.sec.gov/Archives/edgar/data/2158099/000149315226054294/forms-1a.htm"
+    },
+    {
+     "form": "EFFECT",
+     "date": "2026-12-11",
+     "url": "https://www.sec.gov/Archives/edgar/data/2158099/999999999526003805/xslEFFECTX01/primary_doc.xml"
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2158099"
   },
   {
    "cik": 2162540,
@@ -1219,99 +1472,6 @@
     }
    ],
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2153476"
-  },
-  {
-   "cik": 1795851,
-   "name": "Stewards, Inc.",
-   "tickers": [
-    "SWRD"
-   ],
-   "exchanges": [
-    "Nasdaq"
-   ],
-   "sic": 6153,
-   "industry": "Short-Term Business Credit Institutions",
-   "sector": "Finance",
-   "kind": "company",
-   "location": "FL",
-   "foreign": false,
-   "form": "S-1",
-   "stage": "effective",
-   "stalled": false,
-   "unpriced": true,
-   "first_filed": "2025-11-17",
-   "draft_date": "2025-02-13",
-   "amendments": 6,
-   "marketing": false,
-   "effective_date": "2026-07-14",
-   "listing_date": "2026-09-09",
-   "priced_date": null,
-   "withdrawn_date": null,
-   "last_activity": "2026-12-09",
-   "prior_attempts": 0,
-   "latest": {
-    "form": "S-1/A",
-    "date": "2026-12-09",
-    "url": "https://www.sec.gov/Archives/edgar/data/1795851/000166357726000387/swrd_s1a1.htm"
-   },
-   "filings": [
-    {
-     "form": "S-1",
-     "date": "2025-11-17",
-     "url": "https://www.sec.gov/Archives/edgar/data/1795851/000166357725000334/favo_s1a2.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2026-01-29",
-     "url": "https://www.sec.gov/Archives/edgar/data/1795851/000166357726000027/favo_s1a1.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2026-04-28",
-     "url": "https://www.sec.gov/Archives/edgar/data/1795851/000166357726000119/favo_s1a2.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2026-06-01",
-     "url": "https://www.sec.gov/Archives/edgar/data/1795851/000166357726000181/favo_s1a3.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2026-06-12",
-     "url": "https://www.sec.gov/Archives/edgar/data/1795851/000166357726000189/swrd_s1a4.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2026-07-01",
-     "url": "https://www.sec.gov/Archives/edgar/data/1795851/000166357726000199/swrd_s1a5.htm"
-    },
-    {
-     "form": "EFFECT",
-     "date": "2026-07-14",
-     "url": "https://www.sec.gov/Archives/edgar/data/1795851/999999999526002287/xslEFFECTX01/primary_doc.xml"
-    },
-    {
-     "form": "8-A12B",
-     "date": "2026-09-09",
-     "url": "https://www.sec.gov/Archives/edgar/data/1795851/000166357726000264/swrd_8a.htm"
-    },
-    {
-     "form": "CERT",
-     "date": "2026-09-09",
-     "url": "https://www.sec.gov/Archives/edgar/data/1795851/000135445726000865/SWRD_8A_Cert_0001795851.pdf"
-    },
-    {
-     "form": "S-1",
-     "date": "2026-11-27",
-     "url": "https://www.sec.gov/Archives/edgar/data/1795851/000166357726000370/ex107.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2026-12-09",
-     "url": "https://www.sec.gov/Archives/edgar/data/1795851/000166357726000387/swrd_s1a1.htm"
-    }
-   ],
-   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=1795851"
   },
   {
    "cik": 2107904,
@@ -3974,52 +4134,6 @@
     }
    ],
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2136449"
-  },
-  {
-   "cik": 2158099,
-   "name": "Compute AI Acquisition Corp.",
-   "tickers": [
-    "AICP"
-   ],
-   "exchanges": [],
-   "sic": 6770,
-   "industry": "Blank Checks",
-   "sector": "Finance",
-   "kind": "spac",
-   "location": "NY",
-   "foreign": false,
-   "form": "S-1",
-   "stage": "amended",
-   "stalled": false,
-   "unpriced": false,
-   "first_filed": "2026-11-13",
-   "draft_date": null,
-   "amendments": 1,
-   "marketing": false,
-   "effective_date": null,
-   "listing_date": null,
-   "priced_date": null,
-   "withdrawn_date": null,
-   "last_activity": "2026-11-25",
-   "prior_attempts": 0,
-   "latest": {
-    "form": "S-1/A",
-    "date": "2026-11-25",
-    "url": "https://www.sec.gov/Archives/edgar/data/2158099/000149315226054294/forms-1a.htm"
-   },
-   "filings": [
-    {
-     "form": "S-1",
-     "date": "2026-11-13",
-     "url": "https://www.sec.gov/Archives/edgar/data/2158099/000149315226051694/forms-1.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2026-11-25",
-     "url": "https://www.sec.gov/Archives/edgar/data/2158099/000149315226054294/forms-1a.htm"
-    }
-   ],
-   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2158099"
   },
   {
    "cik": 2101280,
@@ -7161,45 +7275,6 @@
    "withdrawn_date": "2026-11-09"
   },
   {
-   "cik": 2144445,
-   "name": "UC Automotive Holdings Inc.",
-   "tickers": [],
-   "exchanges": [],
-   "sic": 5500,
-   "industry": "Retail-Auto Dealers & Gasoline Stations",
-   "sector": "Consumer and retail",
-   "kind": "company",
-   "location": "British Columbia, Canada",
-   "foreign": true,
-   "form": "F-1",
-   "stage": "filed",
-   "stalled": false,
-   "unpriced": false,
-   "first_filed": "2026-11-06",
-   "draft_date": "2026-08-14",
-   "amendments": 0,
-   "marketing": false,
-   "effective_date": null,
-   "listing_date": null,
-   "priced_date": null,
-   "withdrawn_date": null,
-   "last_activity": "2026-11-06",
-   "prior_attempts": 0,
-   "latest": {
-    "form": "F-1",
-    "date": "2026-11-06",
-    "url": "https://www.sec.gov/Archives/edgar/data/2144445/000121390026116925/ea0297040-04.htm"
-   },
-   "filings": [
-    {
-     "form": "F-1",
-     "date": "2026-11-06",
-     "url": "https://www.sec.gov/Archives/edgar/data/2144445/000121390026116925/ea0297040-04.htm"
-    }
-   ],
-   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2144445"
-  },
-  {
    "cik": 1698506,
    "name": "Simwon America Corp.",
    "tickers": [
@@ -10192,56 +10267,6 @@
    "tickers": [],
    "unpriced": false,
    "withdrawn_date": "2026-10-19"
-  },
-  {
-   "cik": 2131813,
-   "name": "newcleo plc",
-   "tickers": [
-    "NWCL",
-    "NWCLW"
-   ],
-   "exchanges": [
-    "Nasdaq",
-    "Nasdaq"
-   ],
-   "sic": 3443,
-   "industry": "Fabricated Plate Work (Boiler Shops)",
-   "sector": "Industrials",
-   "kind": "company",
-   "location": "United Kingdom",
-   "foreign": true,
-   "form": "F-1",
-   "stage": "effective",
-   "stalled": false,
-   "unpriced": true,
-   "first_filed": "2026-10-06",
-   "draft_date": "2026-06-02",
-   "amendments": 0,
-   "marketing": false,
-   "effective_date": "2026-10-16",
-   "listing_date": null,
-   "priced_date": null,
-   "withdrawn_date": null,
-   "last_activity": "2026-10-16",
-   "prior_attempts": 0,
-   "latest": {
-    "form": "F-1",
-    "date": "2026-10-06",
-    "url": "https://www.sec.gov/Archives/edgar/data/2131813/000114036126038802/ny20082989x1_ex107.htm"
-   },
-   "filings": [
-    {
-     "form": "F-1",
-     "date": "2026-10-06",
-     "url": "https://www.sec.gov/Archives/edgar/data/2131813/000114036126038802/ny20082989x1_ex107.htm"
-    },
-    {
-     "form": "EFFECT",
-     "date": "2026-10-16",
-     "url": "https://www.sec.gov/Archives/edgar/data/2131813/999999999526003277/xslEFFECTX01/primary_doc.xml"
-    }
-   ],
-   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2131813"
   },
   {
    "cik": 2150122,
