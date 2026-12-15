@@ -1286,7 +1286,7 @@
    "withdrawn_date": null
   },
   "1490171": {
-   "amendments": 0,
+   "amendments": 1,
    "cik": 1490171,
    "draft_date": "2026-09-16",
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=1490171",
@@ -1297,6 +1297,11 @@
      "date": "2026-11-24",
      "form": "S-1",
      "url": "https://www.sec.gov/Archives/edgar/data/1490171/000119312526472933/na-20261124.htm"
+    },
+    {
+     "date": "2026-12-15",
+     "form": "S-1/A",
+     "url": "https://www.sec.gov/Archives/edgar/data/1490171/000119312526496491/na-20261215.htm"
     }
    ],
    "first_filed": "2026-11-24",
@@ -1304,11 +1309,11 @@
    "form": "S-1",
    "industry": "Orthopedic, Prosthetic & Surgical Appliances & Supplies",
    "kind": "company",
-   "last_activity": "2026-11-24",
+   "last_activity": "2026-12-15",
    "latest": {
-    "date": "2026-11-24",
-    "form": "S-1",
-    "url": "https://www.sec.gov/Archives/edgar/data/1490171/000119312526472933/na-20261124.htm"
+    "date": "2026-12-15",
+    "form": "S-1/A",
+    "url": "https://www.sec.gov/Archives/edgar/data/1490171/000119312526496491/na-20261215.htm"
    },
    "listing_date": null,
    "location": "CA",
@@ -1318,9 +1323,11 @@
    "prior_attempts": 0,
    "sector": "Health care",
    "sic": 3842,
-   "stage": "filed",
+   "stage": "amended",
    "stalled": false,
-   "tickers": [],
+   "tickers": [
+    "EARS"
+   ],
    "unpriced": false,
    "withdrawn_date": null
   },
@@ -8551,12 +8558,12 @@
     {
      "date": "2026-07-31",
      "form": "F-1",
-     "url": "https://www.sec.gov/Archives/edgar/data/1866501/000119312526328611/d100826df1.htm"
+     "url": "https://www.sec.gov/Archives/edgar/data/1866501/000119312526328611/d100826dexfilingfees.htm"
     },
     {
      "date": "2026-10-22",
      "form": "F-1/A",
-     "url": "https://www.sec.gov/Archives/edgar/data/1866501/000119312526428990/d100826df1a.htm"
+     "url": "https://www.sec.gov/Archives/edgar/data/1866501/000119312526428990/d100826dexfilingfees.htm"
     },
     {
      "date": "2026-11-02",
@@ -8573,7 +8580,7 @@
    "latest": {
     "date": "2026-10-22",
     "form": "F-1/A",
-    "url": "https://www.sec.gov/Archives/edgar/data/1866501/000119312526428990/d100826df1a.htm"
+    "url": "https://www.sec.gov/Archives/edgar/data/1866501/000119312526428990/d100826dexfilingfees.htm"
    },
    "listing_date": null,
    "location": "Spain",
@@ -8920,18 +8927,13 @@
    "withdrawn_date": null
   },
   "1880995": {
-   "amendments": 22,
+   "amendments": 23,
    "cik": 1880995,
    "draft_date": "2022-01-07",
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=1880995",
    "effective_date": null,
    "exchanges": [],
    "filings": [
-    {
-     "date": "2023-02-01",
-     "form": "FWP",
-     "url": "https://www.sec.gov/Archives/edgar/data/1880995/000138713123001142/alopexx-fwp_013123.htm"
-    },
     {
      "date": "2023-12-27",
      "form": "S-1/A",
@@ -8986,6 +8988,11 @@
      "date": "2026-11-24",
      "form": "S-1/A",
      "url": "https://www.sec.gov/Archives/edgar/data/1880995/000121390026123702/ea0231844-13.htm"
+    },
+    {
+     "date": "2026-12-15",
+     "form": "S-1/A",
+     "url": "https://www.sec.gov/Archives/edgar/data/1880995/000121390026129488/ea0231844-14.htm"
     }
    ],
    "first_filed": "2022-03-07",
@@ -8993,11 +9000,11 @@
    "form": "S-1",
    "industry": "Biological Products, (No Diagnostic Substances)",
    "kind": "company",
-   "last_activity": "2026-11-24",
+   "last_activity": "2026-12-15",
    "latest": {
-    "date": "2026-11-24",
+    "date": "2026-12-15",
     "form": "S-1/A",
-    "url": "https://www.sec.gov/Archives/edgar/data/1880995/000121390026123702/ea0231844-13.htm"
+    "url": "https://www.sec.gov/Archives/edgar/data/1880995/000121390026129488/ea0231844-14.htm"
    },
    "listing_date": "2022-10-06",
    "location": "MA",
@@ -10313,7 +10320,7 @@
     {
      "date": "2026-07-08",
      "form": "F-1",
-     "url": "https://www.sec.gov/Archives/edgar/data/1912966/000121390026076392/ea0296779-f1_regentis.htm"
+     "url": "https://www.sec.gov/Archives/edgar/data/1912966/000121390026076392/ea029677901ex-fee.htm"
     },
     {
      "date": "2026-07-13",
@@ -10335,7 +10342,7 @@
    "latest": {
     "date": "2026-07-08",
     "form": "F-1",
-    "url": "https://www.sec.gov/Archives/edgar/data/1912966/000121390026076392/ea0296779-f1_regentis.htm"
+    "url": "https://www.sec.gov/Archives/edgar/data/1912966/000121390026076392/ea029677901ex-fee.htm"
    },
    "listing_date": null,
    "location": "Israel",
@@ -20690,12 +20697,12 @@
     {
      "date": "2025-08-27",
      "form": "F-1",
-     "url": "https://www.sec.gov/Archives/edgar/data/2057757/000192998025000627/dbim_f1.htm"
+     "url": "https://www.sec.gov/Archives/edgar/data/2057757/000192998025000627/dbim_ex107.htm"
     },
     {
      "date": "2025-10-27",
      "form": "F-1/A",
-     "url": "https://www.sec.gov/Archives/edgar/data/2057757/000192998025000675/dbim_f1a.htm"
+     "url": "https://www.sec.gov/Archives/edgar/data/2057757/000192998025000675/dbim_ex107.htm"
     },
     {
      "date": "2025-11-05",
@@ -20710,7 +20717,7 @@
     {
      "date": "2026-01-27",
      "form": "F-1/A",
-     "url": "https://www.sec.gov/Archives/edgar/data/2057757/000192998026000023/dbim_f1a.htm"
+     "url": "https://www.sec.gov/Archives/edgar/data/2057757/000192998026000023/dbim_ex107.htm"
     },
     {
      "date": "2026-02-06",
@@ -43916,7 +43923,7 @@
     {
      "date": "2026-07-02",
      "form": "S-1",
-     "url": "https://www.sec.gov/Archives/edgar/data/2105318/000149315226031978/forms-1.htm"
+     "url": "https://www.sec.gov/Archives/edgar/data/2105318/000149315226031978/ex107.htm"
     },
     {
      "date": "2026-07-30",
@@ -44948,6 +44955,45 @@
     "PONOR",
     "PONOU"
    ],
+   "unpriced": false,
+   "withdrawn_date": null
+  },
+  "2108275": {
+   "amendments": 0,
+   "cik": 2108275,
+   "draft_date": "2026-02-04",
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2108275",
+   "effective_date": null,
+   "exchanges": [],
+   "filings": [
+    {
+     "date": "2026-12-14",
+     "form": "S-1",
+     "url": "https://www.sec.gov/Archives/edgar/data/2108275/000147793226007542/energia_s1.htm"
+    }
+   ],
+   "first_filed": "2026-12-14",
+   "foreign": true,
+   "form": "S-1",
+   "industry": "Blank Checks",
+   "kind": "spac",
+   "last_activity": "2026-12-14",
+   "latest": {
+    "date": "2026-12-14",
+    "form": "S-1",
+    "url": "https://www.sec.gov/Archives/edgar/data/2108275/000147793226007542/energia_s1.htm"
+   },
+   "listing_date": null,
+   "location": "Malaysia",
+   "marketing": false,
+   "name": "Energia Acquisition Corp",
+   "priced_date": null,
+   "prior_attempts": 0,
+   "sector": "Finance",
+   "sic": 6770,
+   "stage": "filed",
+   "stalled": false,
+   "tickers": [],
    "unpriced": false,
    "withdrawn_date": null
   },
@@ -53584,7 +53630,7 @@
     {
      "date": "2026-06-12",
      "form": "S-1",
-     "url": "https://www.sec.gov/Archives/edgar/data/2138186/000119312526269038/d122170ds1.htm"
+     "url": "https://www.sec.gov/Archives/edgar/data/2138186/000119312526269038/d122170dexfilingfees.htm"
     },
     {
      "date": "2026-07-23",
@@ -54986,7 +55032,7 @@
     {
      "date": "2026-11-06",
      "form": "F-1",
-     "url": "https://www.sec.gov/Archives/edgar/data/2144445/000121390026116925/ea0297040-04.htm"
+     "url": "https://www.sec.gov/Archives/edgar/data/2144445/000121390026116925/ea029704004ex-fee.htm"
     },
     {
      "date": "2026-12-14",
@@ -56456,6 +56502,45 @@
    "unpriced": true,
    "withdrawn_date": null
   },
+  "2152849": {
+   "amendments": 0,
+   "cik": 2152849,
+   "draft_date": null,
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2152849",
+   "effective_date": null,
+   "exchanges": [],
+   "filings": [
+    {
+     "date": "2026-12-14",
+     "form": "S-1",
+     "url": "https://www.sec.gov/Archives/edgar/data/2152849/000152013826000577/gamefoundry_ex107.htm"
+    }
+   ],
+   "first_filed": "2026-12-14",
+   "foreign": false,
+   "form": "S-1",
+   "industry": "",
+   "kind": "company",
+   "last_activity": "2026-12-14",
+   "latest": {
+    "date": "2026-12-14",
+    "form": "S-1",
+    "url": "https://www.sec.gov/Archives/edgar/data/2152849/000152013826000577/gamefoundry_ex107.htm"
+   },
+   "listing_date": null,
+   "location": "FL",
+   "marketing": false,
+   "name": "Game Foundry Ai Inc",
+   "priced_date": null,
+   "prior_attempts": 0,
+   "sector": "Not yet classified",
+   "sic": 0,
+   "stage": "filed",
+   "stalled": false,
+   "tickers": [],
+   "unpriced": false,
+   "withdrawn_date": null
+  },
   "2152921": {
    "amendments": 0,
    "cik": 2152921,
@@ -56958,12 +57043,12 @@
     {
      "date": "2026-11-13",
      "form": "S-1",
-     "url": "https://www.sec.gov/Archives/edgar/data/2158099/000149315226051694/forms-1.htm"
+     "url": "https://www.sec.gov/Archives/edgar/data/2158099/000149315226051694/ex107.htm"
     },
     {
      "date": "2026-11-25",
      "form": "S-1/A",
-     "url": "https://www.sec.gov/Archives/edgar/data/2158099/000149315226054294/forms-1a.htm"
+     "url": "https://www.sec.gov/Archives/edgar/data/2158099/000149315226054294/ex107.htm"
     },
     {
      "date": "2026-12-11",
@@ -56980,7 +57065,7 @@
    "latest": {
     "date": "2026-11-25",
     "form": "S-1/A",
-    "url": "https://www.sec.gov/Archives/edgar/data/2158099/000149315226054294/forms-1a.htm"
+    "url": "https://www.sec.gov/Archives/edgar/data/2158099/000149315226054294/ex107.htm"
    },
    "listing_date": null,
    "location": "NY",
@@ -57359,7 +57444,7 @@
    "withdrawn_date": null
   },
   "2160342": {
-   "amendments": 0,
+   "amendments": 1,
    "cik": 2160342,
    "draft_date": "2026-11-16",
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2160342",
@@ -57370,6 +57455,11 @@
      "date": "2026-12-02",
      "form": "S-1",
      "url": "https://www.sec.gov/Archives/edgar/data/2160342/000110465926133855/tmb-20261201xs1.htm"
+    },
+    {
+     "date": "2026-12-14",
+     "form": "S-1/A",
+     "url": "https://www.sec.gov/Archives/edgar/data/2160342/000110465926136906/tmb-20261204xs1a.htm"
     }
    ],
    "first_filed": "2026-12-02",
@@ -57377,11 +57467,11 @@
    "form": "S-1",
    "industry": "Blank Checks",
    "kind": "spac",
-   "last_activity": "2026-12-02",
+   "last_activity": "2026-12-14",
    "latest": {
-    "date": "2026-12-02",
-    "form": "S-1",
-    "url": "https://www.sec.gov/Archives/edgar/data/2160342/000110465926133855/tmb-20261201xs1.htm"
+    "date": "2026-12-14",
+    "form": "S-1/A",
+    "url": "https://www.sec.gov/Archives/edgar/data/2160342/000110465926136906/tmb-20261204xs1a.htm"
    },
    "listing_date": null,
    "location": "PA",
@@ -57391,9 +57481,11 @@
    "prior_attempts": 0,
    "sector": "Finance",
    "sic": 6770,
-   "stage": "filed",
+   "stage": "amended",
    "stalled": false,
-   "tickers": [],
+   "tickers": [
+    "FFM"
+   ],
    "unpriced": false,
    "withdrawn_date": null
   },
@@ -58004,7 +58096,7 @@
    "withdrawn_date": "2026-09-16"
   }
  },
- "index_day": "2026-12-14",
+ "index_day": "2026-12-15",
  "quarters_done": [
   "2025Q4",
   "2026Q1",
@@ -59562,6 +59654,10 @@
   },
   "2016072": {
    "name": "Velos Acquisition I Corp.",
+   "reason": "outside_window"
+  },
+  "2016221": {
+   "name": "Everli Global Holdings Inc.",
    "reason": "outside_window"
   },
   "2017526": {

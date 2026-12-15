@@ -1,14 +1,154 @@
 {
  "source": "SEC EDGAR",
- "data_changed": "2026-12-14",
+ "data_changed": "2026-12-15",
  "counts": {
-  "amended": 226,
-  "effective": 167,
+  "amended": 228,
   "filed": 130,
+  "effective": 167,
   "priced": 310,
   "withdrawn": 55
  },
  "ipos": [
+  {
+   "cik": 1490171,
+   "name": "Earlens Corp",
+   "tickers": [
+    "EARS"
+   ],
+   "exchanges": [],
+   "sic": 3842,
+   "industry": "Orthopedic, Prosthetic & Surgical Appliances & Supplies",
+   "sector": "Health care",
+   "kind": "company",
+   "location": "CA",
+   "foreign": false,
+   "form": "S-1",
+   "stage": "amended",
+   "stalled": false,
+   "unpriced": false,
+   "first_filed": "2026-11-24",
+   "draft_date": "2026-09-16",
+   "amendments": 1,
+   "marketing": false,
+   "effective_date": null,
+   "listing_date": null,
+   "priced_date": null,
+   "withdrawn_date": null,
+   "last_activity": "2026-12-15",
+   "prior_attempts": 0,
+   "latest": {
+    "form": "S-1/A",
+    "date": "2026-12-15",
+    "url": "https://www.sec.gov/Archives/edgar/data/1490171/000119312526496491/na-20261215.htm"
+   },
+   "filings": [
+    {
+     "form": "S-1",
+     "date": "2026-11-24",
+     "url": "https://www.sec.gov/Archives/edgar/data/1490171/000119312526472933/na-20261124.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-12-15",
+     "url": "https://www.sec.gov/Archives/edgar/data/1490171/000119312526496491/na-20261215.htm"
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=1490171"
+  },
+  {
+   "cik": 1880995,
+   "name": "Alopexx, Inc.",
+   "tickers": [],
+   "exchanges": [],
+   "sic": 2836,
+   "industry": "Biological Products, (No Diagnostic Substances)",
+   "sector": "Biotech and pharma",
+   "kind": "company",
+   "location": "MA",
+   "foreign": false,
+   "form": "S-1",
+   "stage": "amended",
+   "stalled": false,
+   "unpriced": false,
+   "first_filed": "2022-03-07",
+   "draft_date": "2022-01-07",
+   "amendments": 23,
+   "marketing": true,
+   "effective_date": null,
+   "listing_date": "2022-10-06",
+   "priced_date": null,
+   "withdrawn_date": null,
+   "last_activity": "2026-12-15",
+   "prior_attempts": 0,
+   "latest": {
+    "form": "S-1/A",
+    "date": "2026-12-15",
+    "url": "https://www.sec.gov/Archives/edgar/data/1880995/000121390026129488/ea0231844-14.htm"
+   },
+   "filings": [
+    {
+     "form": "S-1/A",
+     "date": "2023-12-27",
+     "url": "https://www.sec.gov/Archives/edgar/data/1880995/000199937123001220/alopexx-s1a_092923.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2024-03-14",
+     "url": "https://www.sec.gov/Archives/edgar/data/1880995/000199937124003528/alopexx-s1a_031424.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2024-09-09",
+     "url": "https://www.sec.gov/Archives/edgar/data/1880995/000199937124011702/alopexx-s1a_090924.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2025-01-08",
+     "url": "https://www.sec.gov/Archives/edgar/data/1880995/000183988225001330/alopexx-s1a_010725.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2025-02-25",
+     "url": "https://www.sec.gov/Archives/edgar/data/1880995/000121390025016709/ea0231844-01.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-06-26",
+     "url": "https://www.sec.gov/Archives/edgar/data/1880995/000121390026072480/ea0231844-03.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-08-17",
+     "url": "https://www.sec.gov/Archives/edgar/data/1880995/000121390026090319/ea0231844-05.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-09-17",
+     "url": "https://www.sec.gov/Archives/edgar/data/1880995/000121390026101026/ea0231844-07.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-10-27",
+     "url": "https://www.sec.gov/Archives/edgar/data/1880995/000121390026112569/ea0231844-09.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-11-06",
+     "url": "https://www.sec.gov/Archives/edgar/data/1880995/000121390026116942/ea0231844-11.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-11-24",
+     "url": "https://www.sec.gov/Archives/edgar/data/1880995/000121390026123702/ea0231844-13.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-12-15",
+     "url": "https://www.sec.gov/Archives/edgar/data/1880995/000121390026129488/ea0231844-14.htm"
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=1880995"
+  },
   {
    "cik": 2144445,
    "name": "UC Automotive Holdings Inc.",
@@ -43,7 +183,7 @@
     {
      "form": "F-1",
      "date": "2026-11-06",
-     "url": "https://www.sec.gov/Archives/edgar/data/2144445/000121390026116925/ea0297040-04.htm"
+     "url": "https://www.sec.gov/Archives/edgar/data/2144445/000121390026116925/ea029704004ex-fee.htm"
     },
     {
      "form": "F-1/A",
@@ -52,6 +192,130 @@
     }
    ],
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2144445"
+  },
+  {
+   "cik": 2152849,
+   "name": "Game Foundry Ai Inc",
+   "tickers": [],
+   "exchanges": [],
+   "sic": 0,
+   "industry": "",
+   "sector": "Not yet classified",
+   "kind": "company",
+   "location": "FL",
+   "foreign": false,
+   "form": "S-1",
+   "stage": "filed",
+   "stalled": false,
+   "unpriced": false,
+   "first_filed": "2026-12-14",
+   "draft_date": null,
+   "amendments": 0,
+   "marketing": false,
+   "effective_date": null,
+   "listing_date": null,
+   "priced_date": null,
+   "withdrawn_date": null,
+   "last_activity": "2026-12-14",
+   "prior_attempts": 0,
+   "latest": {
+    "form": "S-1",
+    "date": "2026-12-14",
+    "url": "https://www.sec.gov/Archives/edgar/data/2152849/000152013826000577/gamefoundry_ex107.htm"
+   },
+   "filings": [
+    {
+     "form": "S-1",
+     "date": "2026-12-14",
+     "url": "https://www.sec.gov/Archives/edgar/data/2152849/000152013826000577/gamefoundry_ex107.htm"
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2152849"
+  },
+  {
+   "cik": 2160342,
+   "name": "Fairmount Biotech Opportunities Corp.",
+   "tickers": [
+    "FFM"
+   ],
+   "exchanges": [],
+   "sic": 6770,
+   "industry": "Blank Checks",
+   "sector": "Finance",
+   "kind": "spac",
+   "location": "PA",
+   "foreign": false,
+   "form": "S-1",
+   "stage": "amended",
+   "stalled": false,
+   "unpriced": false,
+   "first_filed": "2026-12-02",
+   "draft_date": "2026-11-16",
+   "amendments": 1,
+   "marketing": false,
+   "effective_date": null,
+   "listing_date": null,
+   "priced_date": null,
+   "withdrawn_date": null,
+   "last_activity": "2026-12-14",
+   "prior_attempts": 0,
+   "latest": {
+    "form": "S-1/A",
+    "date": "2026-12-14",
+    "url": "https://www.sec.gov/Archives/edgar/data/2160342/000110465926136906/tmb-20261204xs1a.htm"
+   },
+   "filings": [
+    {
+     "form": "S-1",
+     "date": "2026-12-02",
+     "url": "https://www.sec.gov/Archives/edgar/data/2160342/000110465926133855/tmb-20261201xs1.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-12-14",
+     "url": "https://www.sec.gov/Archives/edgar/data/2160342/000110465926136906/tmb-20261204xs1a.htm"
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2160342"
+  },
+  {
+   "cik": 2108275,
+   "name": "Energia Acquisition Corp",
+   "tickers": [],
+   "exchanges": [],
+   "sic": 6770,
+   "industry": "Blank Checks",
+   "sector": "Finance",
+   "kind": "spac",
+   "location": "Malaysia",
+   "foreign": true,
+   "form": "S-1",
+   "stage": "filed",
+   "stalled": false,
+   "unpriced": false,
+   "first_filed": "2026-12-14",
+   "draft_date": "2026-02-04",
+   "amendments": 0,
+   "marketing": false,
+   "effective_date": null,
+   "listing_date": null,
+   "priced_date": null,
+   "withdrawn_date": null,
+   "last_activity": "2026-12-14",
+   "prior_attempts": 0,
+   "latest": {
+    "form": "S-1",
+    "date": "2026-12-14",
+    "url": "https://www.sec.gov/Archives/edgar/data/2108275/000147793226007542/energia_s1.htm"
+   },
+   "filings": [
+    {
+     "form": "S-1",
+     "date": "2026-12-14",
+     "url": "https://www.sec.gov/Archives/edgar/data/2108275/000147793226007542/energia_s1.htm"
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2108275"
   },
   {
    "cik": 2131813,
@@ -672,18 +936,18 @@
    "latest": {
     "form": "S-1/A",
     "date": "2026-11-25",
-    "url": "https://www.sec.gov/Archives/edgar/data/2158099/000149315226054294/forms-1a.htm"
+    "url": "https://www.sec.gov/Archives/edgar/data/2158099/000149315226054294/ex107.htm"
    },
    "filings": [
     {
      "form": "S-1",
      "date": "2026-11-13",
-     "url": "https://www.sec.gov/Archives/edgar/data/2158099/000149315226051694/forms-1.htm"
+     "url": "https://www.sec.gov/Archives/edgar/data/2158099/000149315226051694/ex107.htm"
     },
     {
      "form": "S-1/A",
      "date": "2026-11-25",
-     "url": "https://www.sec.gov/Archives/edgar/data/2158099/000149315226054294/forms-1a.htm"
+     "url": "https://www.sec.gov/Archives/edgar/data/2158099/000149315226054294/ex107.htm"
     },
     {
      "form": "EFFECT",
@@ -3004,45 +3268,6 @@
    "withdrawn_date": "2026-12-02"
   },
   {
-   "cik": 2160342,
-   "name": "Fairmount Biotech Opportunities Corp.",
-   "tickers": [],
-   "exchanges": [],
-   "sic": 6770,
-   "industry": "Blank Checks",
-   "sector": "Finance",
-   "kind": "spac",
-   "location": "PA",
-   "foreign": false,
-   "form": "S-1",
-   "stage": "filed",
-   "stalled": false,
-   "unpriced": false,
-   "first_filed": "2026-12-02",
-   "draft_date": "2026-11-16",
-   "amendments": 0,
-   "marketing": false,
-   "effective_date": null,
-   "listing_date": null,
-   "priced_date": null,
-   "withdrawn_date": null,
-   "last_activity": "2026-12-02",
-   "prior_attempts": 0,
-   "latest": {
-    "form": "S-1",
-    "date": "2026-12-02",
-    "url": "https://www.sec.gov/Archives/edgar/data/2160342/000110465926133855/tmb-20261201xs1.htm"
-   },
-   "filings": [
-    {
-     "form": "S-1",
-     "date": "2026-12-02",
-     "url": "https://www.sec.gov/Archives/edgar/data/2160342/000110465926133855/tmb-20261201xs1.htm"
-    }
-   ],
-   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2160342"
-  },
-  {
    "cik": 2142855,
    "name": "PBT Land & Minerals, Inc.",
    "tickers": [
@@ -4365,45 +4590,6 @@
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2065232"
   },
   {
-   "cik": 1490171,
-   "name": "Earlens Corp",
-   "tickers": [],
-   "exchanges": [],
-   "sic": 3842,
-   "industry": "Orthopedic, Prosthetic & Surgical Appliances & Supplies",
-   "sector": "Health care",
-   "kind": "company",
-   "location": "CA",
-   "foreign": false,
-   "form": "S-1",
-   "stage": "filed",
-   "stalled": false,
-   "unpriced": false,
-   "first_filed": "2026-11-24",
-   "draft_date": "2026-09-16",
-   "amendments": 0,
-   "marketing": false,
-   "effective_date": null,
-   "listing_date": null,
-   "priced_date": null,
-   "withdrawn_date": null,
-   "last_activity": "2026-11-24",
-   "prior_attempts": 0,
-   "latest": {
-    "form": "S-1",
-    "date": "2026-11-24",
-    "url": "https://www.sec.gov/Archives/edgar/data/1490171/000119312526472933/na-20261124.htm"
-   },
-   "filings": [
-    {
-     "form": "S-1",
-     "date": "2026-11-24",
-     "url": "https://www.sec.gov/Archives/edgar/data/1490171/000119312526472933/na-20261124.htm"
-    }
-   ],
-   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=1490171"
-  },
-  {
    "amendments": 1,
    "cik": 2065290,
    "draft_date": "2025-06-05",
@@ -4451,100 +4637,6 @@
    "tickers": [],
    "unpriced": false,
    "withdrawn_date": "2026-11-24"
-  },
-  {
-   "cik": 1880995,
-   "name": "Alopexx, Inc.",
-   "tickers": [],
-   "exchanges": [],
-   "sic": 2836,
-   "industry": "Biological Products, (No Diagnostic Substances)",
-   "sector": "Biotech and pharma",
-   "kind": "company",
-   "location": "MA",
-   "foreign": false,
-   "form": "S-1",
-   "stage": "amended",
-   "stalled": false,
-   "unpriced": false,
-   "first_filed": "2022-03-07",
-   "draft_date": "2022-01-07",
-   "amendments": 22,
-   "marketing": true,
-   "effective_date": null,
-   "listing_date": "2022-10-06",
-   "priced_date": null,
-   "withdrawn_date": null,
-   "last_activity": "2026-11-24",
-   "prior_attempts": 0,
-   "latest": {
-    "form": "S-1/A",
-    "date": "2026-11-24",
-    "url": "https://www.sec.gov/Archives/edgar/data/1880995/000121390026123702/ea0231844-13.htm"
-   },
-   "filings": [
-    {
-     "form": "FWP",
-     "date": "2023-02-01",
-     "url": "https://www.sec.gov/Archives/edgar/data/1880995/000138713123001142/alopexx-fwp_013123.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2023-12-27",
-     "url": "https://www.sec.gov/Archives/edgar/data/1880995/000199937123001220/alopexx-s1a_092923.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2024-03-14",
-     "url": "https://www.sec.gov/Archives/edgar/data/1880995/000199937124003528/alopexx-s1a_031424.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2024-09-09",
-     "url": "https://www.sec.gov/Archives/edgar/data/1880995/000199937124011702/alopexx-s1a_090924.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2025-01-08",
-     "url": "https://www.sec.gov/Archives/edgar/data/1880995/000183988225001330/alopexx-s1a_010725.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2025-02-25",
-     "url": "https://www.sec.gov/Archives/edgar/data/1880995/000121390025016709/ea0231844-01.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2026-06-26",
-     "url": "https://www.sec.gov/Archives/edgar/data/1880995/000121390026072480/ea0231844-03.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2026-08-17",
-     "url": "https://www.sec.gov/Archives/edgar/data/1880995/000121390026090319/ea0231844-05.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2026-09-17",
-     "url": "https://www.sec.gov/Archives/edgar/data/1880995/000121390026101026/ea0231844-07.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2026-10-27",
-     "url": "https://www.sec.gov/Archives/edgar/data/1880995/000121390026112569/ea0231844-09.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2026-11-06",
-     "url": "https://www.sec.gov/Archives/edgar/data/1880995/000121390026116942/ea0231844-11.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2026-11-24",
-     "url": "https://www.sec.gov/Archives/edgar/data/1880995/000121390026123702/ea0231844-13.htm"
-    }
-   ],
-   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=1880995"
   },
   {
    "cik": 1589150,
@@ -7870,7 +7962,7 @@
    "latest": {
     "form": "F-1/A",
     "date": "2026-10-22",
-    "url": "https://www.sec.gov/Archives/edgar/data/1866501/000119312526428990/d100826df1a.htm"
+    "url": "https://www.sec.gov/Archives/edgar/data/1866501/000119312526428990/d100826dexfilingfees.htm"
    },
    "filings": [
     {
@@ -7921,12 +8013,12 @@
     {
      "form": "F-1",
      "date": "2026-07-31",
-     "url": "https://www.sec.gov/Archives/edgar/data/1866501/000119312526328611/d100826df1.htm"
+     "url": "https://www.sec.gov/Archives/edgar/data/1866501/000119312526328611/d100826dexfilingfees.htm"
     },
     {
      "form": "F-1/A",
      "date": "2026-10-22",
-     "url": "https://www.sec.gov/Archives/edgar/data/1866501/000119312526428990/d100826df1a.htm"
+     "url": "https://www.sec.gov/Archives/edgar/data/1866501/000119312526428990/d100826dexfilingfees.htm"
     },
     {
      "form": "EFFECT",
@@ -7974,7 +8066,7 @@
     {
      "form": "S-1",
      "date": "2026-06-12",
-     "url": "https://www.sec.gov/Archives/edgar/data/2138186/000119312526269038/d122170ds1.htm"
+     "url": "https://www.sec.gov/Archives/edgar/data/2138186/000119312526269038/d122170dexfilingfees.htm"
     },
     {
      "form": "S-1/A",
@@ -8216,214 +8308,214 @@
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2079000"
   },
   {
+   "amendments": 1,
    "cik": 2044950,
-   "name": "Bambusa Therapeutics, Inc.",
-   "tickers": [
-    "BBTX"
-   ],
+   "draft_date": "2026-08-03",
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2044950",
+   "effective_date": "2026-10-29",
    "exchanges": [
     "Nasdaq"
    ],
-   "sic": 2836,
-   "industry": "Biological Products, (No Diagnostic Substances)",
-   "sector": "Biotech and pharma",
-   "kind": "company",
-   "location": "MA",
-   "foreign": false,
-   "form": "S-1",
-   "stage": "priced",
-   "stalled": false,
-   "unpriced": false,
-   "first_filed": "2026-10-09",
-   "draft_date": "2026-08-03",
-   "amendments": 1,
-   "marketing": false,
-   "effective_date": "2026-10-29",
-   "listing_date": "2026-10-29",
-   "priced_date": "2026-10-30",
-   "withdrawn_date": null,
-   "last_activity": "2026-10-30",
-   "prior_attempts": 0,
-   "latest": {
-    "form": "424B4",
-    "date": "2026-10-30",
-    "url": "https://www.sec.gov/Archives/edgar/data/2044950/000162828026068563/bambusa-424b4.htm"
-   },
    "filings": [
     {
-     "form": "S-1",
      "date": "2026-10-09",
+     "form": "S-1",
      "url": "https://www.sec.gov/Archives/edgar/data/2044950/000162828026065557/bbtxexfilingfees10826.htm"
     },
     {
-     "form": "S-1/A",
      "date": "2026-10-26",
+     "form": "S-1/A",
      "url": "https://www.sec.gov/Archives/edgar/data/2044950/000162828026067119/bambusas1a-exfilingfees.htm"
     },
     {
-     "form": "8-A12B",
      "date": "2026-10-27",
+     "form": "8-A12B",
      "url": "https://www.sec.gov/Archives/edgar/data/2044950/000162828026067557/bambusa-form8xa.htm"
     },
     {
-     "form": "CERT",
      "date": "2026-10-29",
+     "form": "CERT",
      "url": "https://www.sec.gov/Archives/edgar/data/2044950/000135445726001035/8A_Cert_BBTX_2044950.pdf"
     },
     {
-     "form": "EFFECT",
      "date": "2026-10-29",
+     "form": "EFFECT",
      "url": "https://www.sec.gov/Archives/edgar/data/2044950/999999999526003375/xslEFFECTX01/primary_doc.xml"
     },
     {
-     "form": "424B4",
      "date": "2026-10-30",
+     "form": "424B4",
      "url": "https://www.sec.gov/Archives/edgar/data/2044950/000162828026068563/bambusa-424b4.htm"
     }
    ],
-   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2044950"
+   "first_filed": "2026-10-09",
+   "foreign": false,
+   "form": "S-1",
+   "industry": "Biological Products, (No Diagnostic Substances)",
+   "kind": "company",
+   "last_activity": "2026-10-30",
+   "latest": {
+    "date": "2026-10-30",
+    "form": "424B4",
+    "url": "https://www.sec.gov/Archives/edgar/data/2044950/000162828026068563/bambusa-424b4.htm"
+   },
+   "listing_date": "2026-10-29",
+   "location": "MA",
+   "marketing": false,
+   "name": "Bambusa Therapeutics, Inc.",
+   "priced_date": "2026-10-30",
+   "prior_attempts": 0,
+   "sector": "Biotech and pharma",
+   "sic": 2836,
+   "stage": "priced",
+   "stalled": false,
+   "tickers": [
+    "BBTX"
+   ],
+   "unpriced": false,
+   "withdrawn_date": null
   },
   {
+   "amendments": 1,
    "cik": 2142627,
+   "draft_date": "2026-07-17",
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2142627",
+   "effective_date": "2026-10-28",
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "filings": [
+    {
+     "date": "2026-09-30",
+     "form": "S-1",
+     "url": "https://www.sec.gov/Archives/edgar/data/2142627/000121390026104979/ea0298196-03.htm"
+    },
+    {
+     "date": "2026-10-23",
+     "form": "S-1/A",
+     "url": "https://www.sec.gov/Archives/edgar/data/2142627/000121390026112173/ea0298196-04.htm"
+    },
+    {
+     "date": "2026-10-27",
+     "form": "8-A12B",
+     "url": "https://www.sec.gov/Archives/edgar/data/2142627/000121390026112909/ea0309822-8a12b_bhav2.htm"
+    },
+    {
+     "date": "2026-10-28",
+     "form": "CERT",
+     "url": "https://www.sec.gov/Archives/edgar/data/2142627/000135445726001033/8A_Cert_BHAI_2142627.pdf"
+    },
+    {
+     "date": "2026-10-28",
+     "form": "EFFECT",
+     "url": "https://www.sec.gov/Archives/edgar/data/2142627/999999999526003361/xslEFFECTX01/primary_doc.xml"
+    },
+    {
+     "date": "2026-10-30",
+     "form": "424B4",
+     "url": "https://www.sec.gov/Archives/edgar/data/2142627/000121390026114072/ea0298196-05.htm"
+    }
+   ],
+   "first_filed": "2026-09-30",
+   "foreign": true,
+   "form": "S-1",
+   "industry": "Blank Checks",
+   "kind": "spac",
+   "last_activity": "2026-10-30",
+   "latest": {
+    "date": "2026-10-30",
+    "form": "424B4",
+    "url": "https://www.sec.gov/Archives/edgar/data/2142627/000121390026114072/ea0298196-05.htm"
+   },
+   "listing_date": "2026-10-28",
+   "location": "Cayman Islands",
+   "marketing": false,
    "name": "BHAV Acquisition Corp II",
+   "priced_date": "2026-10-30",
+   "prior_attempts": 0,
+   "sector": "Finance",
+   "sic": 6770,
+   "stage": "priced",
+   "stalled": false,
    "tickers": [
     "BHAI",
     "BHAIU"
    ],
-   "exchanges": [
-    "Nasdaq"
-   ],
-   "sic": 6770,
-   "industry": "Blank Checks",
-   "sector": "Finance",
-   "kind": "spac",
-   "location": "Cayman Islands",
-   "foreign": true,
-   "form": "S-1",
-   "stage": "priced",
-   "stalled": false,
    "unpriced": false,
-   "first_filed": "2026-09-30",
-   "draft_date": "2026-07-17",
-   "amendments": 1,
-   "marketing": false,
-   "effective_date": "2026-10-28",
-   "listing_date": "2026-10-28",
-   "priced_date": "2026-10-30",
-   "withdrawn_date": null,
-   "last_activity": "2026-10-30",
-   "prior_attempts": 0,
-   "latest": {
-    "form": "424B4",
-    "date": "2026-10-30",
-    "url": "https://www.sec.gov/Archives/edgar/data/2142627/000121390026114072/ea0298196-05.htm"
-   },
-   "filings": [
-    {
-     "form": "S-1",
-     "date": "2026-09-30",
-     "url": "https://www.sec.gov/Archives/edgar/data/2142627/000121390026104979/ea0298196-03.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2026-10-23",
-     "url": "https://www.sec.gov/Archives/edgar/data/2142627/000121390026112173/ea0298196-04.htm"
-    },
-    {
-     "form": "8-A12B",
-     "date": "2026-10-27",
-     "url": "https://www.sec.gov/Archives/edgar/data/2142627/000121390026112909/ea0309822-8a12b_bhav2.htm"
-    },
-    {
-     "form": "CERT",
-     "date": "2026-10-28",
-     "url": "https://www.sec.gov/Archives/edgar/data/2142627/000135445726001033/8A_Cert_BHAI_2142627.pdf"
-    },
-    {
-     "form": "EFFECT",
-     "date": "2026-10-28",
-     "url": "https://www.sec.gov/Archives/edgar/data/2142627/999999999526003361/xslEFFECTX01/primary_doc.xml"
-    },
-    {
-     "form": "424B4",
-     "date": "2026-10-30",
-     "url": "https://www.sec.gov/Archives/edgar/data/2142627/000121390026114072/ea0298196-05.htm"
-    }
-   ],
-   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2142627"
+   "withdrawn_date": null
   },
   {
+   "amendments": 2,
    "cik": 2124080,
-   "name": "Aspen Neuroscience, Inc.",
-   "tickers": [
-    "ASPE"
-   ],
+   "draft_date": "2026-03-30",
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2124080",
+   "effective_date": "2026-10-29",
    "exchanges": [
     "Nasdaq"
    ],
-   "sic": 2834,
-   "industry": "Pharmaceutical Preparations",
-   "sector": "Biotech and pharma",
-   "kind": "company",
-   "location": "CA",
-   "foreign": false,
-   "form": "S-1",
-   "stage": "priced",
-   "stalled": false,
-   "unpriced": false,
-   "first_filed": "2026-10-09",
-   "draft_date": "2026-03-30",
-   "amendments": 2,
-   "marketing": false,
-   "effective_date": "2026-10-29",
-   "listing_date": "2026-10-29",
-   "priced_date": "2026-10-30",
-   "withdrawn_date": null,
-   "last_activity": "2026-10-30",
-   "prior_attempts": 0,
-   "latest": {
-    "form": "424B4",
-    "date": "2026-10-30",
-    "url": "https://www.sec.gov/Archives/edgar/data/2124080/000119312526441782/elevation_424b4.htm"
-   },
    "filings": [
     {
-     "form": "S-1",
      "date": "2026-10-09",
+     "form": "S-1",
      "url": "https://www.sec.gov/Archives/edgar/data/2124080/000119312526419104/na-exfiling_fees.htm"
     },
     {
-     "form": "S-1/A",
      "date": "2026-10-22",
+     "form": "S-1/A",
      "url": "https://www.sec.gov/Archives/edgar/data/2124080/000119312526428300/na-20261022.htm"
     },
     {
-     "form": "S-1/A",
      "date": "2026-10-26",
+     "form": "S-1/A",
      "url": "https://www.sec.gov/Archives/edgar/data/2124080/000119312526431023/na-exfiling_fees.htm"
     },
     {
-     "form": "8-A12B",
      "date": "2026-10-29",
+     "form": "8-A12B",
      "url": "https://www.sec.gov/Archives/edgar/data/2124080/000119312526436938/form_8-a.htm"
     },
     {
-     "form": "CERT",
      "date": "2026-10-29",
+     "form": "CERT",
      "url": "https://www.sec.gov/Archives/edgar/data/2124080/000135445726001034/ASPE_8A_Cert_2124080.pdf"
     },
     {
-     "form": "EFFECT",
      "date": "2026-10-29",
+     "form": "EFFECT",
      "url": "https://www.sec.gov/Archives/edgar/data/2124080/999999999526003374/xslEFFECTX01/primary_doc.xml"
     },
     {
-     "form": "424B4",
      "date": "2026-10-30",
+     "form": "424B4",
      "url": "https://www.sec.gov/Archives/edgar/data/2124080/000119312526441782/elevation_424b4.htm"
     }
    ],
-   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2124080"
+   "first_filed": "2026-10-09",
+   "foreign": false,
+   "form": "S-1",
+   "industry": "Pharmaceutical Preparations",
+   "kind": "company",
+   "last_activity": "2026-10-30",
+   "latest": {
+    "date": "2026-10-30",
+    "form": "424B4",
+    "url": "https://www.sec.gov/Archives/edgar/data/2124080/000119312526441782/elevation_424b4.htm"
+   },
+   "listing_date": "2026-10-29",
+   "location": "CA",
+   "marketing": false,
+   "name": "Aspen Neuroscience, Inc.",
+   "priced_date": "2026-10-30",
+   "prior_attempts": 0,
+   "sector": "Biotech and pharma",
+   "sic": 2834,
+   "stage": "priced",
+   "stalled": false,
+   "tickers": [
+    "ASPE"
+   ],
+   "unpriced": false,
+   "withdrawn_date": null
   },
   {
    "cik": 2152549,
@@ -14825,13 +14917,13 @@
    "latest": {
     "form": "F-1",
     "date": "2026-07-08",
-    "url": "https://www.sec.gov/Archives/edgar/data/1912966/000121390026076392/ea0296779-f1_regentis.htm"
+    "url": "https://www.sec.gov/Archives/edgar/data/1912966/000121390026076392/ea029677901ex-fee.htm"
    },
    "filings": [
     {
      "form": "F-1",
      "date": "2026-07-08",
-     "url": "https://www.sec.gov/Archives/edgar/data/1912966/000121390026076392/ea0296779-f1_regentis.htm"
+     "url": "https://www.sec.gov/Archives/edgar/data/1912966/000121390026076392/ea029677901ex-fee.htm"
     },
     {
      "form": "EFFECT",
@@ -16729,7 +16821,7 @@
     {
      "form": "S-1",
      "date": "2026-07-02",
-     "url": "https://www.sec.gov/Archives/edgar/data/2105318/000149315226031978/forms-1.htm"
+     "url": "https://www.sec.gov/Archives/edgar/data/2105318/000149315226031978/ex107.htm"
     },
     {
      "form": "S-1/A",
@@ -49290,12 +49382,12 @@
     {
      "form": "F-1",
      "date": "2025-08-27",
-     "url": "https://www.sec.gov/Archives/edgar/data/2057757/000192998025000627/dbim_f1.htm"
+     "url": "https://www.sec.gov/Archives/edgar/data/2057757/000192998025000627/dbim_ex107.htm"
     },
     {
      "form": "F-1/A",
      "date": "2025-10-27",
-     "url": "https://www.sec.gov/Archives/edgar/data/2057757/000192998025000675/dbim_f1a.htm"
+     "url": "https://www.sec.gov/Archives/edgar/data/2057757/000192998025000675/dbim_ex107.htm"
     },
     {
      "form": "F-1/A",
@@ -49310,7 +49402,7 @@
     {
      "form": "F-1/A",
      "date": "2026-01-27",
-     "url": "https://www.sec.gov/Archives/edgar/data/2057757/000192998026000023/dbim_f1a.htm"
+     "url": "https://www.sec.gov/Archives/edgar/data/2057757/000192998026000023/dbim_ex107.htm"
     },
     {
      "form": "F-1/A",

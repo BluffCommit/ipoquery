@@ -1829,13 +1829,13 @@
   },
   "1880995": {
    "form": "S-1/A",
-   "date": "2026-11-24",
-   "url": "https://www.sec.gov/Archives/edgar/data/1880995/000121390026123702/ea0231844-13.htm",
-   "read": "2026-11-25",
+   "date": "2026-12-15",
+   "url": "https://www.sec.gov/Archives/edgar/data/1880995/000121390026129488/ea0231844-14.htm",
+   "read": "2026-12-15",
    "result": "not confirmed",
    "notes": [
     "the number of shares the company is selling is not stated the same way twice",
-    "near:  24, 2026 3,000,000 shares common stock alopexx, inc. this is a firm commitment initial public offering of shares of common stock of alopexx, inc. prior to this offering, there has been no public market for our common stock. we estimate that the initial public offering price of o"
+    "near:  15, 2026 3,000,000 shares common stock alopexx, inc. this is a firm commitment initial public offering of shares of common stock of alopexx, inc. prior to this offering, there has been no public market for our common stock. we estimate that the initial public offering price of o"
    ]
   },
   "2161470": {
@@ -3368,10 +3368,10 @@
    ]
   },
   "1490171": {
-   "form": "S-1",
-   "date": "2026-11-24",
-   "url": "https://www.sec.gov/Archives/edgar/data/1490171/000119312526472933/na-20261124.htm",
-   "read": "2026-11-25",
+   "form": "S-1/A",
+   "date": "2026-12-15",
+   "url": "https://www.sec.gov/Archives/edgar/data/1490171/000119312526496491/na-20261215.htm",
+   "read": "2026-12-15",
    "result": "not confirmed",
    "notes": [
     "no price range in this filing yet"
@@ -3573,6 +3573,16 @@
    "date": "2026-10-06",
    "url": "https://www.sec.gov/Archives/edgar/data/2131813/000114036126038802/ny20082989x1_ex107.htm",
    "read": "2026-12-14",
+   "result": "not confirmed",
+   "notes": [
+    "no price range in this filing yet"
+   ]
+  },
+  "2152849": {
+   "form": "S-1",
+   "date": "2026-12-14",
+   "url": "https://www.sec.gov/Archives/edgar/data/2152849/000152013826000577/gamefoundry_ex107.htm",
+   "read": "2026-12-15",
    "result": "not confirmed",
    "notes": [
     "no price range in this filing yet"

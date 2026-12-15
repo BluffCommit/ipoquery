@@ -427,10 +427,9 @@
    "items": []
   },
   "2095898": {
-   "checked": "",
+   "checked": "2026-12-15T15:31",
    "name": "Tongda International",
-   "items": [],
-   "problem": "HTTPError: HTTP Error 429: Too Many Requests"
+   "items": []
   },
   "2131813": {
    "checked": "",
@@ -439,10 +438,22 @@
    "problem": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "1795851": {
-   "checked": "",
+   "checked": "2026-12-15T15:31",
    "name": "Stewards",
-   "items": [],
-   "problem": "HTTPError: HTTP Error 429: Too Many Requests"
+   "items": [
+    {
+     "title": "New to The Street Show # 782 Premieres Tonight on Bloomberg Television with Sullivan & Cromwell Frank Aquila, Stewards, Robo. ai and Roadzen",
+     "source": "phoenixherald.com",
+     "date": "2026-11-30",
+     "url": "http://www.phoenixherald.com/news/279471228/new-to-the-street-show-782-premieres-tonight-on-bloomberg-television-with-sullivan-cromwell-frank-aquila-stewards-roboai-and-roadzen"
+    },
+    {
+     "title": "Stewards Inc. Goes National: Kicks Off 12",
+     "source": "pr-inside.com",
+     "date": "2026-10-20",
+     "url": "https://www.pr-inside.com/stewards-inc-goes-national-kicks-off-12-month-television-billboard-r5235347.htm"
+    }
+   ]
   },
   "1770069": {
    "checked": "",
@@ -453,6 +464,18 @@
   "2133037": {
    "checked": "",
    "name": "SB Energy",
+   "items": [],
+   "problem": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  "1490171": {
+   "checked": "",
+   "name": "Earlens",
+   "items": [],
+   "problem": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  "1620704": {
+   "checked": "",
+   "name": "MED-X",
    "items": [],
    "problem": "HTTPError: HTTP Error 429: Too Many Requests"
   }
