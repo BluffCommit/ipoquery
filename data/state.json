@@ -8694,7 +8694,7 @@
    "withdrawn_date": null
   },
   "1875655": {
-   "amendments": 9,
+   "amendments": 10,
    "cik": 1875655,
    "draft_date": null,
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=1875655",
@@ -8750,6 +8750,11 @@
      "date": "2026-10-23",
      "form": "S-1/A",
      "url": "https://www.sec.gov/Archives/edgar/data/1875655/000149315226048203/forms-1a.htm"
+    },
+    {
+     "date": "2026-12-16",
+     "form": "S-1/A",
+     "url": "https://www.sec.gov/Archives/edgar/data/1875655/000149315226056931/forms-1a.htm"
     }
    ],
    "first_filed": "2024-07-30",
@@ -8757,11 +8762,11 @@
    "form": "S-1",
    "industry": "Blank Checks",
    "kind": "spac",
-   "last_activity": "2026-10-23",
+   "last_activity": "2026-12-16",
    "latest": {
-    "date": "2026-10-23",
+    "date": "2026-12-16",
     "form": "S-1/A",
-    "url": "https://www.sec.gov/Archives/edgar/data/1875655/000149315226048203/forms-1a.htm"
+    "url": "https://www.sec.gov/Archives/edgar/data/1875655/000149315226056931/forms-1a.htm"
    },
    "listing_date": null,
    "location": "Malaysia",
@@ -57506,7 +57511,7 @@
    "cik": 2160422,
    "draft_date": "2026-10-16",
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2160422",
-   "effective_date": null,
+   "effective_date": "2026-12-15",
    "exchanges": [],
    "filings": [
     {
@@ -57538,6 +57543,11 @@
      "date": "2026-12-07",
      "form": "S-1/A",
      "url": "https://www.sec.gov/Archives/edgar/data/2160422/000110465926135046/tmb-20261207xs1a.htm"
+    },
+    {
+     "date": "2026-12-15",
+     "form": "EFFECT",
+     "url": "https://www.sec.gov/Archives/edgar/data/2160422/999999999526003832/xslEFFECTX01/primary_doc.xml"
     }
    ],
    "first_filed": "2026-11-05",
@@ -57545,7 +57555,7 @@
    "form": "S-1",
    "industry": "Blank Checks",
    "kind": "spac",
-   "last_activity": "2026-12-07",
+   "last_activity": "2026-12-15",
    "latest": {
     "date": "2026-12-07",
     "form": "S-1/A",
@@ -57559,7 +57569,7 @@
    "prior_attempts": 0,
    "sector": "Finance",
    "sic": 6770,
-   "stage": "amended",
+   "stage": "effective",
    "stalled": false,
    "tickers": [
     "KACQ"

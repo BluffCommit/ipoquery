@@ -2,13 +2,104 @@
  "source": "SEC EDGAR",
  "data_changed": "2026-12-16",
  "counts": {
-  "effective": 167,
-  "amended": 228,
+  "amended": 227,
+  "effective": 168,
   "filed": 130,
   "priced": 310,
   "withdrawn": 55
  },
  "ipos": [
+  {
+   "cik": 1875655,
+   "name": "AEI CapForce II Investment Corp",
+   "tickers": [
+    "AEIB"
+   ],
+   "exchanges": [],
+   "sic": 6770,
+   "industry": "Blank Checks",
+   "sector": "Finance",
+   "kind": "spac",
+   "location": "Malaysia",
+   "foreign": false,
+   "form": "S-1",
+   "stage": "amended",
+   "stalled": false,
+   "unpriced": false,
+   "first_filed": "2024-07-30",
+   "draft_date": null,
+   "amendments": 10,
+   "marketing": false,
+   "effective_date": null,
+   "listing_date": null,
+   "priced_date": null,
+   "withdrawn_date": null,
+   "last_activity": "2026-12-16",
+   "prior_attempts": 1,
+   "latest": {
+    "form": "S-1/A",
+    "date": "2026-12-16",
+    "url": "https://www.sec.gov/Archives/edgar/data/1875655/000149315226056931/forms-1a.htm"
+   },
+   "filings": [
+    {
+     "form": "S-1",
+     "date": "2024-07-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/1875655/000149315224029587/forms-1.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2025-08-07",
+     "url": "https://www.sec.gov/Archives/edgar/data/1875655/000164117225022548/forms-1a.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2025-09-26",
+     "url": "https://www.sec.gov/Archives/edgar/data/1875655/000149315225015023/forms-1a.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2025-12-16",
+     "url": "https://www.sec.gov/Archives/edgar/data/1875655/000149315225027942/forms-1a.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-04-21",
+     "url": "https://www.sec.gov/Archives/edgar/data/1875655/000149315226018272/forms-1a.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-06-05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1875655/000149315226027440/forms-1a.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-07-24",
+     "url": "https://www.sec.gov/Archives/edgar/data/1875655/000149315226034547/forms-1a.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-08-03",
+     "url": "https://www.sec.gov/Archives/edgar/data/1875655/000149315226035799/forms-1a.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-09-22",
+     "url": "https://www.sec.gov/Archives/edgar/data/1875655/000149315226043710/forms-1a.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-10-23",
+     "url": "https://www.sec.gov/Archives/edgar/data/1875655/000149315226048203/forms-1a.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-12-16",
+     "url": "https://www.sec.gov/Archives/edgar/data/1875655/000149315226056931/forms-1a.htm"
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=1875655"
+  },
   {
    "cik": 1973276,
    "name": "LIS Technologies Inc",
@@ -94,6 +185,77 @@
     }
    ],
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=1973276"
+  },
+  {
+   "cik": 2160422,
+   "name": "Kartoon Studios Acquisition Corp",
+   "tickers": [
+    "KACQ"
+   ],
+   "exchanges": [],
+   "sic": 6770,
+   "industry": "Blank Checks",
+   "sector": "Finance",
+   "kind": "spac",
+   "location": "CA",
+   "foreign": false,
+   "form": "S-1",
+   "stage": "effective",
+   "stalled": false,
+   "unpriced": false,
+   "first_filed": "2026-11-05",
+   "draft_date": "2026-10-16",
+   "amendments": 3,
+   "marketing": false,
+   "effective_date": "2026-12-15",
+   "listing_date": "2026-12-01",
+   "priced_date": null,
+   "withdrawn_date": null,
+   "last_activity": "2026-12-15",
+   "prior_attempts": 0,
+   "latest": {
+    "form": "S-1/A",
+    "date": "2026-12-07",
+    "url": "https://www.sec.gov/Archives/edgar/data/2160422/000110465926135046/tmb-20261207xs1a.htm"
+   },
+   "filings": [
+    {
+     "form": "S-1",
+     "date": "2026-11-05",
+     "url": "https://www.sec.gov/Archives/edgar/data/2160422/000110465926123104/tmb-20261105xs1.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-11-23",
+     "url": "https://www.sec.gov/Archives/edgar/data/2160422/000110465926131085/tmb-20261123xs1a.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-11-25",
+     "url": "https://www.sec.gov/Archives/edgar/data/2160422/000110465926132022/tm2627415-8_s1a.htm"
+    },
+    {
+     "form": "8-A12B",
+     "date": "2026-12-01",
+     "url": "https://www.sec.gov/Archives/edgar/data/2160422/000110465926133195/tm2627415d13_8a12b.htm"
+    },
+    {
+     "form": "CERT",
+     "date": "2026-12-01",
+     "url": "https://www.sec.gov/Archives/edgar/data/2160422/000087666126000976/KACQU120126.pdf"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-12-07",
+     "url": "https://www.sec.gov/Archives/edgar/data/2160422/000110465926135046/tmb-20261207xs1a.htm"
+    },
+    {
+     "form": "EFFECT",
+     "date": "2026-12-15",
+     "url": "https://www.sec.gov/Archives/edgar/data/2160422/999999999526003832/xslEFFECTX01/primary_doc.xml"
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2160422"
   },
   {
    "cik": 1490171,
@@ -2144,72 +2306,6 @@
     }
    ],
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2081284"
-  },
-  {
-   "cik": 2160422,
-   "name": "Kartoon Studios Acquisition Corp",
-   "tickers": [
-    "KACQ"
-   ],
-   "exchanges": [],
-   "sic": 6770,
-   "industry": "Blank Checks",
-   "sector": "Finance",
-   "kind": "spac",
-   "location": "CA",
-   "foreign": false,
-   "form": "S-1",
-   "stage": "amended",
-   "stalled": false,
-   "unpriced": false,
-   "first_filed": "2026-11-05",
-   "draft_date": "2026-10-16",
-   "amendments": 3,
-   "marketing": false,
-   "effective_date": null,
-   "listing_date": "2026-12-01",
-   "priced_date": null,
-   "withdrawn_date": null,
-   "last_activity": "2026-12-07",
-   "prior_attempts": 0,
-   "latest": {
-    "form": "S-1/A",
-    "date": "2026-12-07",
-    "url": "https://www.sec.gov/Archives/edgar/data/2160422/000110465926135046/tmb-20261207xs1a.htm"
-   },
-   "filings": [
-    {
-     "form": "S-1",
-     "date": "2026-11-05",
-     "url": "https://www.sec.gov/Archives/edgar/data/2160422/000110465926123104/tmb-20261105xs1.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2026-11-23",
-     "url": "https://www.sec.gov/Archives/edgar/data/2160422/000110465926131085/tmb-20261123xs1a.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2026-11-25",
-     "url": "https://www.sec.gov/Archives/edgar/data/2160422/000110465926132022/tm2627415-8_s1a.htm"
-    },
-    {
-     "form": "8-A12B",
-     "date": "2026-12-01",
-     "url": "https://www.sec.gov/Archives/edgar/data/2160422/000110465926133195/tm2627415d13_8a12b.htm"
-    },
-    {
-     "form": "CERT",
-     "date": "2026-12-01",
-     "url": "https://www.sec.gov/Archives/edgar/data/2160422/000087666126000976/KACQU120126.pdf"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2026-12-07",
-     "url": "https://www.sec.gov/Archives/edgar/data/2160422/000110465926135046/tmb-20261207xs1a.htm"
-    }
-   ],
-   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2160422"
   },
   {
    "cik": 1741489,
@@ -9497,92 +9593,6 @@
     }
    ],
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2029297"
-  },
-  {
-   "cik": 1875655,
-   "name": "AEI CapForce II Investment Corp",
-   "tickers": [
-    "AEIB"
-   ],
-   "exchanges": [],
-   "sic": 6770,
-   "industry": "Blank Checks",
-   "sector": "Finance",
-   "kind": "spac",
-   "location": "Malaysia",
-   "foreign": false,
-   "form": "S-1",
-   "stage": "amended",
-   "stalled": false,
-   "unpriced": false,
-   "first_filed": "2024-07-30",
-   "draft_date": null,
-   "amendments": 9,
-   "marketing": false,
-   "effective_date": null,
-   "listing_date": null,
-   "priced_date": null,
-   "withdrawn_date": null,
-   "last_activity": "2026-10-23",
-   "prior_attempts": 1,
-   "latest": {
-    "form": "S-1/A",
-    "date": "2026-10-23",
-    "url": "https://www.sec.gov/Archives/edgar/data/1875655/000149315226048203/forms-1a.htm"
-   },
-   "filings": [
-    {
-     "form": "S-1",
-     "date": "2024-07-30",
-     "url": "https://www.sec.gov/Archives/edgar/data/1875655/000149315224029587/forms-1.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2025-08-07",
-     "url": "https://www.sec.gov/Archives/edgar/data/1875655/000164117225022548/forms-1a.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2025-09-26",
-     "url": "https://www.sec.gov/Archives/edgar/data/1875655/000149315225015023/forms-1a.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2025-12-16",
-     "url": "https://www.sec.gov/Archives/edgar/data/1875655/000149315225027942/forms-1a.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2026-04-21",
-     "url": "https://www.sec.gov/Archives/edgar/data/1875655/000149315226018272/forms-1a.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2026-06-05",
-     "url": "https://www.sec.gov/Archives/edgar/data/1875655/000149315226027440/forms-1a.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2026-07-24",
-     "url": "https://www.sec.gov/Archives/edgar/data/1875655/000149315226034547/forms-1a.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2026-08-03",
-     "url": "https://www.sec.gov/Archives/edgar/data/1875655/000149315226035799/forms-1a.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2026-09-22",
-     "url": "https://www.sec.gov/Archives/edgar/data/1875655/000149315226043710/forms-1a.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2026-10-23",
-     "url": "https://www.sec.gov/Archives/edgar/data/1875655/000149315226048203/forms-1a.htm"
-    }
-   ],
-   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=1875655"
   },
   {
    "cik": 2159856,
