@@ -1,14 +1,100 @@
 {
  "source": "SEC EDGAR",
- "data_changed": "2026-12-15",
+ "data_changed": "2026-12-16",
  "counts": {
+  "effective": 167,
   "amended": 228,
   "filed": 130,
-  "effective": 167,
   "priced": 310,
   "withdrawn": 55
  },
  "ipos": [
+  {
+   "cik": 1973276,
+   "name": "LIS Technologies Inc",
+   "tickers": [
+    "LIS"
+   ],
+   "exchanges": [],
+   "sic": 2810,
+   "industry": "Industrial Inorganic Chemicals",
+   "sector": "Industrials",
+   "kind": "company",
+   "location": "NY",
+   "foreign": false,
+   "form": "S-1",
+   "stage": "effective",
+   "stalled": false,
+   "unpriced": false,
+   "first_filed": "2026-10-26",
+   "draft_date": "2026-07-20",
+   "amendments": 3,
+   "marketing": true,
+   "effective_date": "2026-12-11",
+   "listing_date": "2026-12-15",
+   "priced_date": null,
+   "withdrawn_date": null,
+   "last_activity": "2026-12-15",
+   "prior_attempts": 0,
+   "latest": {
+    "form": "S-1/A",
+    "date": "2026-11-20",
+    "url": "https://www.sec.gov/Archives/edgar/data/1973276/000149315226053406/forms-1a.htm"
+   },
+   "filings": [
+    {
+     "form": "S-1",
+     "date": "2026-10-26",
+     "url": "https://www.sec.gov/Archives/edgar/data/1973276/000149315226048438/ex107.htm"
+    },
+    {
+     "form": "FWP",
+     "date": "2026-10-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/1973276/000149315226049430/formfwp.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-11-05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1973276/000149315226050287/ex107.htm"
+    },
+    {
+     "form": "FWP",
+     "date": "2026-11-06",
+     "url": "https://www.sec.gov/Archives/edgar/data/1973276/000149315226050302/formfwp.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-11-18",
+     "url": "https://www.sec.gov/Archives/edgar/data/1973276/000149315226052907/forms-1a.htm"
+    },
+    {
+     "form": "FWP",
+     "date": "2026-11-18",
+     "url": "https://www.sec.gov/Archives/edgar/data/1973276/000149315226053019/formfwp.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-11-20",
+     "url": "https://www.sec.gov/Archives/edgar/data/1973276/000149315226053406/forms-1a.htm"
+    },
+    {
+     "form": "8-A12B",
+     "date": "2026-12-11",
+     "url": "https://www.sec.gov/Archives/edgar/data/1973276/000149315226056364/form8-a12b.htm"
+    },
+    {
+     "form": "EFFECT",
+     "date": "2026-12-11",
+     "url": "https://www.sec.gov/Archives/edgar/data/1973276/999999999526003802/xslEFFECTX01/primary_doc.xml"
+    },
+    {
+     "form": "CERT",
+     "date": "2026-12-15",
+     "url": "https://www.sec.gov/Archives/edgar/data/1973276/000135445726001197/LIS_8A_Cert_1973276.pdf"
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=1973276"
+  },
   {
    "cik": 1490171,
    "name": "Earlens Corp",
@@ -45,7 +131,7 @@
     {
      "form": "S-1",
      "date": "2026-11-24",
-     "url": "https://www.sec.gov/Archives/edgar/data/1490171/000119312526472933/na-20261124.htm"
+     "url": "https://www.sec.gov/Archives/edgar/data/1490171/000119312526472933/na-exfiling_fees.htm"
     },
     {
      "form": "S-1/A",
@@ -54,6 +140,113 @@
     }
    ],
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=1490171"
+  },
+  {
+   "cik": 1670747,
+   "name": "BirchBioMed Inc.",
+   "tickers": [
+    "BRBM"
+   ],
+   "exchanges": [],
+   "sic": 2834,
+   "industry": "Pharmaceutical Preparations",
+   "sector": "Biotech and pharma",
+   "kind": "company",
+   "location": "Ontario, Canada",
+   "foreign": false,
+   "form": "S-1",
+   "stage": "amended",
+   "stalled": false,
+   "unpriced": false,
+   "first_filed": "2026-08-12",
+   "draft_date": "2025-12-23",
+   "amendments": 3,
+   "marketing": false,
+   "effective_date": null,
+   "listing_date": null,
+   "priced_date": null,
+   "withdrawn_date": null,
+   "last_activity": "2026-12-15",
+   "prior_attempts": 0,
+   "latest": {
+    "form": "S-1/A",
+    "date": "2026-12-15",
+    "url": "https://www.sec.gov/Archives/edgar/data/1670747/000149315226056874/forms-1a.htm"
+   },
+   "filings": [
+    {
+     "form": "S-1",
+     "date": "2026-08-12",
+     "url": "https://www.sec.gov/Archives/edgar/data/1670747/000149315226037435/ex107.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-10-09",
+     "url": "https://www.sec.gov/Archives/edgar/data/1670747/000149315226046585/ex107.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-11-19",
+     "url": "https://www.sec.gov/Archives/edgar/data/1670747/000149315226053312/ex107.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-12-15",
+     "url": "https://www.sec.gov/Archives/edgar/data/1670747/000149315226056874/forms-1a.htm"
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=1670747"
+  },
+  {
+   "cik": 2162540,
+   "name": "American Barrick Gold Corp",
+   "tickers": [
+    "ABGC"
+   ],
+   "exchanges": [],
+   "sic": 1040,
+   "industry": "Gold and Silver Ores",
+   "sector": "Energy and utilities",
+   "kind": "company",
+   "location": "NV",
+   "foreign": false,
+   "form": "S-1",
+   "stage": "amended",
+   "stalled": false,
+   "unpriced": false,
+   "first_filed": "2026-11-10",
+   "draft_date": null,
+   "amendments": 2,
+   "marketing": false,
+   "effective_date": null,
+   "listing_date": null,
+   "priced_date": null,
+   "withdrawn_date": null,
+   "last_activity": "2026-12-15",
+   "prior_attempts": 0,
+   "latest": {
+    "form": "S-1/A",
+    "date": "2026-12-15",
+    "url": "https://www.sec.gov/Archives/edgar/data/2162540/000119312526497719/d338869ds1a.htm"
+   },
+   "filings": [
+    {
+     "form": "S-1",
+     "date": "2026-11-10",
+     "url": "https://www.sec.gov/Archives/edgar/data/2162540/000119312526455481/d338869dexfilingfees.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-12-11",
+     "url": "https://www.sec.gov/Archives/edgar/data/2162540/000119312526494442/d338869ds1a.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-12-15",
+     "url": "https://www.sec.gov/Archives/edgar/data/2162540/000119312526497719/d338869ds1a.htm"
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2162540"
   },
   {
    "cik": 1880995,
@@ -114,7 +307,7 @@
     {
      "form": "S-1/A",
      "date": "2026-06-26",
-     "url": "https://www.sec.gov/Archives/edgar/data/1880995/000121390026072480/ea0231844-03.htm"
+     "url": "https://www.sec.gov/Archives/edgar/data/1880995/000121390026072480/ea023184403ex-fee.htm"
     },
     {
      "form": "S-1/A",
@@ -645,87 +838,6 @@
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2140589"
   },
   {
-   "cik": 1973276,
-   "name": "LIS Technologies Inc",
-   "tickers": [
-    "LIS"
-   ],
-   "exchanges": [],
-   "sic": 2810,
-   "industry": "Industrial Inorganic Chemicals",
-   "sector": "Industrials",
-   "kind": "company",
-   "location": "NY",
-   "foreign": false,
-   "form": "S-1",
-   "stage": "effective",
-   "stalled": false,
-   "unpriced": false,
-   "first_filed": "2026-10-26",
-   "draft_date": "2026-07-20",
-   "amendments": 3,
-   "marketing": true,
-   "effective_date": "2026-12-11",
-   "listing_date": "2026-12-11",
-   "priced_date": null,
-   "withdrawn_date": null,
-   "last_activity": "2026-12-11",
-   "prior_attempts": 0,
-   "latest": {
-    "form": "S-1/A",
-    "date": "2026-11-20",
-    "url": "https://www.sec.gov/Archives/edgar/data/1973276/000149315226053406/forms-1a.htm"
-   },
-   "filings": [
-    {
-     "form": "S-1",
-     "date": "2026-10-26",
-     "url": "https://www.sec.gov/Archives/edgar/data/1973276/000149315226048438/ex107.htm"
-    },
-    {
-     "form": "FWP",
-     "date": "2026-10-30",
-     "url": "https://www.sec.gov/Archives/edgar/data/1973276/000149315226049430/formfwp.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2026-11-05",
-     "url": "https://www.sec.gov/Archives/edgar/data/1973276/000149315226050287/ex107.htm"
-    },
-    {
-     "form": "FWP",
-     "date": "2026-11-06",
-     "url": "https://www.sec.gov/Archives/edgar/data/1973276/000149315226050302/formfwp.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2026-11-18",
-     "url": "https://www.sec.gov/Archives/edgar/data/1973276/000149315226052907/forms-1a.htm"
-    },
-    {
-     "form": "FWP",
-     "date": "2026-11-18",
-     "url": "https://www.sec.gov/Archives/edgar/data/1973276/000149315226053019/formfwp.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2026-11-20",
-     "url": "https://www.sec.gov/Archives/edgar/data/1973276/000149315226053406/forms-1a.htm"
-    },
-    {
-     "form": "8-A12B",
-     "date": "2026-12-11",
-     "url": "https://www.sec.gov/Archives/edgar/data/1973276/000149315226056364/form8-a12b.htm"
-    },
-    {
-     "form": "EFFECT",
-     "date": "2026-12-11",
-     "url": "https://www.sec.gov/Archives/edgar/data/1973276/999999999526003802/xslEFFECTX01/primary_doc.xml"
-    }
-   ],
-   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=1973276"
-  },
-  {
    "cik": 2168935,
    "name": "KeySavings Bancorp, Inc.",
    "tickers": [],
@@ -956,52 +1068,6 @@
     }
    ],
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2158099"
-  },
-  {
-   "cik": 2162540,
-   "name": "American Barrick Gold Corp",
-   "tickers": [
-    "ABGC"
-   ],
-   "exchanges": [],
-   "sic": 1040,
-   "industry": "Gold and Silver Ores",
-   "sector": "Energy and utilities",
-   "kind": "company",
-   "location": "NV",
-   "foreign": false,
-   "form": "S-1",
-   "stage": "amended",
-   "stalled": false,
-   "unpriced": false,
-   "first_filed": "2026-11-10",
-   "draft_date": null,
-   "amendments": 1,
-   "marketing": false,
-   "effective_date": null,
-   "listing_date": null,
-   "priced_date": null,
-   "withdrawn_date": null,
-   "last_activity": "2026-12-11",
-   "prior_attempts": 0,
-   "latest": {
-    "form": "S-1/A",
-    "date": "2026-12-11",
-    "url": "https://www.sec.gov/Archives/edgar/data/2162540/000119312526494442/d338869ds1a.htm"
-   },
-   "filings": [
-    {
-     "form": "S-1",
-     "date": "2026-11-10",
-     "url": "https://www.sec.gov/Archives/edgar/data/2162540/000119312526455481/d338869dexfilingfees.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2026-12-11",
-     "url": "https://www.sec.gov/Archives/edgar/data/2162540/000119312526494442/d338869ds1a.htm"
-    }
-   ],
-   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2162540"
   },
   {
    "cik": 2078532,
@@ -3758,7 +3824,7 @@
    "latest": {
     "form": "S-1",
     "date": "2026-11-20",
-    "url": "https://www.sec.gov/Archives/edgar/data/1711754/000121390026122693/ea0312507-s1_inmune.htm"
+    "url": "https://www.sec.gov/Archives/edgar/data/1711754/000121390026122693/ea031250701ex-fee.htm"
    },
    "filings": [
     {
@@ -3814,7 +3880,7 @@
     {
      "form": "S-1",
      "date": "2026-11-20",
-     "url": "https://www.sec.gov/Archives/edgar/data/1711754/000121390026122693/ea0312507-s1_inmune.htm"
+     "url": "https://www.sec.gov/Archives/edgar/data/1711754/000121390026122693/ea031250701ex-fee.htm"
     },
     {
      "form": "EFFECT",
@@ -5507,55 +5573,6 @@
     }
    ],
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=1620704"
-  },
-  {
-   "cik": 1670747,
-   "name": "BirchBioMed Inc.",
-   "tickers": [],
-   "exchanges": [],
-   "sic": 2834,
-   "industry": "Pharmaceutical Preparations",
-   "sector": "Biotech and pharma",
-   "kind": "company",
-   "location": "Ontario, Canada",
-   "foreign": false,
-   "form": "S-1",
-   "stage": "amended",
-   "stalled": false,
-   "unpriced": false,
-   "first_filed": "2026-08-12",
-   "draft_date": "2025-12-23",
-   "amendments": 2,
-   "marketing": false,
-   "effective_date": null,
-   "listing_date": null,
-   "priced_date": null,
-   "withdrawn_date": null,
-   "last_activity": "2026-11-19",
-   "prior_attempts": 0,
-   "latest": {
-    "form": "S-1/A",
-    "date": "2026-11-19",
-    "url": "https://www.sec.gov/Archives/edgar/data/1670747/000149315226053312/forms-1a.htm"
-   },
-   "filings": [
-    {
-     "form": "S-1",
-     "date": "2026-08-12",
-     "url": "https://www.sec.gov/Archives/edgar/data/1670747/000149315226037435/forms-1.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2026-10-09",
-     "url": "https://www.sec.gov/Archives/edgar/data/1670747/000149315226046585/forms-1a.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2026-11-19",
-     "url": "https://www.sec.gov/Archives/edgar/data/1670747/000149315226053312/forms-1a.htm"
-    }
-   ],
-   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=1670747"
   },
   {
    "cik": 2130357,
@@ -24305,7 +24322,7 @@
     {
      "form": "F-1",
      "date": "2026-03-30",
-     "url": "https://www.sec.gov/Archives/edgar/data/1631487/000121390026036445/ea0283838-f1_collplant.htm"
+     "url": "https://www.sec.gov/Archives/edgar/data/1631487/000121390026036445/ea028383801ex-fee.htm"
     },
     {
      "form": "F-1/A",
@@ -25642,7 +25659,7 @@
     {
      "form": "S-1",
      "date": "2026-03-06",
-     "url": "https://www.sec.gov/Archives/edgar/data/2115119/000119312526096731/d28556ds1.htm"
+     "url": "https://www.sec.gov/Archives/edgar/data/2115119/000119312526096731/d28556dexfilingfees.htm"
     },
     {
      "form": "S-1/A",
@@ -34567,7 +34584,7 @@
     {
      "form": "S-1",
      "date": "2026-03-11",
-     "url": "https://www.sec.gov/Archives/edgar/data/2107170/000168316826001666/oxo_s1.htm"
+     "url": "https://www.sec.gov/Archives/edgar/data/2107170/000168316826001666/oxo_ex107.htm"
     },
     {
      "form": "S-1/A",
@@ -40172,12 +40189,12 @@
     {
      "form": "S-1",
      "date": "2025-12-12",
-     "url": "https://www.sec.gov/Archives/edgar/data/1139685/000121390025121285/ea0269214-s1_2020bio.htm"
+     "url": "https://www.sec.gov/Archives/edgar/data/1139685/000121390025121285/ea026921401ex-fee_2020bio.htm"
     },
     {
      "form": "S-1/A",
      "date": "2026-01-21",
-     "url": "https://www.sec.gov/Archives/edgar/data/1139685/000121390026006263/ea0273270-s1a1_biolabs.htm"
+     "url": "https://www.sec.gov/Archives/edgar/data/1139685/000121390026006263/ea027327001ex-fee_biolabs.htm"
     },
     {
      "form": "S-1/A",
@@ -40997,7 +41014,7 @@
    "latest": {
     "form": "S-1",
     "date": "2026-03-23",
-    "url": "https://www.sec.gov/Archives/edgar/data/1605331/000166357726000073/aera_s1.htm"
+    "url": "https://www.sec.gov/Archives/edgar/data/1605331/000166357726000073/ex107a.htm"
    },
    "filings": [
     {
@@ -41053,7 +41070,7 @@
     {
      "form": "S-1",
      "date": "2026-03-23",
-     "url": "https://www.sec.gov/Archives/edgar/data/1605331/000166357726000073/aera_s1.htm"
+     "url": "https://www.sec.gov/Archives/edgar/data/1605331/000166357726000073/ex107a.htm"
     },
     {
      "form": "EFFECT",
@@ -42177,7 +42194,7 @@
    "foreign": false,
    "form": "S-1",
    "stage": "amended",
-   "stalled": false,
+   "stalled": true,
    "unpriced": false,
    "first_filed": "2026-02-02",
    "draft_date": "2025-09-12",
@@ -42320,7 +42337,7 @@
    "foreign": false,
    "form": "S-1",
    "stage": "amended",
-   "stalled": false,
+   "stalled": true,
    "unpriced": false,
    "first_filed": "2026-02-19",
    "draft_date": "2025-09-12",
@@ -42369,7 +42386,7 @@
    "foreign": true,
    "form": "F-1",
    "stage": "amended",
-   "stalled": false,
+   "stalled": true,
    "unpriced": false,
    "first_filed": "2025-12-18",
    "draft_date": "2025-07-07",
@@ -43113,7 +43130,7 @@
    "latest": {
     "form": "S-1",
     "date": "2026-03-02",
-    "url": "https://www.sec.gov/Archives/edgar/data/1424864/000106299326001229/forms1.htm"
+    "url": "https://www.sec.gov/Archives/edgar/data/1424864/000106299326001229/exhibitfilingfees.htm"
    },
    "filings": [
     {
@@ -43169,7 +43186,7 @@
     {
      "form": "S-1",
      "date": "2026-03-02",
-     "url": "https://www.sec.gov/Archives/edgar/data/1424864/000106299326001229/forms1.htm"
+     "url": "https://www.sec.gov/Archives/edgar/data/1424864/000106299326001229/exhibitfilingfees.htm"
     },
     {
      "form": "EFFECT",
