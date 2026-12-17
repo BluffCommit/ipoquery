@@ -54090,6 +54090,16 @@
      "date": "2026-12-17",
      "form": "S-1/A",
      "url": "https://www.sec.gov/Archives/edgar/data/2140589/000121390026130236/ea0294724-06.htm"
+    },
+    {
+     "date": "2026-12-17",
+     "form": "8-A12B",
+     "url": "https://www.sec.gov/Archives/edgar/data/2140589/000121390026130449/ea0315901-8a12b_laris.htm"
+    },
+    {
+     "date": "2026-12-17",
+     "form": "CERT",
+     "url": "https://www.sec.gov/Archives/edgar/data/2140589/000135445726001212/8A_Cert_LARS_2140589.pdf"
     }
    ],
    "first_filed": "2026-07-02",
@@ -54103,7 +54113,7 @@
     "form": "S-1/A",
     "url": "https://www.sec.gov/Archives/edgar/data/2140589/000121390026130236/ea0294724-06.htm"
    },
-   "listing_date": null,
+   "listing_date": "2026-12-17",
    "location": "Cayman Islands",
    "marketing": false,
    "name": "Laris Growth Acquisition Corp.",
@@ -57247,7 +57257,7 @@
    "withdrawn_date": null
   },
   "2159516": {
-   "amendments": 0,
+   "amendments": 1,
    "cik": 2159516,
    "draft_date": null,
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2159516",
@@ -57258,18 +57268,23 @@
      "date": "2026-10-27",
      "form": "S-1",
      "url": "https://www.sec.gov/Archives/edgar/data/2159516/000118518526005028/aupens1101426.htm"
+    },
+    {
+     "date": "2026-12-17",
+     "form": "S-1/A",
+     "url": "https://www.sec.gov/Archives/edgar/data/2159516/000118518526006122/aupens1a1121626.htm"
     }
    ],
    "first_filed": "2026-10-27",
    "foreign": false,
    "form": "S-1",
-   "industry": "",
+   "industry": "Services-Management Consulting Services",
    "kind": "company",
-   "last_activity": "2026-10-27",
+   "last_activity": "2026-12-17",
    "latest": {
-    "date": "2026-10-27",
-    "form": "S-1",
-    "url": "https://www.sec.gov/Archives/edgar/data/2159516/000118518526005028/aupens1101426.htm"
+    "date": "2026-12-17",
+    "form": "S-1/A",
+    "url": "https://www.sec.gov/Archives/edgar/data/2159516/000118518526006122/aupens1a1121626.htm"
    },
    "listing_date": null,
    "location": "DE",
@@ -57277,9 +57292,9 @@
    "name": "Aupenheim Holdings Inc.",
    "priced_date": null,
    "prior_attempts": 0,
-   "sector": "Not yet classified",
-   "sic": 0,
-   "stage": "filed",
+   "sector": "Business services",
+   "sic": 8742,
+   "stage": "amended",
    "stalled": false,
    "tickers": [],
    "unpriced": false,
@@ -57504,6 +57519,11 @@
      "date": "2026-12-17",
      "form": "8-A12B",
      "url": "https://www.sec.gov/Archives/edgar/data/2160342/000110465926138126/tm2629554d13_8a12b.htm"
+    },
+    {
+     "date": "2026-12-17",
+     "form": "CERT",
+     "url": "https://www.sec.gov/Archives/edgar/data/2160342/000135445726001213/8A_Cert_FFM_2160342.pdf"
     }
    ],
    "first_filed": "2026-12-02",

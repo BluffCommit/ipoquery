@@ -2,9 +2,9 @@
  "source": "SEC EDGAR",
  "data_changed": "2026-12-17",
  "counts": {
-  "amended": 229,
+  "amended": 230,
   "priced": 312,
-  "filed": 128,
+  "filed": 127,
   "effective": 166,
   "withdrawn": 55
  },
@@ -77,7 +77,7 @@
    "amendments": 3,
    "marketing": false,
    "effective_date": null,
-   "listing_date": null,
+   "listing_date": "2026-12-17",
    "priced_date": null,
    "withdrawn_date": null,
    "last_activity": "2026-12-17",
@@ -107,6 +107,16 @@
      "form": "S-1/A",
      "date": "2026-12-17",
      "url": "https://www.sec.gov/Archives/edgar/data/2140589/000121390026130236/ea0294724-06.htm"
+    },
+    {
+     "form": "8-A12B",
+     "date": "2026-12-17",
+     "url": "https://www.sec.gov/Archives/edgar/data/2140589/000121390026130449/ea0315901-8a12b_laris.htm"
+    },
+    {
+     "form": "CERT",
+     "date": "2026-12-17",
+     "url": "https://www.sec.gov/Archives/edgar/data/2140589/000135445726001212/8A_Cert_LARS_2140589.pdf"
     }
    ],
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2140589"
@@ -251,9 +261,58 @@
      "form": "8-A12B",
      "date": "2026-12-17",
      "url": "https://www.sec.gov/Archives/edgar/data/2160342/000110465926138126/tm2629554d13_8a12b.htm"
+    },
+    {
+     "form": "CERT",
+     "date": "2026-12-17",
+     "url": "https://www.sec.gov/Archives/edgar/data/2160342/000135445726001213/8A_Cert_FFM_2160342.pdf"
     }
    ],
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2160342"
+  },
+  {
+   "cik": 2159516,
+   "name": "Aupenheim Holdings Inc.",
+   "tickers": [],
+   "exchanges": [],
+   "sic": 8742,
+   "industry": "Services-Management Consulting Services",
+   "sector": "Business services",
+   "kind": "company",
+   "location": "DE",
+   "foreign": false,
+   "form": "S-1",
+   "stage": "amended",
+   "stalled": false,
+   "unpriced": false,
+   "first_filed": "2026-10-27",
+   "draft_date": null,
+   "amendments": 1,
+   "marketing": false,
+   "effective_date": null,
+   "listing_date": null,
+   "priced_date": null,
+   "withdrawn_date": null,
+   "last_activity": "2026-12-17",
+   "prior_attempts": 0,
+   "latest": {
+    "form": "S-1/A",
+    "date": "2026-12-17",
+    "url": "https://www.sec.gov/Archives/edgar/data/2159516/000118518526006122/aupens1a1121626.htm"
+   },
+   "filings": [
+    {
+     "form": "S-1",
+     "date": "2026-10-27",
+     "url": "https://www.sec.gov/Archives/edgar/data/2159516/000118518526005028/aupens1101426.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-12-17",
+     "url": "https://www.sec.gov/Archives/edgar/data/2159516/000118518526006122/aupens1a1121626.htm"
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2159516"
   },
   {
    "cik": 2127714,
@@ -9200,45 +9259,6 @@
     }
    ],
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=1912165"
-  },
-  {
-   "cik": 2159516,
-   "name": "Aupenheim Holdings Inc.",
-   "tickers": [],
-   "exchanges": [],
-   "sic": 0,
-   "industry": "",
-   "sector": "Not yet classified",
-   "kind": "company",
-   "location": "DE",
-   "foreign": false,
-   "form": "S-1",
-   "stage": "filed",
-   "stalled": false,
-   "unpriced": false,
-   "first_filed": "2026-10-27",
-   "draft_date": null,
-   "amendments": 0,
-   "marketing": false,
-   "effective_date": null,
-   "listing_date": null,
-   "priced_date": null,
-   "withdrawn_date": null,
-   "last_activity": "2026-10-27",
-   "prior_attempts": 0,
-   "latest": {
-    "form": "S-1",
-    "date": "2026-10-27",
-    "url": "https://www.sec.gov/Archives/edgar/data/2159516/000118518526005028/aupens1101426.htm"
-   },
-   "filings": [
-    {
-     "form": "S-1",
-     "date": "2026-10-27",
-     "url": "https://www.sec.gov/Archives/edgar/data/2159516/000118518526005028/aupens1101426.htm"
-    }
-   ],
-   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2159516"
   },
   {
    "amendments": 4,
