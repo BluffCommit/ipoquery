@@ -44853,7 +44853,7 @@
     {
      "date": "2026-11-23",
      "form": "S-1",
-     "url": "https://www.sec.gov/Archives/edgar/data/2107904/000162828026075512/libexfilingfees.htm"
+     "url": "https://www.sec.gov/Archives/edgar/data/2107904/000162828026075512/libertystream-sx1.htm"
     },
     {
      "date": "2026-12-04",
@@ -44863,7 +44863,7 @@
     {
      "date": "2026-12-08",
      "form": "S-1/A",
-     "url": "https://www.sec.gov/Archives/edgar/data/2107904/000162828026077839/exfilingfeess1a2.htm"
+     "url": "https://www.sec.gov/Archives/edgar/data/2107904/000162828026077839/libertystream-sx1a2.htm"
     },
     {
      "date": "2026-12-09",
@@ -44880,7 +44880,7 @@
    "latest": {
     "date": "2026-12-08",
     "form": "S-1/A",
-    "url": "https://www.sec.gov/Archives/edgar/data/2107904/000162828026077839/exfilingfeess1a2.htm"
+    "url": "https://www.sec.gov/Archives/edgar/data/2107904/000162828026077839/libertystream-sx1a2.htm"
    },
    "listing_date": "2026-12-09",
    "location": "TX",
@@ -50331,7 +50331,7 @@
    "withdrawn_date": null
   },
   "2127714": {
-   "amendments": 0,
+   "amendments": 1,
    "cik": 2127714,
    "draft_date": "2026-09-25",
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2127714",
@@ -50342,6 +50342,11 @@
      "date": "2026-11-09",
      "form": "S-1",
      "url": "https://www.sec.gov/Archives/edgar/data/2127714/000121390026117086/ea0295468-03.htm"
+    },
+    {
+     "date": "2026-12-16",
+     "form": "S-1/A",
+     "url": "https://www.sec.gov/Archives/edgar/data/2127714/000121390026130190/ea0295468-04.htm"
     }
    ],
    "first_filed": "2026-11-09",
@@ -50349,11 +50354,11 @@
    "form": "S-1",
    "industry": "Blank Checks",
    "kind": "spac",
-   "last_activity": "2026-11-09",
+   "last_activity": "2026-12-16",
    "latest": {
-    "date": "2026-11-09",
-    "form": "S-1",
-    "url": "https://www.sec.gov/Archives/edgar/data/2127714/000121390026117086/ea0295468-03.htm"
+    "date": "2026-12-16",
+    "form": "S-1/A",
+    "url": "https://www.sec.gov/Archives/edgar/data/2127714/000121390026130190/ea0295468-04.htm"
    },
    "listing_date": null,
    "location": "NJ",
@@ -50363,7 +50368,7 @@
    "prior_attempts": 0,
    "sector": "Finance",
    "sic": 6770,
-   "stage": "filed",
+   "stage": "amended",
    "stalled": false,
    "tickers": [],
    "unpriced": false,
@@ -57548,6 +57553,11 @@
      "date": "2026-12-15",
      "form": "EFFECT",
      "url": "https://www.sec.gov/Archives/edgar/data/2160422/999999999526003832/xslEFFECTX01/primary_doc.xml"
+    },
+    {
+     "date": "2026-12-16",
+     "form": "424B4",
+     "url": "https://www.sec.gov/Archives/edgar/data/2160422/000110465926137940/tm2627415-22_424b3.htm"
     }
    ],
    "first_filed": "2026-11-05",
@@ -57555,21 +57565,21 @@
    "form": "S-1",
    "industry": "Blank Checks",
    "kind": "spac",
-   "last_activity": "2026-12-15",
+   "last_activity": "2026-12-16",
    "latest": {
-    "date": "2026-12-07",
-    "form": "S-1/A",
-    "url": "https://www.sec.gov/Archives/edgar/data/2160422/000110465926135046/tmb-20261207xs1a.htm"
+    "date": "2026-12-16",
+    "form": "424B4",
+    "url": "https://www.sec.gov/Archives/edgar/data/2160422/000110465926137940/tm2627415-22_424b3.htm"
    },
    "listing_date": "2026-12-01",
    "location": "CA",
    "marketing": false,
    "name": "Kartoon Studios Acquisition Corp",
-   "priced_date": null,
+   "priced_date": "2026-12-16",
    "prior_attempts": 0,
    "sector": "Finance",
    "sic": 6770,
-   "stage": "effective",
+   "stage": "priced",
    "stalled": false,
    "tickers": [
     "KACQ"
@@ -58123,7 +58133,7 @@
    "withdrawn_date": "2026-09-16"
   }
  },
- "index_day": "2026-12-16",
+ "index_day": "2026-12-17",
  "quarters_done": [
   "2025Q4",
   "2026Q1",

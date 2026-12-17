@@ -8604,6 +8604,26 @@
     "preferred"
    ],
    "preferred_starts": ""
+  },
+  {
+   "cik": 2107904,
+   "name": "LIBERTYSTREAM INFRASTRUCTURE PARTNERS INC.",
+   "cost_usd": {
+    "claude-sonnet-5-5": 0.0,
+    "claude-haiku-5-5": 0.0
+   },
+   "kept": [
+    "Revenue and results"
+   ],
+   "left_out": {
+    "What earlier rounds paid": "the readers found no prices for the company's preferred stock",
+    "When insiders can sell": "the two AI readers did not agree on the lock-up, or gave a number that is not in the filing"
+   },
+   "readers_differ": [],
+   "sections_not_found": [
+    "preferred"
+   ],
+   "preferred_starts": ""
   }
  ]
 }
