@@ -256,7 +256,7 @@
     {
      "form": "S-1",
      "date": "2026-10-26",
-     "url": "https://www.sec.gov/Archives/edgar/data/1973276/000149315226048438/ex107.htm"
+     "url": "https://www.sec.gov/Archives/edgar/data/1973276/000149315226048438/forms-1.htm"
     },
     {
      "form": "FWP",
@@ -266,7 +266,7 @@
     {
      "form": "S-1/A",
      "date": "2026-11-05",
-     "url": "https://www.sec.gov/Archives/edgar/data/1973276/000149315226050287/ex107.htm"
+     "url": "https://www.sec.gov/Archives/edgar/data/1973276/000149315226050287/forms-1a.htm"
     },
     {
      "form": "FWP",
@@ -587,7 +587,7 @@
     {
      "form": "F-1",
      "date": "2026-11-06",
-     "url": "https://www.sec.gov/Archives/edgar/data/2144445/000121390026116925/ea029704004ex-fee.htm"
+     "url": "https://www.sec.gov/Archives/edgar/data/2144445/000121390026116925/ea0297040-04.htm"
     },
     {
      "form": "F-1/A",
@@ -755,13 +755,13 @@
    "latest": {
     "form": "F-1",
     "date": "2026-10-06",
-    "url": "https://www.sec.gov/Archives/edgar/data/2131813/000114036126038802/ny20082989x1_ex107.htm"
+    "url": "https://www.sec.gov/Archives/edgar/data/2131813/000114036126038802/ny20082989x1_f1.htm"
    },
    "filings": [
     {
      "form": "F-1",
      "date": "2026-10-06",
-     "url": "https://www.sec.gov/Archives/edgar/data/2131813/000114036126038802/ny20082989x1_ex107.htm"
+     "url": "https://www.sec.gov/Archives/edgar/data/2131813/000114036126038802/ny20082989x1_f1.htm"
     },
     {
      "form": "EFFECT",
@@ -6142,17 +6142,17 @@
     {
      "form": "F-1",
      "date": "2026-10-09",
-     "url": "https://www.sec.gov/Archives/edgar/data/1907709/000114036126039234/ny20076472x6_ex107.htm"
+     "url": "https://www.sec.gov/Archives/edgar/data/1907709/000114036126039234/ny20076472x6_f1.htm"
     },
     {
      "form": "F-1/A",
      "date": "2026-11-06",
-     "url": "https://www.sec.gov/Archives/edgar/data/1907709/000114036126042406/ny20076472x13_ex107.htm"
+     "url": "https://www.sec.gov/Archives/edgar/data/1907709/000114036126042406/ny20076472x13_f1a.htm"
     },
     {
      "form": "F-1/A",
      "date": "2026-11-12",
-     "url": "https://www.sec.gov/Archives/edgar/data/1907709/000114036126043309/ny20076472x16_ex107.htm"
+     "url": "https://www.sec.gov/Archives/edgar/data/1907709/000114036126043309/ny20076472x16_f1a.htm"
     },
     {
      "form": "8-A12B",
@@ -11961,7 +11961,7 @@
     {
      "form": "S-1",
      "date": "2026-07-29",
-     "url": "https://www.sec.gov/Archives/edgar/data/1658678/000121390026082719/ea029945801ex-fee.htm"
+     "url": "https://www.sec.gov/Archives/edgar/data/1658678/000121390026082719/ea0299458-s1_biostem.htm"
     },
     {
      "form": "CERT",
@@ -25679,7 +25679,7 @@
     {
      "form": "S-1",
      "date": "2026-03-06",
-     "url": "https://www.sec.gov/Archives/edgar/data/2115119/000119312526096731/d28556dexfilingfees.htm"
+     "url": "https://www.sec.gov/Archives/edgar/data/2115119/000119312526096731/d28556ds1.htm"
     },
     {
      "form": "S-1/A",
@@ -56252,7 +56252,7 @@
     {
      "form": "S-1",
      "date": "2025-11-10",
-     "url": "https://www.sec.gov/Archives/edgar/data/2067627/000121390025108246/ea026357301ex-fee_terra.htm"
+     "url": "https://www.sec.gov/Archives/edgar/data/2067627/000121390025108246/ea0263573-s1_terra.htm"
     },
     {
      "form": "S-1/A",
