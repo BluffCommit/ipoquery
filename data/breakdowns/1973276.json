@@ -1,22 +1,19 @@
 {
  "cik": 1973276,
  "method": "auto",
- "loaded": "2026-11-18",
- "basis": "S-1 amendment filed Nov 18, 2026",
- "doc": "https://www.sec.gov/Archives/edgar/data/1973276/000149315226052907/forms-1a.htm",
- "doc_date": "2026-11-18",
+ "loaded": "2026-12-17",
+ "basis": "Final prospectus filed Dec 17, 2026",
+ "doc": "https://www.sec.gov/Archives/edgar/data/1973276/000149315226057152/form424b4.htm",
+ "doc_date": "2026-12-17",
  "offer": {
-  "low": 5.0,
-  "high": 7.0,
+  "price": 6.0,
   "holder_shares": 0,
-  "company_shares": 3100000
+  "company_shares": 3100000,
+  "low": 5.0,
+  "high": 7.0
  },
  "exchange": "Nasdaq",
  "checks": [
-  {
-   "item": "Price range",
-   "how": "the midpoint used elsewhere in the filing matches the range on the cover"
-  },
   {
    "item": "No existing holder is selling",
    "how": "the cover page and summary do not mention selling holders"
@@ -24,6 +21,10 @@
   {
    "item": "Shares sold by the company",
    "how": "stated on the cover and again in the offering summary"
+  },
+  {
+   "item": "Final price",
+   "how": "price times shares sold equals the total on the cover"
   },
   {
    "item": "Revenue and results",
@@ -47,6 +48,7 @@
    "by": "model"
   }
  ],
+ "range_set": "2026-12-17",
  "financials": {
   "unit": "USD millions",
   "measure": "operating",
@@ -84,15 +86,15 @@
   "by": "model"
  },
  "lockup": {
-  "summary": "Executive officers, directors and their affiliates cannot sell for 180 days after the date of the prospectus unless the lead underwriter, Titan, agrees. Other holders of 0.5% or more may sell 25% after 90 days, another 25% after 120 days, and the last 50% after 180 days.",
+  "summary": "Executives, directors and their affiliates cannot sell for 180 days after the offering becomes effective. Other holders of 0.5% or more can sell 25% after 90 days, another 25% after 120 days and the final 50% after 180 days.",
   "days": 180
  },
- "what": "It is developing uranium enrichment technology, including laser and separator systems, to supply fuel for nuclear power.",
+ "what": "It is developing laser-based technology to enrich uranium into low-enriched uranium for use as nuclear fuel.",
  "short": "LIS Technologies",
- "proceeds": "It expects net proceeds of about $16.4 million. It plans to spend them on research and development of its enrichment technology, site work at the LIST Island site, marketing and business development, and general company costs.",
+ "proceeds": "It plans to spend the money on research and development of its uranium enrichment technology, site work at its LIST Island site, and marketing. The rest is for working capital and general business costs.",
  "model": {
   "key": [
-   "https://www.sec.gov/Archives/edgar/data/1973276/000149315226052907/forms-1a.htm",
+   "https://www.sec.gov/Archives/edgar/data/1973276/000149315226057152/form424b4.htm",
    [
     3,
     1
@@ -102,6 +104,6 @@
    "claude-sonnet-5-5",
    "claude-haiku-5-5"
   ],
-  "read": "2026-11-18"
+  "read": "2026-12-17"
  }
 }

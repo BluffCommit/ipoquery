@@ -2,13 +2,259 @@
  "source": "SEC EDGAR",
  "data_changed": "2026-12-17",
  "counts": {
-  "amended": 228,
-  "priced": 311,
-  "effective": 167,
-  "filed": 129,
+  "amended": 229,
+  "priced": 312,
+  "filed": 128,
+  "effective": 166,
   "withdrawn": 55
  },
  "ipos": [
+  {
+   "cik": 2116517,
+   "name": "MNBS Acquisition Corp.",
+   "tickers": [
+    "MNBS"
+   ],
+   "exchanges": [],
+   "sic": 6770,
+   "industry": "Blank Checks",
+   "sector": "Finance",
+   "kind": "spac",
+   "location": "CA",
+   "foreign": false,
+   "form": "S-1",
+   "stage": "amended",
+   "stalled": false,
+   "unpriced": false,
+   "first_filed": "2026-09-29",
+   "draft_date": "2026-05-26",
+   "amendments": 1,
+   "marketing": false,
+   "effective_date": null,
+   "listing_date": null,
+   "priced_date": null,
+   "withdrawn_date": null,
+   "last_activity": "2026-12-17",
+   "prior_attempts": 0,
+   "latest": {
+    "form": "S-1/A",
+    "date": "2026-12-17",
+    "url": "https://www.sec.gov/Archives/edgar/data/2116517/000118518526006098/mnbsacqs1a1121126.htm"
+   },
+   "filings": [
+    {
+     "form": "S-1",
+     "date": "2026-09-29",
+     "url": "https://www.sec.gov/Archives/edgar/data/2116517/000118518526004380/mnbsacqs1092526.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-12-17",
+     "url": "https://www.sec.gov/Archives/edgar/data/2116517/000118518526006098/mnbsacqs1a1121126.htm"
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2116517"
+  },
+  {
+   "cik": 2140589,
+   "name": "Laris Growth Acquisition Corp.",
+   "tickers": [
+    "LARS"
+   ],
+   "exchanges": [],
+   "sic": 6770,
+   "industry": "Blank Checks",
+   "sector": "Finance",
+   "kind": "spac",
+   "location": "Cayman Islands",
+   "foreign": true,
+   "form": "S-1",
+   "stage": "amended",
+   "stalled": false,
+   "unpriced": false,
+   "first_filed": "2026-07-02",
+   "draft_date": null,
+   "amendments": 3,
+   "marketing": false,
+   "effective_date": null,
+   "listing_date": null,
+   "priced_date": null,
+   "withdrawn_date": null,
+   "last_activity": "2026-12-17",
+   "prior_attempts": 0,
+   "latest": {
+    "form": "S-1/A",
+    "date": "2026-12-17",
+    "url": "https://www.sec.gov/Archives/edgar/data/2140589/000121390026130236/ea0294724-06.htm"
+   },
+   "filings": [
+    {
+     "form": "S-1",
+     "date": "2026-07-02",
+     "url": "https://www.sec.gov/Archives/edgar/data/2140589/000121390026075107/ea0294724-01.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-09-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/2140589/000121390026105340/ea0294724-02.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-12-11",
+     "url": "https://www.sec.gov/Archives/edgar/data/2140589/000121390026128951/ea0294724-03.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-12-17",
+     "url": "https://www.sec.gov/Archives/edgar/data/2140589/000121390026130236/ea0294724-06.htm"
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2140589"
+  },
+  {
+   "cik": 1973276,
+   "name": "LIS Technologies Inc",
+   "tickers": [
+    "LIS"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": 2810,
+   "industry": "Industrial Inorganic Chemicals",
+   "sector": "Industrials",
+   "kind": "company",
+   "location": "NY",
+   "foreign": false,
+   "form": "S-1",
+   "stage": "priced",
+   "stalled": false,
+   "unpriced": false,
+   "first_filed": "2026-10-26",
+   "draft_date": "2026-07-20",
+   "amendments": 3,
+   "marketing": true,
+   "effective_date": "2026-12-11",
+   "listing_date": "2026-12-15",
+   "priced_date": "2026-12-17",
+   "withdrawn_date": null,
+   "last_activity": "2026-12-17",
+   "prior_attempts": 0,
+   "latest": {
+    "form": "424B4",
+    "date": "2026-12-17",
+    "url": "https://www.sec.gov/Archives/edgar/data/1973276/000149315226057152/form424b4.htm"
+   },
+   "filings": [
+    {
+     "form": "S-1",
+     "date": "2026-10-26",
+     "url": "https://www.sec.gov/Archives/edgar/data/1973276/000149315226048438/forms-1.htm"
+    },
+    {
+     "form": "FWP",
+     "date": "2026-10-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/1973276/000149315226049430/formfwp.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-11-05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1973276/000149315226050287/forms-1a.htm"
+    },
+    {
+     "form": "FWP",
+     "date": "2026-11-06",
+     "url": "https://www.sec.gov/Archives/edgar/data/1973276/000149315226050302/formfwp.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-11-18",
+     "url": "https://www.sec.gov/Archives/edgar/data/1973276/000149315226052907/forms-1a.htm"
+    },
+    {
+     "form": "FWP",
+     "date": "2026-11-18",
+     "url": "https://www.sec.gov/Archives/edgar/data/1973276/000149315226053019/formfwp.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-11-20",
+     "url": "https://www.sec.gov/Archives/edgar/data/1973276/000149315226053406/forms-1a.htm"
+    },
+    {
+     "form": "8-A12B",
+     "date": "2026-12-11",
+     "url": "https://www.sec.gov/Archives/edgar/data/1973276/000149315226056364/form8-a12b.htm"
+    },
+    {
+     "form": "EFFECT",
+     "date": "2026-12-11",
+     "url": "https://www.sec.gov/Archives/edgar/data/1973276/999999999526003802/xslEFFECTX01/primary_doc.xml"
+    },
+    {
+     "form": "CERT",
+     "date": "2026-12-15",
+     "url": "https://www.sec.gov/Archives/edgar/data/1973276/000135445726001197/LIS_8A_Cert_1973276.pdf"
+    },
+    {
+     "form": "424B4",
+     "date": "2026-12-17",
+     "url": "https://www.sec.gov/Archives/edgar/data/1973276/000149315226057152/form424b4.htm"
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=1973276"
+  },
+  {
+   "cik": 2160342,
+   "name": "Fairmount Biotech Opportunities Corp.",
+   "tickers": [
+    "FFM"
+   ],
+   "exchanges": [],
+   "sic": 6770,
+   "industry": "Blank Checks",
+   "sector": "Finance",
+   "kind": "spac",
+   "location": "PA",
+   "foreign": false,
+   "form": "S-1",
+   "stage": "amended",
+   "stalled": false,
+   "unpriced": false,
+   "first_filed": "2026-12-02",
+   "draft_date": "2026-11-16",
+   "amendments": 1,
+   "marketing": false,
+   "effective_date": null,
+   "listing_date": "2026-12-17",
+   "priced_date": null,
+   "withdrawn_date": null,
+   "last_activity": "2026-12-17",
+   "prior_attempts": 0,
+   "latest": {
+    "form": "S-1/A",
+    "date": "2026-12-14",
+    "url": "https://www.sec.gov/Archives/edgar/data/2160342/000110465926136906/tmb-20261204xs1a.htm"
+   },
+   "filings": [
+    {
+     "form": "S-1",
+     "date": "2026-12-02",
+     "url": "https://www.sec.gov/Archives/edgar/data/2160342/000110465926133855/tmb-20261201xs1.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-12-14",
+     "url": "https://www.sec.gov/Archives/edgar/data/2160342/000110465926136906/tmb-20261204xs1a.htm"
+    },
+    {
+     "form": "8-A12B",
+     "date": "2026-12-17",
+     "url": "https://www.sec.gov/Archives/edgar/data/2160342/000110465926138126/tm2629554d13_8a12b.htm"
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2160342"
+  },
   {
    "cik": 2127714,
    "name": "ZA Acquisition Corp. I",
@@ -219,92 +465,6 @@
     }
    ],
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=1875655"
-  },
-  {
-   "cik": 1973276,
-   "name": "LIS Technologies Inc",
-   "tickers": [
-    "LIS"
-   ],
-   "exchanges": [],
-   "sic": 2810,
-   "industry": "Industrial Inorganic Chemicals",
-   "sector": "Industrials",
-   "kind": "company",
-   "location": "NY",
-   "foreign": false,
-   "form": "S-1",
-   "stage": "effective",
-   "stalled": false,
-   "unpriced": false,
-   "first_filed": "2026-10-26",
-   "draft_date": "2026-07-20",
-   "amendments": 3,
-   "marketing": true,
-   "effective_date": "2026-12-11",
-   "listing_date": "2026-12-15",
-   "priced_date": null,
-   "withdrawn_date": null,
-   "last_activity": "2026-12-15",
-   "prior_attempts": 0,
-   "latest": {
-    "form": "S-1/A",
-    "date": "2026-11-20",
-    "url": "https://www.sec.gov/Archives/edgar/data/1973276/000149315226053406/forms-1a.htm"
-   },
-   "filings": [
-    {
-     "form": "S-1",
-     "date": "2026-10-26",
-     "url": "https://www.sec.gov/Archives/edgar/data/1973276/000149315226048438/forms-1.htm"
-    },
-    {
-     "form": "FWP",
-     "date": "2026-10-30",
-     "url": "https://www.sec.gov/Archives/edgar/data/1973276/000149315226049430/formfwp.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2026-11-05",
-     "url": "https://www.sec.gov/Archives/edgar/data/1973276/000149315226050287/forms-1a.htm"
-    },
-    {
-     "form": "FWP",
-     "date": "2026-11-06",
-     "url": "https://www.sec.gov/Archives/edgar/data/1973276/000149315226050302/formfwp.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2026-11-18",
-     "url": "https://www.sec.gov/Archives/edgar/data/1973276/000149315226052907/forms-1a.htm"
-    },
-    {
-     "form": "FWP",
-     "date": "2026-11-18",
-     "url": "https://www.sec.gov/Archives/edgar/data/1973276/000149315226053019/formfwp.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2026-11-20",
-     "url": "https://www.sec.gov/Archives/edgar/data/1973276/000149315226053406/forms-1a.htm"
-    },
-    {
-     "form": "8-A12B",
-     "date": "2026-12-11",
-     "url": "https://www.sec.gov/Archives/edgar/data/1973276/000149315226056364/form8-a12b.htm"
-    },
-    {
-     "form": "EFFECT",
-     "date": "2026-12-11",
-     "url": "https://www.sec.gov/Archives/edgar/data/1973276/999999999526003802/xslEFFECTX01/primary_doc.xml"
-    },
-    {
-     "form": "CERT",
-     "date": "2026-12-15",
-     "url": "https://www.sec.gov/Archives/edgar/data/1973276/000135445726001197/LIS_8A_Cert_1973276.pdf"
-    }
-   ],
-   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=1973276"
   },
   {
    "cik": 1490171,
@@ -637,52 +797,6 @@
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2152849"
   },
   {
-   "cik": 2160342,
-   "name": "Fairmount Biotech Opportunities Corp.",
-   "tickers": [
-    "FFM"
-   ],
-   "exchanges": [],
-   "sic": 6770,
-   "industry": "Blank Checks",
-   "sector": "Finance",
-   "kind": "spac",
-   "location": "PA",
-   "foreign": false,
-   "form": "S-1",
-   "stage": "amended",
-   "stalled": false,
-   "unpriced": false,
-   "first_filed": "2026-12-02",
-   "draft_date": "2026-11-16",
-   "amendments": 1,
-   "marketing": false,
-   "effective_date": null,
-   "listing_date": null,
-   "priced_date": null,
-   "withdrawn_date": null,
-   "last_activity": "2026-12-14",
-   "prior_attempts": 0,
-   "latest": {
-    "form": "S-1/A",
-    "date": "2026-12-14",
-    "url": "https://www.sec.gov/Archives/edgar/data/2160342/000110465926136906/tmb-20261204xs1a.htm"
-   },
-   "filings": [
-    {
-     "form": "S-1",
-     "date": "2026-12-02",
-     "url": "https://www.sec.gov/Archives/edgar/data/2160342/000110465926133855/tmb-20261201xs1.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2026-12-14",
-     "url": "https://www.sec.gov/Archives/edgar/data/2160342/000110465926136906/tmb-20261204xs1a.htm"
-    }
-   ],
-   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2160342"
-  },
-  {
    "cik": 2108275,
    "name": "Energia Acquisition Corp",
    "tickers": [],
@@ -996,57 +1110,6 @@
     }
    ],
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2049977"
-  },
-  {
-   "cik": 2140589,
-   "name": "Laris Growth Acquisition Corp.",
-   "tickers": [
-    "LARS"
-   ],
-   "exchanges": [],
-   "sic": 6770,
-   "industry": "Blank Checks",
-   "sector": "Finance",
-   "kind": "spac",
-   "location": "Cayman Islands",
-   "foreign": true,
-   "form": "S-1",
-   "stage": "amended",
-   "stalled": false,
-   "unpriced": false,
-   "first_filed": "2026-07-02",
-   "draft_date": null,
-   "amendments": 2,
-   "marketing": false,
-   "effective_date": null,
-   "listing_date": null,
-   "priced_date": null,
-   "withdrawn_date": null,
-   "last_activity": "2026-12-11",
-   "prior_attempts": 0,
-   "latest": {
-    "form": "S-1/A",
-    "date": "2026-12-11",
-    "url": "https://www.sec.gov/Archives/edgar/data/2140589/000121390026128951/ea0294724-03.htm"
-   },
-   "filings": [
-    {
-     "form": "S-1",
-     "date": "2026-07-02",
-     "url": "https://www.sec.gov/Archives/edgar/data/2140589/000121390026075107/ea0294724-01.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2026-09-30",
-     "url": "https://www.sec.gov/Archives/edgar/data/2140589/000121390026105340/ea0294724-02.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2026-12-11",
-     "url": "https://www.sec.gov/Archives/edgar/data/2140589/000121390026128951/ea0294724-03.htm"
-    }
-   ],
-   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2140589"
   },
   {
    "cik": 2168935,
@@ -13773,47 +13836,6 @@
     }
    ],
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2119287"
-  },
-  {
-   "cik": 2116517,
-   "name": "MNBS Acquisition Corp.",
-   "tickers": [
-    "MNBS"
-   ],
-   "exchanges": [],
-   "sic": 6770,
-   "industry": "Blank Checks",
-   "sector": "Finance",
-   "kind": "spac",
-   "location": "CA",
-   "foreign": false,
-   "form": "S-1",
-   "stage": "filed",
-   "stalled": false,
-   "unpriced": false,
-   "first_filed": "2026-09-29",
-   "draft_date": "2026-05-26",
-   "amendments": 0,
-   "marketing": false,
-   "effective_date": null,
-   "listing_date": null,
-   "priced_date": null,
-   "withdrawn_date": null,
-   "last_activity": "2026-09-29",
-   "prior_attempts": 0,
-   "latest": {
-    "form": "S-1",
-    "date": "2026-09-29",
-    "url": "https://www.sec.gov/Archives/edgar/data/2116517/000118518526004380/mnbsacqs1092526.htm"
-   },
-   "filings": [
-    {
-     "form": "S-1",
-     "date": "2026-09-29",
-     "url": "https://www.sec.gov/Archives/edgar/data/2116517/000118518526004380/mnbsacqs1092526.htm"
-    }
-   ],
-   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2116517"
   },
   {
    "amendments": 5,

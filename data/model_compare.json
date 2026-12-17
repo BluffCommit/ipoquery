@@ -7764,7 +7764,7 @@
    }
   }
  ],
- "spent_usd": 13.8093,
+ "spent_usd": 13.8656,
  "later": [
   {
    "cik": 2133022,
@@ -8624,6 +8624,29 @@
     "preferred"
    ],
    "preferred_starts": ""
+  },
+  {
+   "cik": 1973276,
+   "name": "LIS Technologies Inc",
+   "cost_usd": {
+    "claude-sonnet-5-5": 0.05319,
+    "claude-haiku-5-5": 0.00313
+   },
+   "kept": [
+    "Revenue and results",
+    "Lock-up length"
+   ],
+   "left_out": {
+    "What earlier rounds paid": "the readers found no prices for the company's preferred stock"
+   },
+   "readers_differ": [],
+   "sections_not_found": [
+    "offering",
+    "holders",
+    "future_sale",
+    "item15"
+   ],
+   "preferred_starts": "Rights. Holders of shares of common stock are entitled to ratably receive dividends when and if declared by the board of directors / out of funds legally availabl"
   }
  ]
 }
