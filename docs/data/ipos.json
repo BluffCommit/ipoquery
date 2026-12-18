@@ -10,6 +10,175 @@
  },
  "ipos": [
   {
+   "cik": 2036444,
+   "name": "Neo Aeronautics, Inc.",
+   "tickers": [
+    "NEOA"
+   ],
+   "exchanges": [],
+   "sic": 3812,
+   "industry": "Search, Detection, Navigation, Guidance, Aeronautical Sys",
+   "sector": "Industrials",
+   "kind": "company",
+   "location": "Singapore",
+   "foreign": true,
+   "form": "S-1",
+   "stage": "amended",
+   "stalled": false,
+   "unpriced": false,
+   "first_filed": "2025-12-19",
+   "draft_date": "2025-02-12",
+   "amendments": 3,
+   "marketing": false,
+   "effective_date": null,
+   "listing_date": null,
+   "priced_date": null,
+   "withdrawn_date": null,
+   "last_activity": "2026-12-18",
+   "prior_attempts": 0,
+   "latest": {
+    "form": "S-1/A",
+    "date": "2026-12-18",
+    "url": "https://www.sec.gov/Archives/edgar/data/2036444/000121390026130806/ea0315717-s1a3_neo.htm"
+   },
+   "filings": [
+    {
+     "form": "S-1",
+     "date": "2025-12-19",
+     "url": "https://www.sec.gov/Archives/edgar/data/2036444/000121390025123767/ea0266599-s1_neo.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-04-17",
+     "url": "https://www.sec.gov/Archives/edgar/data/2036444/000121390026044859/ea0276684-s1a1_neo.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-10-22",
+     "url": "https://www.sec.gov/Archives/edgar/data/2036444/000121390026111649/ea0309131-s1a2_neo.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-12-18",
+     "url": "https://www.sec.gov/Archives/edgar/data/2036444/000121390026130806/ea0315717-s1a3_neo.htm"
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2036444"
+  },
+  {
+   "cik": 2146369,
+   "name": "Londonla Inc.",
+   "tickers": [],
+   "exchanges": [],
+   "sic": 8200,
+   "industry": "Services-Educational Services",
+   "sector": "Consumer and retail",
+   "kind": "company",
+   "location": "WY",
+   "foreign": false,
+   "form": "S-1",
+   "stage": "amended",
+   "stalled": false,
+   "unpriced": false,
+   "first_filed": "2026-07-20",
+   "draft_date": null,
+   "amendments": 4,
+   "marketing": false,
+   "effective_date": null,
+   "listing_date": null,
+   "priced_date": null,
+   "withdrawn_date": null,
+   "last_activity": "2026-12-18",
+   "prior_attempts": 0,
+   "latest": {
+    "form": "S-1/A",
+    "date": "2026-12-18",
+    "url": "https://www.sec.gov/Archives/edgar/data/2146369/000147793226007620/londonla_s1a.htm"
+   },
+   "filings": [
+    {
+     "form": "S-1",
+     "date": "2026-07-20",
+     "url": "https://www.sec.gov/Archives/edgar/data/2146369/000209757026000028/londonla-20260714_s1.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-09-28",
+     "url": "https://www.sec.gov/Archives/edgar/data/2146369/000209757026000030/londonla-20260911_s1a1.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-10-26",
+     "url": "https://www.sec.gov/Archives/edgar/data/2146369/000147793226006459/londonla_s1a.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-12-02",
+     "url": "https://www.sec.gov/Archives/edgar/data/2146369/000147793226007372/londonla_s1a.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-12-18",
+     "url": "https://www.sec.gov/Archives/edgar/data/2146369/000147793226007620/londonla_s1a.htm"
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2146369"
+  },
+  {
+   "cik": 2095509,
+   "name": "Gold Stone Technical Inc.",
+   "tickers": [],
+   "exchanges": [],
+   "sic": 7370,
+   "industry": "Services-Computer Programming, Data Processing, Etc.",
+   "sector": "Software and internet",
+   "kind": "company",
+   "location": "China",
+   "foreign": true,
+   "form": "F-1",
+   "stage": "amended",
+   "stalled": false,
+   "unpriced": false,
+   "first_filed": "2026-06-26",
+   "draft_date": "2025-12-30",
+   "amendments": 3,
+   "marketing": false,
+   "effective_date": null,
+   "listing_date": null,
+   "priced_date": null,
+   "withdrawn_date": null,
+   "last_activity": "2026-12-18",
+   "prior_attempts": 0,
+   "latest": {
+    "form": "F-1/A",
+    "date": "2026-12-18",
+    "url": "https://www.sec.gov/Archives/edgar/data/2095509/000121390026130794/ea0268448-14.htm"
+   },
+   "filings": [
+    {
+     "form": "F-1",
+     "date": "2026-06-26",
+     "url": "https://www.sec.gov/Archives/edgar/data/2095509/000121390026072485/ea0268448-09.htm"
+    },
+    {
+     "form": "F-1/A",
+     "date": "2026-09-29",
+     "url": "https://www.sec.gov/Archives/edgar/data/2095509/000121390026104541/ea0268448-11.htm"
+    },
+    {
+     "form": "F-1/A",
+     "date": "2026-11-16",
+     "url": "https://www.sec.gov/Archives/edgar/data/2095509/000121390026120404/ea0268448-12.htm"
+    },
+    {
+     "form": "F-1/A",
+     "date": "2026-12-18",
+     "url": "https://www.sec.gov/Archives/edgar/data/2095509/000121390026130794/ea0268448-14.htm"
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2095509"
+  },
+  {
    "cik": 2116517,
    "name": "MNBS Acquisition Corp.",
    "tickers": [
@@ -3533,60 +3702,6 @@
    "withdrawn_date": "2026-12-02"
   },
   {
-   "cik": 2146369,
-   "name": "Londonla Inc.",
-   "tickers": [],
-   "exchanges": [],
-   "sic": 8200,
-   "industry": "Services-Educational Services",
-   "sector": "Consumer and retail",
-   "kind": "company",
-   "location": "WY",
-   "foreign": false,
-   "form": "S-1",
-   "stage": "amended",
-   "stalled": false,
-   "unpriced": false,
-   "first_filed": "2026-07-20",
-   "draft_date": null,
-   "amendments": 3,
-   "marketing": false,
-   "effective_date": null,
-   "listing_date": null,
-   "priced_date": null,
-   "withdrawn_date": null,
-   "last_activity": "2026-12-02",
-   "prior_attempts": 0,
-   "latest": {
-    "form": "S-1/A",
-    "date": "2026-12-02",
-    "url": "https://www.sec.gov/Archives/edgar/data/2146369/000147793226007372/londonla_s1a.htm"
-   },
-   "filings": [
-    {
-     "form": "S-1",
-     "date": "2026-07-20",
-     "url": "https://www.sec.gov/Archives/edgar/data/2146369/000209757026000028/londonla-20260714_s1.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2026-09-28",
-     "url": "https://www.sec.gov/Archives/edgar/data/2146369/000209757026000030/londonla-20260911_s1a1.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2026-10-26",
-     "url": "https://www.sec.gov/Archives/edgar/data/2146369/000147793226006459/londonla_s1a.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2026-12-02",
-     "url": "https://www.sec.gov/Archives/edgar/data/2146369/000147793226007372/londonla_s1a.htm"
-    }
-   ],
-   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2146369"
-  },
-  {
    "cik": 2142104,
    "name": "KAT Construction Services, Inc.",
    "tickers": [],
@@ -6522,55 +6637,6 @@
    ],
    "unpriced": false,
    "withdrawn_date": "2026-11-16"
-  },
-  {
-   "cik": 2095509,
-   "name": "Gold Stone Technical Inc.",
-   "tickers": [],
-   "exchanges": [],
-   "sic": 7370,
-   "industry": "Services-Computer Programming, Data Processing, Etc.",
-   "sector": "Software and internet",
-   "kind": "company",
-   "location": "China",
-   "foreign": true,
-   "form": "F-1",
-   "stage": "amended",
-   "stalled": false,
-   "unpriced": false,
-   "first_filed": "2026-06-26",
-   "draft_date": "2025-12-30",
-   "amendments": 2,
-   "marketing": false,
-   "effective_date": null,
-   "listing_date": null,
-   "priced_date": null,
-   "withdrawn_date": null,
-   "last_activity": "2026-11-16",
-   "prior_attempts": 0,
-   "latest": {
-    "form": "F-1/A",
-    "date": "2026-11-16",
-    "url": "https://www.sec.gov/Archives/edgar/data/2095509/000121390026120404/ea0268448-12.htm"
-   },
-   "filings": [
-    {
-     "form": "F-1",
-     "date": "2026-06-26",
-     "url": "https://www.sec.gov/Archives/edgar/data/2095509/000121390026072485/ea0268448-09.htm"
-    },
-    {
-     "form": "F-1/A",
-     "date": "2026-09-29",
-     "url": "https://www.sec.gov/Archives/edgar/data/2095509/000121390026104541/ea0268448-11.htm"
-    },
-    {
-     "form": "F-1/A",
-     "date": "2026-11-16",
-     "url": "https://www.sec.gov/Archives/edgar/data/2095509/000121390026120404/ea0268448-12.htm"
-    }
-   ],
-   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2095509"
   },
   {
    "amendments": 0,
@@ -9891,55 +9957,6 @@
     }
    ],
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2159857"
-  },
-  {
-   "cik": 2036444,
-   "name": "Neo Aeronautics, Inc.",
-   "tickers": [],
-   "exchanges": [],
-   "sic": 3812,
-   "industry": "Search, Detection, Navigation, Guidance, Aeronautical Sys",
-   "sector": "Industrials",
-   "kind": "company",
-   "location": "Singapore",
-   "foreign": true,
-   "form": "S-1",
-   "stage": "amended",
-   "stalled": false,
-   "unpriced": false,
-   "first_filed": "2025-12-19",
-   "draft_date": "2025-02-12",
-   "amendments": 2,
-   "marketing": false,
-   "effective_date": null,
-   "listing_date": null,
-   "priced_date": null,
-   "withdrawn_date": null,
-   "last_activity": "2026-10-22",
-   "prior_attempts": 0,
-   "latest": {
-    "form": "S-1/A",
-    "date": "2026-10-22",
-    "url": "https://www.sec.gov/Archives/edgar/data/2036444/000121390026111649/ea0309131-s1a2_neo.htm"
-   },
-   "filings": [
-    {
-     "form": "S-1",
-     "date": "2025-12-19",
-     "url": "https://www.sec.gov/Archives/edgar/data/2036444/000121390025123767/ea0266599-s1_neo.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2026-04-17",
-     "url": "https://www.sec.gov/Archives/edgar/data/2036444/000121390026044859/ea0276684-s1a1_neo.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2026-10-22",
-     "url": "https://www.sec.gov/Archives/edgar/data/2036444/000121390026111649/ea0309131-s1a2_neo.htm"
-    }
-   ],
-   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2036444"
   },
   {
    "cik": 2159815,

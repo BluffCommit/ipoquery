@@ -17452,7 +17452,7 @@
    "withdrawn_date": "2026-01-27"
   },
   "2036444": {
-   "amendments": 2,
+   "amendments": 3,
    "cik": 2036444,
    "draft_date": "2025-02-12",
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2036444",
@@ -17473,6 +17473,11 @@
      "date": "2026-10-22",
      "form": "S-1/A",
      "url": "https://www.sec.gov/Archives/edgar/data/2036444/000121390026111649/ea0309131-s1a2_neo.htm"
+    },
+    {
+     "date": "2026-12-18",
+     "form": "S-1/A",
+     "url": "https://www.sec.gov/Archives/edgar/data/2036444/000121390026130806/ea0315717-s1a3_neo.htm"
     }
    ],
    "first_filed": "2025-12-19",
@@ -17480,11 +17485,11 @@
    "form": "S-1",
    "industry": "Search, Detection, Navigation, Guidance, Aeronautical Sys",
    "kind": "company",
-   "last_activity": "2026-10-22",
+   "last_activity": "2026-12-18",
    "latest": {
-    "date": "2026-10-22",
+    "date": "2026-12-18",
     "form": "S-1/A",
-    "url": "https://www.sec.gov/Archives/edgar/data/2036444/000121390026111649/ea0309131-s1a2_neo.htm"
+    "url": "https://www.sec.gov/Archives/edgar/data/2036444/000121390026130806/ea0315717-s1a3_neo.htm"
    },
    "listing_date": null,
    "location": "Singapore",
@@ -17496,7 +17501,9 @@
    "sic": 3812,
    "stage": "amended",
    "stalled": false,
-   "tickers": [],
+   "tickers": [
+    "NEOA"
+   ],
    "unpriced": false,
    "withdrawn_date": null
   },
@@ -38680,7 +38687,7 @@
    "withdrawn_date": null
   },
   "2095509": {
-   "amendments": 2,
+   "amendments": 3,
    "cik": 2095509,
    "draft_date": "2025-12-30",
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2095509",
@@ -38701,6 +38708,11 @@
      "date": "2026-11-16",
      "form": "F-1/A",
      "url": "https://www.sec.gov/Archives/edgar/data/2095509/000121390026120404/ea0268448-12.htm"
+    },
+    {
+     "date": "2026-12-18",
+     "form": "F-1/A",
+     "url": "https://www.sec.gov/Archives/edgar/data/2095509/000121390026130794/ea0268448-14.htm"
     }
    ],
    "first_filed": "2026-06-26",
@@ -38708,11 +38720,11 @@
    "form": "F-1",
    "industry": "Services-Computer Programming, Data Processing, Etc.",
    "kind": "company",
-   "last_activity": "2026-11-16",
+   "last_activity": "2026-12-18",
    "latest": {
-    "date": "2026-11-16",
+    "date": "2026-12-18",
     "form": "F-1/A",
-    "url": "https://www.sec.gov/Archives/edgar/data/2095509/000121390026120404/ea0268448-12.htm"
+    "url": "https://www.sec.gov/Archives/edgar/data/2095509/000121390026130794/ea0268448-14.htm"
    },
    "listing_date": null,
    "location": "China",
@@ -55533,7 +55545,7 @@
    "withdrawn_date": null
   },
   "2146369": {
-   "amendments": 3,
+   "amendments": 4,
    "cik": 2146369,
    "draft_date": null,
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2146369",
@@ -55559,6 +55571,11 @@
      "date": "2026-12-02",
      "form": "S-1/A",
      "url": "https://www.sec.gov/Archives/edgar/data/2146369/000147793226007372/londonla_s1a.htm"
+    },
+    {
+     "date": "2026-12-18",
+     "form": "S-1/A",
+     "url": "https://www.sec.gov/Archives/edgar/data/2146369/000147793226007620/londonla_s1a.htm"
     }
    ],
    "first_filed": "2026-07-20",
@@ -55566,11 +55583,11 @@
    "form": "S-1",
    "industry": "Services-Educational Services",
    "kind": "company",
-   "last_activity": "2026-12-02",
+   "last_activity": "2026-12-18",
    "latest": {
-    "date": "2026-12-02",
+    "date": "2026-12-18",
     "form": "S-1/A",
-    "url": "https://www.sec.gov/Archives/edgar/data/2146369/000147793226007372/londonla_s1a.htm"
+    "url": "https://www.sec.gov/Archives/edgar/data/2146369/000147793226007620/londonla_s1a.htm"
    },
    "listing_date": null,
    "location": "WY",

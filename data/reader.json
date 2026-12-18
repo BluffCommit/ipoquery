@@ -1629,9 +1629,9 @@
   },
   "2095509": {
    "form": "F-1/A",
-   "date": "2026-11-16",
-   "url": "https://www.sec.gov/Archives/edgar/data/2095509/000121390026120404/ea0268448-12.htm",
-   "read": "2026-11-18",
+   "date": "2026-12-18",
+   "url": "https://www.sec.gov/Archives/edgar/data/2095509/000121390026130794/ea0268448-14.htm",
+   "read": "2026-12-18",
    "result": "not confirmed",
    "notes": [
     "no price range in this filing yet"
@@ -1941,9 +1941,9 @@
   },
   "2146369": {
    "form": "S-1/A",
-   "date": "2026-12-02",
-   "url": "https://www.sec.gov/Archives/edgar/data/2146369/000147793226007372/londonla_s1a.htm",
-   "read": "2026-12-03",
+   "date": "2026-12-18",
+   "url": "https://www.sec.gov/Archives/edgar/data/2146369/000147793226007620/londonla_s1a.htm",
+   "read": "2026-12-18",
    "result": "not confirmed",
    "notes": [
     "no price range in this filing yet"
@@ -1991,9 +1991,9 @@
   },
   "2036444": {
    "form": "S-1/A",
-   "date": "2026-10-22",
-   "url": "https://www.sec.gov/Archives/edgar/data/2036444/000121390026111649/ea0309131-s1a2_neo.htm",
-   "read": "2026-11-18",
+   "date": "2026-12-18",
+   "url": "https://www.sec.gov/Archives/edgar/data/2036444/000121390026130806/ea0315717-s1a3_neo.htm",
+   "read": "2026-12-18",
    "result": "not confirmed",
    "notes": [
     "the number of shares sold by existing holders is not stated the same way twice",
