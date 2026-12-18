@@ -2251,7 +2251,7 @@
     {
      "date": "2026-09-01",
      "form": "S-1",
-     "url": "https://www.sec.gov/Archives/edgar/data/1602409/000149315226041059/ex107.htm"
+     "url": "https://www.sec.gov/Archives/edgar/data/1602409/000149315226041059/forms-1.htm"
     },
     {
      "date": "2026-10-09",
@@ -12168,7 +12168,7 @@
     {
      "date": "2026-04-09",
      "form": "S-1",
-     "url": "https://www.sec.gov/Archives/edgar/data/1970743/000121390026041669/ea028553401ex-fee.htm"
+     "url": "https://www.sec.gov/Archives/edgar/data/1970743/000121390026041669/ea0285534-s1_rmx.htm"
     },
     {
      "date": "2026-04-20",
@@ -12190,7 +12190,7 @@
    "latest": {
     "date": "2026-04-09",
     "form": "S-1",
-    "url": "https://www.sec.gov/Archives/edgar/data/1970743/000121390026041669/ea028553401ex-fee.htm"
+    "url": "https://www.sec.gov/Archives/edgar/data/1970743/000121390026041669/ea0285534-s1_rmx.htm"
    },
    "listing_date": null,
    "location": "TX",
@@ -16431,16 +16431,11 @@
    "cik": 2032341,
    "draft_date": null,
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2032341",
-   "effective_date": "2026-10-16",
+   "effective_date": "2026-12-17",
    "exchanges": [
     "Nasdaq"
    ],
    "filings": [
-    {
-     "date": "2026-01-29",
-     "form": "S-1",
-     "url": "https://www.sec.gov/Archives/edgar/data/2032341/000121390026009190/ea027404001ex-fee_trailblaze.htm"
-    },
     {
      "date": "2026-03-23",
      "form": "S-1/A",
@@ -16495,6 +16490,11 @@
      "date": "2026-12-09",
      "form": "S-1",
      "url": "https://www.sec.gov/Archives/edgar/data/2032341/000121390026128080/ea0314006-s1_cyabra.htm"
+    },
+    {
+     "date": "2026-12-17",
+     "form": "EFFECT",
+     "url": "https://www.sec.gov/Archives/edgar/data/2032341/999999999526003864/xslEFFECTX01/primary_doc.xml"
     }
    ],
    "first_filed": "2026-01-29",
@@ -16502,7 +16502,7 @@
    "form": "S-1",
    "industry": "Services-Prepackaged Software",
    "kind": "company",
-   "last_activity": "2026-12-09",
+   "last_activity": "2026-12-17",
    "latest": {
     "date": "2026-12-09",
     "form": "S-1",
@@ -16521,7 +16521,7 @@
    "tickers": [
     "CYAB"
    ],
-   "unpriced": true,
+   "unpriced": false,
    "withdrawn_date": null
   },
   "2033264": {
@@ -30806,12 +30806,12 @@
     {
      "date": "2025-09-12",
      "form": "S-1",
-     "url": "https://www.sec.gov/Archives/edgar/data/2084261/000110465925089498/tm2525410d1_ex-filingfees.htm"
+     "url": "https://www.sec.gov/Archives/edgar/data/2084261/000110465925089498/tm2525410d1_s1.htm"
     },
     {
      "date": "2025-12-16",
      "form": "S-1/A",
-     "url": "https://www.sec.gov/Archives/edgar/data/2084261/000110465925121571/tm2525410d2_exfilingfee.htm"
+     "url": "https://www.sec.gov/Archives/edgar/data/2084261/000110465925121571/tm2525410d2_s1a.htm"
     },
     {
      "date": "2026-01-09",
@@ -30828,7 +30828,7 @@
    "latest": {
     "date": "2025-12-16",
     "form": "S-1/A",
-    "url": "https://www.sec.gov/Archives/edgar/data/2084261/000110465925121571/tm2525410d2_exfilingfee.htm"
+    "url": "https://www.sec.gov/Archives/edgar/data/2084261/000110465925121571/tm2525410d2_s1a.htm"
    },
    "listing_date": null,
    "location": "NJ",
@@ -39659,7 +39659,7 @@
     {
      "date": "2026-12-10",
      "form": "F-1",
-     "url": "https://www.sec.gov/Archives/edgar/data/2097702/000121390026128123/ea030976204ex-fee.htm"
+     "url": "https://www.sec.gov/Archives/edgar/data/2097702/000121390026128123/ea0309762-04.htm"
     }
    ],
    "first_filed": "2026-12-10",
@@ -39671,7 +39671,7 @@
    "latest": {
     "date": "2026-12-10",
     "form": "F-1",
-    "url": "https://www.sec.gov/Archives/edgar/data/2097702/000121390026128123/ea030976204ex-fee.htm"
+    "url": "https://www.sec.gov/Archives/edgar/data/2097702/000121390026128123/ea0309762-04.htm"
    },
    "listing_date": null,
    "location": "Singapore",
@@ -54107,7 +54107,7 @@
    "cik": 2140589,
    "draft_date": null,
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2140589",
-   "effective_date": null,
+   "effective_date": "2026-12-17",
    "exchanges": [],
    "filings": [
     {
@@ -54139,6 +54139,11 @@
      "date": "2026-12-17",
      "form": "CERT",
      "url": "https://www.sec.gov/Archives/edgar/data/2140589/000135445726001212/8A_Cert_LARS_2140589.pdf"
+    },
+    {
+     "date": "2026-12-17",
+     "form": "EFFECT",
+     "url": "https://www.sec.gov/Archives/edgar/data/2140589/999999999526003853/xslEFFECTX01/primary_doc.xml"
     }
    ],
    "first_filed": "2026-07-02",
@@ -54160,7 +54165,7 @@
    "prior_attempts": 0,
    "sector": "Finance",
    "sic": 6770,
-   "stage": "amended",
+   "stage": "effective",
    "stalled": false,
    "tickers": [
     "LARS"
@@ -57541,7 +57546,7 @@
    "cik": 2160342,
    "draft_date": "2026-11-16",
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2160342",
-   "effective_date": null,
+   "effective_date": "2026-12-17",
    "exchanges": [],
    "filings": [
     {
@@ -57563,6 +57568,11 @@
      "date": "2026-12-17",
      "form": "CERT",
      "url": "https://www.sec.gov/Archives/edgar/data/2160342/000135445726001213/8A_Cert_FFM_2160342.pdf"
+    },
+    {
+     "date": "2026-12-17",
+     "form": "EFFECT",
+     "url": "https://www.sec.gov/Archives/edgar/data/2160342/999999999526003858/xslEFFECTX01/primary_doc.xml"
     }
    ],
    "first_filed": "2026-12-02",
@@ -57584,7 +57594,7 @@
    "prior_attempts": 0,
    "sector": "Finance",
    "sic": 6770,
-   "stage": "amended",
+   "stage": "effective",
    "stalled": false,
    "tickers": [
     "FFM"
