@@ -1,10 +1,10 @@
 {
  "source": "SEC EDGAR",
- "data_changed": "2026-12-17",
+ "data_changed": "2026-12-18",
  "counts": {
   "amended": 230,
   "priced": 312,
-  "filed": 127,
+  "filed": 129,
   "effective": 166,
   "withdrawn": 55
  },
@@ -271,6 +271,45 @@
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2160342"
   },
   {
+   "cik": 1569744,
+   "name": "ConsumerDirect, Inc",
+   "tickers": [],
+   "exchanges": [],
+   "sic": 7374,
+   "industry": "Services-Computer Processing & Data Preparation",
+   "sector": "Software and internet",
+   "kind": "company",
+   "location": "CA",
+   "foreign": false,
+   "form": "S-1",
+   "stage": "filed",
+   "stalled": false,
+   "unpriced": false,
+   "first_filed": "2026-12-17",
+   "draft_date": "2026-04-10",
+   "amendments": 0,
+   "marketing": false,
+   "effective_date": null,
+   "listing_date": null,
+   "priced_date": null,
+   "withdrawn_date": null,
+   "last_activity": "2026-12-17",
+   "prior_attempts": 0,
+   "latest": {
+    "form": "S-1",
+    "date": "2026-12-17",
+    "url": "https://www.sec.gov/Archives/edgar/data/1569744/000149315226057132/forms-1.htm"
+   },
+   "filings": [
+    {
+     "form": "S-1",
+     "date": "2026-12-17",
+     "url": "https://www.sec.gov/Archives/edgar/data/1569744/000149315226057132/forms-1.htm"
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=1569744"
+  },
+  {
    "cik": 2159516,
    "name": "Aupenheim Holdings Inc.",
    "tickers": [],
@@ -357,6 +396,45 @@
     }
    ],
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2127714"
+  },
+  {
+   "cik": 2163655,
+   "name": "Rainier Acquisition Corp II",
+   "tickers": [],
+   "exchanges": [],
+   "sic": 0,
+   "industry": "",
+   "sector": "Not yet classified",
+   "kind": "spac",
+   "location": "NY",
+   "foreign": false,
+   "form": "S-1",
+   "stage": "filed",
+   "stalled": false,
+   "unpriced": false,
+   "first_filed": "2026-12-16",
+   "draft_date": null,
+   "amendments": 0,
+   "marketing": false,
+   "effective_date": null,
+   "listing_date": null,
+   "priced_date": null,
+   "withdrawn_date": null,
+   "last_activity": "2026-12-16",
+   "prior_attempts": 0,
+   "latest": {
+    "form": "S-1",
+    "date": "2026-12-16",
+    "url": "https://www.sec.gov/Archives/edgar/data/2163655/000110465926137717/rnab-20261216xs1.htm"
+   },
+   "filings": [
+    {
+     "form": "S-1",
+     "date": "2026-12-16",
+     "url": "https://www.sec.gov/Archives/edgar/data/2163655/000110465926137717/rnab-20261216xs1.htm"
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2163655"
   },
   {
    "cik": 2160422,
@@ -11395,7 +11473,7 @@
     "BFLR"
    ],
    "exchanges": [
-    "Nasdaq"
+    "OTC"
    ],
    "sic": 7372,
    "industry": "Services-Prepackaged Software",

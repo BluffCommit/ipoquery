@@ -1936,6 +1936,45 @@
    "unpriced": true,
    "withdrawn_date": null
   },
+  "1569744": {
+   "amendments": 0,
+   "cik": 1569744,
+   "draft_date": "2026-04-10",
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=1569744",
+   "effective_date": null,
+   "exchanges": [],
+   "filings": [
+    {
+     "date": "2026-12-17",
+     "form": "S-1",
+     "url": "https://www.sec.gov/Archives/edgar/data/1569744/000149315226057132/forms-1.htm"
+    }
+   ],
+   "first_filed": "2026-12-17",
+   "foreign": false,
+   "form": "S-1",
+   "industry": "Services-Computer Processing & Data Preparation",
+   "kind": "company",
+   "last_activity": "2026-12-17",
+   "latest": {
+    "date": "2026-12-17",
+    "form": "S-1",
+    "url": "https://www.sec.gov/Archives/edgar/data/1569744/000149315226057132/forms-1.htm"
+   },
+   "listing_date": null,
+   "location": "CA",
+   "marketing": false,
+   "name": "ConsumerDirect, Inc",
+   "priced_date": null,
+   "prior_attempts": 0,
+   "sector": "Software and internet",
+   "sic": 7374,
+   "stage": "filed",
+   "stalled": false,
+   "tickers": [],
+   "unpriced": false,
+   "withdrawn_date": null
+  },
   "1588014": {
    "amendments": 10,
    "cik": 1588014,
@@ -2196,7 +2235,7 @@
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=1602409",
    "effective_date": "2026-10-14",
    "exchanges": [
-    "Nasdaq"
+    "OTC"
    ],
    "filings": [
     {
@@ -57802,6 +57841,45 @@
    "unpriced": false,
    "withdrawn_date": null
   },
+  "2163655": {
+   "amendments": 0,
+   "cik": 2163655,
+   "draft_date": null,
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2163655",
+   "effective_date": null,
+   "exchanges": [],
+   "filings": [
+    {
+     "date": "2026-12-16",
+     "form": "S-1",
+     "url": "https://www.sec.gov/Archives/edgar/data/2163655/000110465926137717/rnab-20261216xs1.htm"
+    }
+   ],
+   "first_filed": "2026-12-16",
+   "foreign": false,
+   "form": "S-1",
+   "industry": "",
+   "kind": "spac",
+   "last_activity": "2026-12-16",
+   "latest": {
+    "date": "2026-12-16",
+    "form": "S-1",
+    "url": "https://www.sec.gov/Archives/edgar/data/2163655/000110465926137717/rnab-20261216xs1.htm"
+   },
+   "listing_date": null,
+   "location": "NY",
+   "marketing": false,
+   "name": "Rainier Acquisition Corp II",
+   "priced_date": null,
+   "prior_attempts": 0,
+   "sector": "Not yet classified",
+   "sic": 0,
+   "stage": "filed",
+   "stalled": false,
+   "tickers": [],
+   "unpriced": false,
+   "withdrawn_date": null
+  },
   "2166322": {
    "amendments": 0,
    "cik": 2166322,
@@ -58175,7 +58253,7 @@
    "withdrawn_date": "2026-09-16"
   }
  },
- "index_day": "2026-12-17",
+ "index_day": "2026-12-18",
  "quarters_done": [
   "2025Q4",
   "2026Q1",
@@ -58265,6 +58343,10 @@
   },
   "1095981": {
    "name": "CERENOME, INC.",
+   "reason": "already_public"
+  },
+  "1096296": {
+   "name": "MINERALRITE Corp",
    "reason": "already_public"
   },
   "109657": {
@@ -59251,6 +59333,10 @@
    "name": "1606 CORP.",
    "reason": "outside_window"
   },
+  "1877971": {
+   "name": "POMDOCTOR Ltd",
+   "reason": "outside_window"
+  },
   "1879001": {
    "name": "Verses AI Inc.",
    "reason": "already_public"
@@ -59481,6 +59567,10 @@
   },
   "1944712": {
    "name": "Baiya International Group Inc.",
+   "reason": "outside_window"
+  },
+  "1946563": {
+   "name": "60 DEGREES PHARMACEUTICALS, INC.",
    "reason": "outside_window"
   },
   "1946703": {
