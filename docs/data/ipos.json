@@ -1,11 +1,11 @@
 {
  "source": "SEC EDGAR",
- "data_changed": "2026-12-18",
+ "data_changed": "2026-12-19",
  "counts": {
-  "amended": 228,
+  "amended": 231,
   "effective": 168,
   "priced": 312,
-  "filed": 129,
+  "filed": 126,
   "withdrawn": 55
  },
  "ipos": [
@@ -64,6 +64,50 @@
     }
    ],
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2036444"
+  },
+  {
+   "cik": 2134106,
+   "name": "Meey Global Corp",
+   "tickers": [],
+   "exchanges": [],
+   "sic": 7374,
+   "industry": "Services-Computer Processing & Data Preparation",
+   "sector": "Software and internet",
+   "kind": "company",
+   "location": "Viet Nam",
+   "foreign": true,
+   "form": "F-1",
+   "stage": "amended",
+   "stalled": false,
+   "unpriced": false,
+   "first_filed": "2026-09-11",
+   "draft_date": "2026-05-27",
+   "amendments": 1,
+   "marketing": false,
+   "effective_date": null,
+   "listing_date": null,
+   "priced_date": null,
+   "withdrawn_date": null,
+   "last_activity": "2026-12-18",
+   "prior_attempts": 0,
+   "latest": {
+    "form": "F-1/A",
+    "date": "2026-12-18",
+    "url": "https://www.sec.gov/Archives/edgar/data/2134106/000121390026131001/ea0291005-04.htm"
+   },
+   "filings": [
+    {
+     "form": "F-1",
+     "date": "2026-09-11",
+     "url": "https://www.sec.gov/Archives/edgar/data/2134106/000121390026099370/ea0291005-02.htm"
+    },
+    {
+     "form": "F-1/A",
+     "date": "2026-12-18",
+     "url": "https://www.sec.gov/Archives/edgar/data/2134106/000121390026131001/ea0291005-04.htm"
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2134106"
   },
   {
    "cik": 2146369,
@@ -177,6 +221,155 @@
     }
    ],
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2095509"
+  },
+  {
+   "cik": 2088223,
+   "name": "ELT Design Holdings Ltd",
+   "tickers": [],
+   "exchanges": [],
+   "sic": 7311,
+   "industry": "Services-Advertising Agencies",
+   "sector": "Business services",
+   "kind": "company",
+   "location": "Hong Kong",
+   "foreign": true,
+   "form": "S-1",
+   "stage": "amended",
+   "stalled": false,
+   "unpriced": false,
+   "first_filed": "2026-11-13",
+   "draft_date": null,
+   "amendments": 1,
+   "marketing": false,
+   "effective_date": null,
+   "listing_date": null,
+   "priced_date": null,
+   "withdrawn_date": null,
+   "last_activity": "2026-12-18",
+   "prior_attempts": 0,
+   "latest": {
+    "form": "S-1/A",
+    "date": "2026-12-18",
+    "url": "https://www.sec.gov/Archives/edgar/data/2088223/000208822326000006/elt_s1a1.htm"
+   },
+   "filings": [
+    {
+     "form": "S-1",
+     "date": "2026-11-13",
+     "url": "https://www.sec.gov/Archives/edgar/data/2088223/000208822326000004/elt_s1.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-12-18",
+     "url": "https://www.sec.gov/Archives/edgar/data/2088223/000208822326000006/elt_s1a1.htm"
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2088223"
+  },
+  {
+   "cik": 2131613,
+   "name": "CoVolt Power, Inc.",
+   "tickers": [],
+   "exchanges": [],
+   "sic": 1700,
+   "industry": "Construction - Special Trade Contractors",
+   "sector": "Industrials",
+   "kind": "company",
+   "location": "TX",
+   "foreign": false,
+   "form": "S-1",
+   "stage": "amended",
+   "stalled": false,
+   "unpriced": false,
+   "first_filed": "2026-08-21",
+   "draft_date": "2026-05-08",
+   "amendments": 1,
+   "marketing": false,
+   "effective_date": null,
+   "listing_date": null,
+   "priced_date": null,
+   "withdrawn_date": null,
+   "last_activity": "2026-12-18",
+   "prior_attempts": 0,
+   "latest": {
+    "form": "S-1/A",
+    "date": "2026-12-18",
+    "url": "https://www.sec.gov/Archives/edgar/data/2131613/000119312526503441/d79426ds1a.htm"
+   },
+   "filings": [
+    {
+     "form": "S-1",
+     "date": "2026-08-21",
+     "url": "https://www.sec.gov/Archives/edgar/data/2131613/000119312526361190/d25482ds1.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-12-18",
+     "url": "https://www.sec.gov/Archives/edgar/data/2131613/000119312526503441/d79426ds1a.htm"
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2131613"
+  },
+  {
+   "cik": 2045931,
+   "name": "Aimei Health Technology II Co., Ltd.",
+   "tickers": [
+    "AHJK"
+   ],
+   "exchanges": [],
+   "sic": 6770,
+   "industry": "Blank Checks",
+   "sector": "Finance",
+   "kind": "spac",
+   "location": "China",
+   "foreign": false,
+   "form": "S-1",
+   "stage": "amended",
+   "stalled": false,
+   "unpriced": false,
+   "first_filed": "2024-12-23",
+   "draft_date": null,
+   "amendments": 4,
+   "marketing": false,
+   "effective_date": null,
+   "listing_date": null,
+   "priced_date": null,
+   "withdrawn_date": null,
+   "last_activity": "2026-12-18",
+   "prior_attempts": 0,
+   "latest": {
+    "form": "S-1/A",
+    "date": "2026-12-18",
+    "url": "https://www.sec.gov/Archives/edgar/data/2045931/000192998026000653/afjku_s1a.htm"
+   },
+   "filings": [
+    {
+     "form": "S-1",
+     "date": "2024-12-23",
+     "url": "https://www.sec.gov/Archives/edgar/data/2045931/000192998024000665/afjku_s1.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2025-11-06",
+     "url": "https://www.sec.gov/Archives/edgar/data/2045931/000192998025000700/afjku_s1a.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-10-26",
+     "url": "https://www.sec.gov/Archives/edgar/data/2045931/000192998026000558/afjku_s1a.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-12-01",
+     "url": "https://www.sec.gov/Archives/edgar/data/2045931/000192998026000613/afjku_s1a.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-12-18",
+     "url": "https://www.sec.gov/Archives/edgar/data/2045931/000192998026000653/afjku_s1a.htm"
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2045931"
   },
   {
    "cik": 2116517,
@@ -3946,62 +4139,6 @@
    "withdrawn_date": "2026-12-01"
   },
   {
-   "cik": 2045931,
-   "name": "Aimei Health Technology II Co., Ltd.",
-   "tickers": [
-    "AHJK"
-   ],
-   "exchanges": [],
-   "sic": 6770,
-   "industry": "Blank Checks",
-   "sector": "Finance",
-   "kind": "spac",
-   "location": "China",
-   "foreign": false,
-   "form": "S-1",
-   "stage": "amended",
-   "stalled": false,
-   "unpriced": false,
-   "first_filed": "2024-12-23",
-   "draft_date": null,
-   "amendments": 3,
-   "marketing": false,
-   "effective_date": null,
-   "listing_date": null,
-   "priced_date": null,
-   "withdrawn_date": null,
-   "last_activity": "2026-12-01",
-   "prior_attempts": 0,
-   "latest": {
-    "form": "S-1/A",
-    "date": "2026-12-01",
-    "url": "https://www.sec.gov/Archives/edgar/data/2045931/000192998026000613/afjku_s1a.htm"
-   },
-   "filings": [
-    {
-     "form": "S-1",
-     "date": "2024-12-23",
-     "url": "https://www.sec.gov/Archives/edgar/data/2045931/000192998024000665/afjku_s1.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2025-11-06",
-     "url": "https://www.sec.gov/Archives/edgar/data/2045931/000192998025000700/afjku_s1a.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2026-10-26",
-     "url": "https://www.sec.gov/Archives/edgar/data/2045931/000192998026000558/afjku_s1a.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2026-12-01",
-     "url": "https://www.sec.gov/Archives/edgar/data/2045931/000192998026000613/afjku_s1a.htm"
-    }
-   ],
-   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2045931"
-  },
-  {
    "cik": 2046370,
    "name": "Uptrend Holdings Ltd",
    "tickers": [],
@@ -6771,45 +6908,6 @@
     }
    ],
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2125056"
-  },
-  {
-   "cik": 2088223,
-   "name": "ELT Design Holdings Ltd",
-   "tickers": [],
-   "exchanges": [],
-   "sic": 0,
-   "industry": "",
-   "sector": "Not yet classified",
-   "kind": "company",
-   "location": "Hong Kong",
-   "foreign": true,
-   "form": "S-1",
-   "stage": "filed",
-   "stalled": false,
-   "unpriced": false,
-   "first_filed": "2026-11-13",
-   "draft_date": null,
-   "amendments": 0,
-   "marketing": false,
-   "effective_date": null,
-   "listing_date": null,
-   "priced_date": null,
-   "withdrawn_date": null,
-   "last_activity": "2026-11-13",
-   "prior_attempts": 0,
-   "latest": {
-    "form": "S-1",
-    "date": "2026-11-13",
-    "url": "https://www.sec.gov/Archives/edgar/data/2088223/000208822326000004/elt_s1.htm"
-   },
-   "filings": [
-    {
-     "form": "S-1",
-     "date": "2026-11-13",
-     "url": "https://www.sec.gov/Archives/edgar/data/2088223/000208822326000004/elt_s1.htm"
-    }
-   ],
-   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2088223"
   },
   {
    "cik": 2108686,
@@ -16931,45 +17029,6 @@
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2125355"
   },
   {
-   "cik": 2134106,
-   "name": "Meey Global Corp",
-   "tickers": [],
-   "exchanges": [],
-   "sic": 6500,
-   "industry": "Real Estate",
-   "sector": "Real estate",
-   "kind": "company",
-   "location": "Viet Nam",
-   "foreign": true,
-   "form": "F-1",
-   "stage": "filed",
-   "stalled": false,
-   "unpriced": false,
-   "first_filed": "2026-09-11",
-   "draft_date": "2026-05-27",
-   "amendments": 0,
-   "marketing": false,
-   "effective_date": null,
-   "listing_date": null,
-   "priced_date": null,
-   "withdrawn_date": null,
-   "last_activity": "2026-09-11",
-   "prior_attempts": 0,
-   "latest": {
-    "form": "F-1",
-    "date": "2026-09-11",
-    "url": "https://www.sec.gov/Archives/edgar/data/2134106/000121390026099370/ea0291005-02.htm"
-   },
-   "filings": [
-    {
-     "form": "F-1",
-     "date": "2026-09-11",
-     "url": "https://www.sec.gov/Archives/edgar/data/2134106/000121390026099370/ea0291005-02.htm"
-    }
-   ],
-   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2134106"
-  },
-  {
    "cik": 2105318,
    "name": "Gold Mountain Acquisition Corp.",
    "tickers": [
@@ -19138,47 +19197,6 @@
     }
    ],
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2095476"
-  },
-  {
-   "cik": 2131613,
-   "name": "CoVolt Power, Inc.",
-   "tickers": [
-    "KVLT"
-   ],
-   "exchanges": [],
-   "sic": 4931,
-   "industry": "Electric & Other Services Combined",
-   "sector": "Energy and utilities",
-   "kind": "company",
-   "location": "TX",
-   "foreign": false,
-   "form": "S-1",
-   "stage": "filed",
-   "stalled": false,
-   "unpriced": false,
-   "first_filed": "2026-08-21",
-   "draft_date": "2026-05-08",
-   "amendments": 0,
-   "marketing": false,
-   "effective_date": null,
-   "listing_date": null,
-   "priced_date": null,
-   "withdrawn_date": null,
-   "last_activity": "2026-08-21",
-   "prior_attempts": 0,
-   "latest": {
-    "form": "S-1",
-    "date": "2026-08-21",
-    "url": "https://www.sec.gov/Archives/edgar/data/2131613/000119312526361190/d25482ds1.htm"
-   },
-   "filings": [
-    {
-     "form": "S-1",
-     "date": "2026-08-21",
-     "url": "https://www.sec.gov/Archives/edgar/data/2131613/000119312526361190/d25482ds1.htm"
-    }
-   ],
-   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2131613"
   },
   {
    "cik": 2109817,
@@ -42268,7 +42286,7 @@
    "foreign": true,
    "form": "F-1",
    "stage": "filed",
-   "stalled": false,
+   "stalled": true,
    "unpriced": false,
    "first_filed": "2026-03-23",
    "draft_date": null,
@@ -42307,7 +42325,7 @@
    "foreign": false,
    "form": "S-1",
    "stage": "amended",
-   "stalled": false,
+   "stalled": true,
    "unpriced": false,
    "first_filed": "2025-12-31",
    "draft_date": "2025-08-15",

@@ -18559,7 +18559,7 @@
    "withdrawn_date": null
   },
   "2045931": {
-   "amendments": 3,
+   "amendments": 4,
    "cik": 2045931,
    "draft_date": null,
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2045931",
@@ -18585,6 +18585,11 @@
      "date": "2026-12-01",
      "form": "S-1/A",
      "url": "https://www.sec.gov/Archives/edgar/data/2045931/000192998026000613/afjku_s1a.htm"
+    },
+    {
+     "date": "2026-12-18",
+     "form": "S-1/A",
+     "url": "https://www.sec.gov/Archives/edgar/data/2045931/000192998026000653/afjku_s1a.htm"
     }
    ],
    "first_filed": "2024-12-23",
@@ -18592,11 +18597,11 @@
    "form": "S-1",
    "industry": "Blank Checks",
    "kind": "spac",
-   "last_activity": "2026-12-01",
+   "last_activity": "2026-12-18",
    "latest": {
-    "date": "2026-12-01",
+    "date": "2026-12-18",
     "form": "S-1/A",
-    "url": "https://www.sec.gov/Archives/edgar/data/2045931/000192998026000613/afjku_s1a.htm"
+    "url": "https://www.sec.gov/Archives/edgar/data/2045931/000192998026000653/afjku_s1a.htm"
    },
    "listing_date": null,
    "location": "China",
@@ -27845,7 +27850,7 @@
    "sector": "Industrials",
    "sic": 1540,
    "stage": "amended",
-   "stalled": false,
+   "stalled": true,
    "tickers": [],
    "unpriced": false,
    "withdrawn_date": null
@@ -34018,7 +34023,7 @@
    "withdrawn_date": null
   },
   "2088223": {
-   "amendments": 0,
+   "amendments": 1,
    "cik": 2088223,
    "draft_date": null,
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2088223",
@@ -34029,18 +34034,23 @@
      "date": "2026-11-13",
      "form": "S-1",
      "url": "https://www.sec.gov/Archives/edgar/data/2088223/000208822326000004/elt_s1.htm"
+    },
+    {
+     "date": "2026-12-18",
+     "form": "S-1/A",
+     "url": "https://www.sec.gov/Archives/edgar/data/2088223/000208822326000006/elt_s1a1.htm"
     }
    ],
    "first_filed": "2026-11-13",
    "foreign": true,
    "form": "S-1",
-   "industry": "",
+   "industry": "Services-Advertising Agencies",
    "kind": "company",
-   "last_activity": "2026-11-13",
+   "last_activity": "2026-12-18",
    "latest": {
-    "date": "2026-11-13",
-    "form": "S-1",
-    "url": "https://www.sec.gov/Archives/edgar/data/2088223/000208822326000004/elt_s1.htm"
+    "date": "2026-12-18",
+    "form": "S-1/A",
+    "url": "https://www.sec.gov/Archives/edgar/data/2088223/000208822326000006/elt_s1a1.htm"
    },
    "listing_date": null,
    "location": "Hong Kong",
@@ -34048,9 +34058,9 @@
    "name": "ELT Design Holdings Ltd",
    "priced_date": null,
    "prior_attempts": 0,
-   "sector": "Not yet classified",
-   "sic": 0,
-   "stage": "filed",
+   "sector": "Business services",
+   "sic": 7311,
+   "stage": "amended",
    "stalled": false,
    "tickers": [],
    "unpriced": false,
@@ -49149,7 +49159,7 @@
    "sector": "Finance",
    "sic": 6770,
    "stage": "filed",
-   "stalled": false,
+   "stalled": true,
    "tickers": [],
    "unpriced": false,
    "withdrawn_date": null
@@ -51695,7 +51705,7 @@
    "withdrawn_date": null
   },
   "2131613": {
-   "amendments": 0,
+   "amendments": 1,
    "cik": 2131613,
    "draft_date": "2026-05-08",
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2131613",
@@ -51706,18 +51716,23 @@
      "date": "2026-08-21",
      "form": "S-1",
      "url": "https://www.sec.gov/Archives/edgar/data/2131613/000119312526361190/d25482ds1.htm"
+    },
+    {
+     "date": "2026-12-18",
+     "form": "S-1/A",
+     "url": "https://www.sec.gov/Archives/edgar/data/2131613/000119312526503441/d79426ds1a.htm"
     }
    ],
    "first_filed": "2026-08-21",
    "foreign": false,
    "form": "S-1",
-   "industry": "Electric & Other Services Combined",
+   "industry": "Construction - Special Trade Contractors",
    "kind": "company",
-   "last_activity": "2026-08-21",
+   "last_activity": "2026-12-18",
    "latest": {
-    "date": "2026-08-21",
-    "form": "S-1",
-    "url": "https://www.sec.gov/Archives/edgar/data/2131613/000119312526361190/d25482ds1.htm"
+    "date": "2026-12-18",
+    "form": "S-1/A",
+    "url": "https://www.sec.gov/Archives/edgar/data/2131613/000119312526503441/d79426ds1a.htm"
    },
    "listing_date": null,
    "location": "TX",
@@ -51725,13 +51740,11 @@
    "name": "CoVolt Power, Inc.",
    "priced_date": null,
    "prior_attempts": 0,
-   "sector": "Energy and utilities",
-   "sic": 4931,
-   "stage": "filed",
+   "sector": "Industrials",
+   "sic": 1700,
+   "stage": "amended",
    "stalled": false,
-   "tickers": [
-    "KVLT"
-   ],
+   "tickers": [],
    "unpriced": false,
    "withdrawn_date": null
   },
@@ -52598,7 +52611,7 @@
    "withdrawn_date": null
   },
   "2134106": {
-   "amendments": 0,
+   "amendments": 1,
    "cik": 2134106,
    "draft_date": "2026-05-27",
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2134106",
@@ -52609,18 +52622,23 @@
      "date": "2026-09-11",
      "form": "F-1",
      "url": "https://www.sec.gov/Archives/edgar/data/2134106/000121390026099370/ea0291005-02.htm"
+    },
+    {
+     "date": "2026-12-18",
+     "form": "F-1/A",
+     "url": "https://www.sec.gov/Archives/edgar/data/2134106/000121390026131001/ea0291005-04.htm"
     }
    ],
    "first_filed": "2026-09-11",
    "foreign": true,
    "form": "F-1",
-   "industry": "Real Estate",
+   "industry": "Services-Computer Processing & Data Preparation",
    "kind": "company",
-   "last_activity": "2026-09-11",
+   "last_activity": "2026-12-18",
    "latest": {
-    "date": "2026-09-11",
-    "form": "F-1",
-    "url": "https://www.sec.gov/Archives/edgar/data/2134106/000121390026099370/ea0291005-02.htm"
+    "date": "2026-12-18",
+    "form": "F-1/A",
+    "url": "https://www.sec.gov/Archives/edgar/data/2134106/000121390026131001/ea0291005-04.htm"
    },
    "listing_date": null,
    "location": "Viet Nam",
@@ -52628,9 +52646,9 @@
    "name": "Meey Global Corp",
    "priced_date": null,
    "prior_attempts": 0,
-   "sector": "Real estate",
-   "sic": 6500,
-   "stage": "filed",
+   "sector": "Software and internet",
+   "sic": 7374,
+   "stage": "amended",
    "stalled": false,
    "tickers": [],
    "unpriced": false,
@@ -58280,7 +58298,7 @@
    "withdrawn_date": "2026-09-16"
   }
  },
- "index_day": "2026-12-18",
+ "index_day": "2026-12-19",
  "quarters_done": [
   "2025Q4",
   "2026Q1",
