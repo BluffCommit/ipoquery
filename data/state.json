@@ -8732,6 +8732,45 @@
    "unpriced": true,
    "withdrawn_date": null
   },
+  "1871923": {
+   "amendments": 0,
+   "cik": 1871923,
+   "draft_date": "2026-07-24",
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=1871923",
+   "effective_date": null,
+   "exchanges": [],
+   "filings": [
+    {
+     "date": "2026-12-18",
+     "form": "F-1",
+     "url": "https://www.sec.gov/Archives/edgar/data/1871923/000119312526502935/d116395df1.htm"
+    }
+   ],
+   "first_filed": "2026-12-18",
+   "foreign": true,
+   "form": "F-1",
+   "industry": "Pharmaceutical Preparations",
+   "kind": "company",
+   "last_activity": "2026-12-18",
+   "latest": {
+    "date": "2026-12-18",
+    "form": "F-1",
+    "url": "https://www.sec.gov/Archives/edgar/data/1871923/000119312526502935/d116395df1.htm"
+   },
+   "listing_date": null,
+   "location": "United Kingdom",
+   "marketing": false,
+   "name": "Artios Pharma Ltd",
+   "priced_date": null,
+   "prior_attempts": 0,
+   "sector": "Biotech and pharma",
+   "sic": 2834,
+   "stage": "filed",
+   "stalled": false,
+   "tickers": [],
+   "unpriced": false,
+   "withdrawn_date": null
+  },
   "1875655": {
    "amendments": 10,
    "cik": 1875655,
@@ -48435,6 +48474,45 @@
    "unpriced": false,
    "withdrawn_date": null
   },
+  "2116411": {
+   "amendments": 0,
+   "cik": 2116411,
+   "draft_date": "2026-03-10",
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2116411",
+   "effective_date": null,
+   "exchanges": [],
+   "filings": [
+    {
+     "date": "2026-12-18",
+     "form": "S-1",
+     "url": "https://www.sec.gov/Archives/edgar/data/2116411/000182912626013617/neksai_s1.htm"
+    }
+   ],
+   "first_filed": "2026-12-18",
+   "foreign": true,
+   "form": "S-1",
+   "industry": "Services-Prepackaged Software",
+   "kind": "company",
+   "last_activity": "2026-12-18",
+   "latest": {
+    "date": "2026-12-18",
+    "form": "S-1",
+    "url": "https://www.sec.gov/Archives/edgar/data/2116411/000182912626013617/neksai_s1.htm"
+   },
+   "listing_date": null,
+   "location": "Japan",
+   "marketing": false,
+   "name": "Neksai Inc.",
+   "priced_date": null,
+   "prior_attempts": 0,
+   "sector": "Software and internet",
+   "sic": 7372,
+   "stage": "filed",
+   "stalled": false,
+   "tickers": [],
+   "unpriced": false,
+   "withdrawn_date": null
+  },
   "2116517": {
    "amendments": 1,
    "cik": 2116517,
@@ -56863,6 +56941,45 @@
    "unpriced": false,
    "withdrawn_date": null
   },
+  "2153984": {
+   "amendments": 0,
+   "cik": 2153984,
+   "draft_date": "2026-09-11",
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2153984",
+   "effective_date": null,
+   "exchanges": [],
+   "filings": [
+    {
+     "date": "2026-12-18",
+     "form": "S-1",
+     "url": "https://www.sec.gov/Archives/edgar/data/2153984/000119312526503343/na-20261218.htm"
+    }
+   ],
+   "first_filed": "2026-12-18",
+   "foreign": false,
+   "form": "S-1",
+   "industry": "Biological Products, (No Diagnostic Substances)",
+   "kind": "company",
+   "last_activity": "2026-12-18",
+   "latest": {
+    "date": "2026-12-18",
+    "form": "S-1",
+    "url": "https://www.sec.gov/Archives/edgar/data/2153984/000119312526503343/na-20261218.htm"
+   },
+   "listing_date": null,
+   "location": "MA",
+   "marketing": false,
+   "name": "Diagonal Therapeutics, Inc.",
+   "priced_date": null,
+   "prior_attempts": 0,
+   "sector": "Biotech and pharma",
+   "sic": 2836,
+   "stage": "filed",
+   "stalled": false,
+   "tickers": [],
+   "unpriced": false,
+   "withdrawn_date": null
+  },
   "2154056": {
    "amendments": 1,
    "cik": 2154056,
@@ -58298,7 +58415,7 @@
    "withdrawn_date": "2026-09-16"
   }
  },
- "index_day": "2026-12-19",
+ "index_day": "2026-12-20",
  "quarters_done": [
   "2025Q4",
   "2026Q1",
@@ -59024,6 +59141,10 @@
   },
   "1786471": {
    "name": "Aptera Motors Corp",
+   "reason": "outside_window"
+  },
+  "1787297": {
+   "name": "Remix Therapeutics, Inc.",
    "reason": "outside_window"
   },
   "1787518": {

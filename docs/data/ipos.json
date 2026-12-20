@@ -1,11 +1,11 @@
 {
  "source": "SEC EDGAR",
- "data_changed": "2026-12-19",
+ "data_changed": "2026-12-20",
  "counts": {
   "amended": 231,
+  "filed": 129,
   "effective": 168,
   "priced": 312,
-  "filed": 126,
   "withdrawn": 55
  },
  "ipos": [
@@ -64,6 +64,45 @@
     }
    ],
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2036444"
+  },
+  {
+   "cik": 2116411,
+   "name": "Neksai Inc.",
+   "tickers": [],
+   "exchanges": [],
+   "sic": 7372,
+   "industry": "Services-Prepackaged Software",
+   "sector": "Software and internet",
+   "kind": "company",
+   "location": "Japan",
+   "foreign": true,
+   "form": "S-1",
+   "stage": "filed",
+   "stalled": false,
+   "unpriced": false,
+   "first_filed": "2026-12-18",
+   "draft_date": "2026-03-10",
+   "amendments": 0,
+   "marketing": false,
+   "effective_date": null,
+   "listing_date": null,
+   "priced_date": null,
+   "withdrawn_date": null,
+   "last_activity": "2026-12-18",
+   "prior_attempts": 0,
+   "latest": {
+    "form": "S-1",
+    "date": "2026-12-18",
+    "url": "https://www.sec.gov/Archives/edgar/data/2116411/000182912626013617/neksai_s1.htm"
+   },
+   "filings": [
+    {
+     "form": "S-1",
+     "date": "2026-12-18",
+     "url": "https://www.sec.gov/Archives/edgar/data/2116411/000182912626013617/neksai_s1.htm"
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2116411"
   },
   {
    "cik": 2134106,
@@ -267,6 +306,45 @@
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2088223"
   },
   {
+   "cik": 2153984,
+   "name": "Diagonal Therapeutics, Inc.",
+   "tickers": [],
+   "exchanges": [],
+   "sic": 2836,
+   "industry": "Biological Products, (No Diagnostic Substances)",
+   "sector": "Biotech and pharma",
+   "kind": "company",
+   "location": "MA",
+   "foreign": false,
+   "form": "S-1",
+   "stage": "filed",
+   "stalled": false,
+   "unpriced": false,
+   "first_filed": "2026-12-18",
+   "draft_date": "2026-09-11",
+   "amendments": 0,
+   "marketing": false,
+   "effective_date": null,
+   "listing_date": null,
+   "priced_date": null,
+   "withdrawn_date": null,
+   "last_activity": "2026-12-18",
+   "prior_attempts": 0,
+   "latest": {
+    "form": "S-1",
+    "date": "2026-12-18",
+    "url": "https://www.sec.gov/Archives/edgar/data/2153984/000119312526503343/na-20261218.htm"
+   },
+   "filings": [
+    {
+     "form": "S-1",
+     "date": "2026-12-18",
+     "url": "https://www.sec.gov/Archives/edgar/data/2153984/000119312526503343/na-20261218.htm"
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2153984"
+  },
+  {
    "cik": 2131613,
    "name": "CoVolt Power, Inc.",
    "tickers": [],
@@ -309,6 +387,45 @@
     }
    ],
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2131613"
+  },
+  {
+   "cik": 1871923,
+   "name": "Artios Pharma Ltd",
+   "tickers": [],
+   "exchanges": [],
+   "sic": 2834,
+   "industry": "Pharmaceutical Preparations",
+   "sector": "Biotech and pharma",
+   "kind": "company",
+   "location": "United Kingdom",
+   "foreign": true,
+   "form": "F-1",
+   "stage": "filed",
+   "stalled": false,
+   "unpriced": false,
+   "first_filed": "2026-12-18",
+   "draft_date": "2026-07-24",
+   "amendments": 0,
+   "marketing": false,
+   "effective_date": null,
+   "listing_date": null,
+   "priced_date": null,
+   "withdrawn_date": null,
+   "last_activity": "2026-12-18",
+   "prior_attempts": 0,
+   "latest": {
+    "form": "F-1",
+    "date": "2026-12-18",
+    "url": "https://www.sec.gov/Archives/edgar/data/1871923/000119312526502935/d116395df1.htm"
+   },
+   "filings": [
+    {
+     "form": "F-1",
+     "date": "2026-12-18",
+     "url": "https://www.sec.gov/Archives/edgar/data/1871923/000119312526502935/d116395df1.htm"
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=1871923"
   },
   {
    "cik": 2045931,

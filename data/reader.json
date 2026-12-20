@@ -3628,6 +3628,36 @@
    "notes": [
     "no price range in this filing yet"
    ]
+  },
+  "2116411": {
+   "form": "S-1",
+   "date": "2026-12-18",
+   "url": "https://www.sec.gov/Archives/edgar/data/2116411/000182912626013617/neksai_s1.htm",
+   "read": "2026-12-20",
+   "result": "not confirmed",
+   "notes": [
+    "no price range in this filing yet"
+   ]
+  },
+  "2153984": {
+   "form": "S-1",
+   "date": "2026-12-18",
+   "url": "https://www.sec.gov/Archives/edgar/data/2153984/000119312526503343/na-20261218.htm",
+   "read": "2026-12-20",
+   "result": "not confirmed",
+   "notes": [
+    "no price range in this filing yet"
+   ]
+  },
+  "1871923": {
+   "form": "F-1",
+   "date": "2026-12-18",
+   "url": "https://www.sec.gov/Archives/edgar/data/1871923/000119312526502935/d116395df1.htm",
+   "read": "2026-12-20",
+   "result": "not confirmed",
+   "notes": [
+    "no price range in this filing yet"
+   ]
   }
  }
 }
