@@ -2051,10 +2051,10 @@
    ]
   },
   "2150122": {
-   "form": "S-1",
-   "date": "2026-10-16",
-   "url": "https://www.sec.gov/Archives/edgar/data/2150122/000215012226000004/talyxor_forms1.htm",
-   "read": "2026-11-18",
+   "form": "S-1/A",
+   "date": "2026-12-21",
+   "url": "https://www.sec.gov/Archives/edgar/data/2150122/000215012226000006/talyxor_forms1a1.htm",
+   "read": "2026-12-21",
    "result": "not confirmed",
    "notes": [
     "no price range in this filing yet"
@@ -2284,9 +2284,9 @@
   },
   "2055301": {
    "form": "S-1/A",
-   "date": "2026-09-02",
-   "url": "https://www.sec.gov/Archives/edgar/data/2055301/000162828026060183/aura-sx1a.htm",
-   "read": "2026-11-18",
+   "date": "2026-12-21",
+   "url": "https://www.sec.gov/Archives/edgar/data/2055301/000162828026080508/aura-sx1a2.htm",
+   "read": "2026-12-21",
    "result": "not confirmed",
    "notes": [
     "no price range in this filing yet"

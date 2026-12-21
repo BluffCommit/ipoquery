@@ -20479,7 +20479,7 @@
    "withdrawn_date": null
   },
   "2055301": {
-   "amendments": 1,
+   "amendments": 2,
    "cik": 2055301,
    "draft_date": "2026-05-22",
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2055301",
@@ -20495,6 +20495,11 @@
      "date": "2026-09-02",
      "form": "S-1/A",
      "url": "https://www.sec.gov/Archives/edgar/data/2055301/000162828026060183/aura-sx1a.htm"
+    },
+    {
+     "date": "2026-12-21",
+     "form": "S-1/A",
+     "url": "https://www.sec.gov/Archives/edgar/data/2055301/000162828026080508/aura-sx1a2.htm"
     }
    ],
    "first_filed": "2026-08-11",
@@ -20502,11 +20507,11 @@
    "form": "S-1",
    "industry": "Services-Prepackaged Software",
    "kind": "company",
-   "last_activity": "2026-09-02",
+   "last_activity": "2026-12-21",
    "latest": {
-    "date": "2026-09-02",
+    "date": "2026-12-21",
     "form": "S-1/A",
-    "url": "https://www.sec.gov/Archives/edgar/data/2055301/000162828026060183/aura-sx1a.htm"
+    "url": "https://www.sec.gov/Archives/edgar/data/2055301/000162828026080508/aura-sx1a2.htm"
    },
    "listing_date": null,
    "location": "MA",
@@ -54216,7 +54221,9 @@
    "draft_date": null,
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2140589",
    "effective_date": "2026-12-17",
-   "exchanges": [],
+   "exchanges": [
+    "Nasdaq"
+   ],
    "filings": [
     {
      "date": "2026-07-02",
@@ -54252,6 +54259,11 @@
      "date": "2026-12-17",
      "form": "EFFECT",
      "url": "https://www.sec.gov/Archives/edgar/data/2140589/999999999526003853/xslEFFECTX01/primary_doc.xml"
+    },
+    {
+     "date": "2026-12-21",
+     "form": "424B4",
+     "url": "https://www.sec.gov/Archives/edgar/data/2140589/000121390026131176/ea0294724-07.htm"
     }
    ],
    "first_filed": "2026-07-02",
@@ -54259,24 +54271,25 @@
    "form": "S-1",
    "industry": "Blank Checks",
    "kind": "spac",
-   "last_activity": "2026-12-17",
+   "last_activity": "2026-12-21",
    "latest": {
-    "date": "2026-12-17",
-    "form": "S-1/A",
-    "url": "https://www.sec.gov/Archives/edgar/data/2140589/000121390026130236/ea0294724-06.htm"
+    "date": "2026-12-21",
+    "form": "424B4",
+    "url": "https://www.sec.gov/Archives/edgar/data/2140589/000121390026131176/ea0294724-07.htm"
    },
    "listing_date": "2026-12-17",
    "location": "Cayman Islands",
    "marketing": false,
    "name": "Laris Growth Acquisition Corp.",
-   "priced_date": null,
+   "priced_date": "2026-12-21",
    "prior_attempts": 0,
    "sector": "Finance",
    "sic": 6770,
-   "stage": "effective",
+   "stage": "priced",
    "stalled": false,
    "tickers": [
-    "LARS"
+    "LARS",
+    "LARSU"
    ],
    "unpriced": false,
    "withdrawn_date": null
@@ -54792,7 +54805,7 @@
    "withdrawn_date": null
   },
   "2142699": {
-   "amendments": 1,
+   "amendments": 2,
    "cik": 2142699,
    "draft_date": "2026-07-20",
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2142699",
@@ -54808,6 +54821,11 @@
      "date": "2026-10-21",
      "form": "S-1/A",
      "url": "https://www.sec.gov/Archives/edgar/data/2142699/000182912626011366/futurepeakacq_s1a.htm"
+    },
+    {
+     "date": "2026-12-21",
+     "form": "S-1/A",
+     "url": "https://www.sec.gov/Archives/edgar/data/2142699/000182912626013627/futurepeakacq_s1a.htm"
     }
    ],
    "first_filed": "2026-09-11",
@@ -54815,11 +54833,11 @@
    "form": "S-1",
    "industry": "Blank Checks",
    "kind": "spac",
-   "last_activity": "2026-10-21",
+   "last_activity": "2026-12-21",
    "latest": {
-    "date": "2026-10-21",
+    "date": "2026-12-21",
     "form": "S-1/A",
-    "url": "https://www.sec.gov/Archives/edgar/data/2142699/000182912626011366/futurepeakacq_s1a.htm"
+    "url": "https://www.sec.gov/Archives/edgar/data/2142699/000182912626013627/futurepeakacq_s1a.htm"
    },
    "listing_date": null,
    "location": "NY",
@@ -56308,7 +56326,7 @@
    "withdrawn_date": null
   },
   "2150122": {
-   "amendments": 0,
+   "amendments": 1,
    "cik": 2150122,
    "draft_date": null,
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2150122",
@@ -56319,18 +56337,23 @@
      "date": "2026-10-16",
      "form": "S-1",
      "url": "https://www.sec.gov/Archives/edgar/data/2150122/000215012226000004/talyxor_forms1.htm"
+    },
+    {
+     "date": "2026-12-21",
+     "form": "S-1/A",
+     "url": "https://www.sec.gov/Archives/edgar/data/2150122/000215012226000006/talyxor_forms1a1.htm"
     }
    ],
    "first_filed": "2026-10-16",
    "foreign": false,
    "form": "S-1",
-   "industry": "",
+   "industry": "Services-Computer Programming Services",
    "kind": "company",
-   "last_activity": "2026-10-16",
+   "last_activity": "2026-12-21",
    "latest": {
-    "date": "2026-10-16",
-    "form": "S-1",
-    "url": "https://www.sec.gov/Archives/edgar/data/2150122/000215012226000004/talyxor_forms1.htm"
+    "date": "2026-12-21",
+    "form": "S-1/A",
+    "url": "https://www.sec.gov/Archives/edgar/data/2150122/000215012226000006/talyxor_forms1a1.htm"
    },
    "listing_date": null,
    "location": "WY",
@@ -56338,9 +56361,9 @@
    "name": "Talyxor Corp",
    "priced_date": null,
    "prior_attempts": 0,
-   "sector": "Not yet classified",
-   "sic": 0,
-   "stage": "filed",
+   "sector": "Software and internet",
+   "sic": 7371,
+   "stage": "amended",
    "stalled": false,
    "tickers": [],
    "unpriced": false,
@@ -57699,7 +57722,9 @@
    "draft_date": "2026-11-16",
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2160342",
    "effective_date": "2026-12-17",
-   "exchanges": [],
+   "exchanges": [
+    "Nasdaq"
+   ],
    "filings": [
     {
      "date": "2026-12-02",
@@ -57725,6 +57750,11 @@
      "date": "2026-12-17",
      "form": "EFFECT",
      "url": "https://www.sec.gov/Archives/edgar/data/2160342/999999999526003858/xslEFFECTX01/primary_doc.xml"
+    },
+    {
+     "date": "2026-12-21",
+     "form": "424B4",
+     "url": "https://www.sec.gov/Archives/edgar/data/2160342/000110465926139253/tm2629554-9_424b4.htm"
     }
    ],
    "first_filed": "2026-12-02",
@@ -57732,21 +57762,21 @@
    "form": "S-1",
    "industry": "Blank Checks",
    "kind": "spac",
-   "last_activity": "2026-12-17",
+   "last_activity": "2026-12-21",
    "latest": {
-    "date": "2026-12-14",
-    "form": "S-1/A",
-    "url": "https://www.sec.gov/Archives/edgar/data/2160342/000110465926136906/tmb-20261204xs1a.htm"
+    "date": "2026-12-21",
+    "form": "424B4",
+    "url": "https://www.sec.gov/Archives/edgar/data/2160342/000110465926139253/tm2629554-9_424b4.htm"
    },
    "listing_date": "2026-12-17",
    "location": "PA",
    "marketing": false,
    "name": "Fairmount Biotech Opportunities Corp.",
-   "priced_date": null,
+   "priced_date": "2026-12-21",
    "prior_attempts": 0,
    "sector": "Finance",
    "sic": 6770,
-   "stage": "effective",
+   "stage": "priced",
    "stalled": false,
    "tickers": [
     "FFM"
