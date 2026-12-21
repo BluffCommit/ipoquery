@@ -503,10 +503,9 @@
    "items": []
   },
   "2125056": {
-   "checked": "",
+   "checked": "2026-12-21T10:55",
    "name": "Wella",
-   "items": [],
-   "problem": "HTTPError: HTTP Error 429: Too Many Requests"
+   "items": []
   },
   "1998284": {
    "checked": "2026-12-19T09:28",
