@@ -1,6 +1,6 @@
 {
  "source": "SEC EDGAR",
- "data_changed": "2026-12-20",
+ "data_changed": "2026-12-21",
  "counts": {
   "amended": 231,
   "filed": 129,
@@ -5727,7 +5727,7 @@
    "form": "S-1",
    "stage": "effective",
    "stalled": false,
-   "unpriced": false,
+   "unpriced": true,
    "first_filed": "2025-09-19",
    "draft_date": "2024-03-08",
    "amendments": 2,
@@ -42291,7 +42291,7 @@
    "foreign": true,
    "form": "F-1",
    "stage": "filed",
-   "stalled": false,
+   "stalled": true,
    "unpriced": false,
    "first_filed": "2026-03-25",
    "draft_date": "2025-11-10",
