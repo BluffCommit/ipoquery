@@ -1557,10 +1557,10 @@
    ]
   },
   "1976923": {
-   "form": "S-1",
-   "date": "2026-08-11",
-   "url": "https://www.sec.gov/Archives/edgar/data/1976923/000106594926000044/yqais1v4.htm",
-   "read": "2026-11-18",
+   "form": "S-1/A",
+   "date": "2026-12-21",
+   "url": "https://www.sec.gov/Archives/edgar/data/1976923/000106594926000053/yqai_s1av2.htm",
+   "read": "2026-12-22",
    "result": "not confirmed",
    "notes": [
     "no price range in this filing yet"
@@ -3580,10 +3580,10 @@
    ]
   },
   "1795851": {
-   "form": "S-1/A",
-   "date": "2026-12-09",
-   "url": "https://www.sec.gov/Archives/edgar/data/1795851/000166357726000387/swrd_s1a1.htm",
-   "read": "2026-12-14",
+   "form": "S-1",
+   "date": "2026-12-21",
+   "url": "https://www.sec.gov/Archives/edgar/data/1795851/000166357726000423/swrd_s1envy.htm",
+   "read": "2026-12-22",
    "result": "not confirmed",
    "notes": [
     "no price range in this filing yet"
