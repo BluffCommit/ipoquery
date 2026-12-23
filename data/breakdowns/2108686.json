@@ -1,10 +1,10 @@
 {
  "cik": 2108686,
  "method": "auto",
- "loaded": "2026-11-18",
- "basis": "S-1 filed Nov 13, 2026",
- "doc": "https://www.sec.gov/Archives/edgar/data/2108686/000121390026119865/ea0275531-07.htm",
- "doc_date": "2026-11-13",
+ "loaded": "2026-12-23",
+ "basis": "S-1 amendment filed Dec 22, 2026",
+ "doc": "https://www.sec.gov/Archives/edgar/data/2108686/000121390026131996/ea0275531-08.htm",
+ "doc_date": "2026-12-22",
  "offer": {
   "low": 5.0,
   "high": 6.0,
@@ -12,6 +12,7 @@
   "company_shares": 3000000,
   "shares_after": 26750000
  },
+ "exchange": "Nasdaq",
  "checks": [
   {
    "item": "Price range",
@@ -33,17 +34,17 @@
    "item": "Revenue and results",
    "how": "two AI readers gave the same figures, and each is printed in the filing",
    "by": "model"
-  },
-  {
-   "item": "Lock-up length",
-   "how": "two AI readers agree on the number of days, and it is printed in the filing",
-   "by": "model"
   }
  ],
  "hidden": [
   {
    "item": "What earlier rounds paid",
-   "why": "the readers found no table of preferred stock prices",
+   "why": "the readers found no prices for the company's preferred stock",
+   "by": "model"
+  },
+  {
+   "item": "When insiders can sell",
+   "why": "the two AI readers did not agree on the lock-up, or gave a number that is not in the filing",
    "by": "model"
   }
  ],
@@ -63,21 +64,21 @@
    }
   ],
   "ytd": {
-   "label": "Jan to Jun 2026",
-   "revenue": 39.853,
-   "operating": -0.246,
-   "prior_label": "Jan to Jun 2025",
-   "prior_revenue": 22.692,
-   "prior_operating": -0.185
+   "label": "Jan to Sep 2026",
+   "revenue": 59.099,
+   "operating": -0.523,
+   "prior_label": "Jan to Sep 2025",
+   "prior_revenue": 37.598,
+   "prior_operating": -0.102
   },
   "facts": [
    {
-    "value": 6.022,
-    "label": "cash on Jun 30, 2026"
+    "value": 7.825,
+    "label": "cash on Sep 30, 2026"
    },
    {
-    "value": 0.089,
-    "label": "net result, Jan to Jun 2026",
+    "value": 0.132,
+    "label": "net result, Jan to Sep 2026",
     "signed": true
    }
   ],
@@ -104,7 +105,7 @@
   },
   {
    "name": "Hongkai Wang",
-   "role": "Chief executive, director",
+   "role": "Chief executive officer, director",
    "before": 2568563,
    "sold": 0
   },
@@ -115,23 +116,18 @@
    "sold": 0
   }
  ],
- "lockup": {
-  "summary": "Directors, officers and holders of 5% or more have agreed not to sell for six months after the prospectus date. The underwriters can give written consent to sell earlier.",
-  "days": 180
- },
- "what": "It provides shipping and logistics services within the United States, using technology and independent carriers to move packages for online sellers.",
+ "what": "CloudDepots arranges package shipping and logistics across the United States, using software and independent carriers to move the packages.",
  "short": "CloudDepots",
- "proceeds": "It expects net proceeds of about $14.59 million. Half is planned for technology and AI development, 25% for possible acquisitions, 5% for marketing and sales, and 20% for working capital and general costs.",
+ "proceeds": "It expects net proceeds of about $14.59 million. Half is for technology and AI development, 25% for possible acquisitions, 5% for marketing and 20% for working capital and general needs.",
  "risks": [
-  "It faces competition from current and new companies, which could cut its prices, margins and customers.",
-  "One customer and one carrier make up large shares of its revenue and purchases, so losing either could hurt it.",
-  "If customers do not pay what they owe, its results and cash could suffer.",
-  "Labor strikes or actions could disrupt the U.S. transport network it depends on."
+  "Existing and new rivals in U.S. logistics could take customers, push prices down and cut its profit margins.",
+  "If customers do not pay what they owe, the company's results and cash could suffer.",
+  "Labor actions could disrupt the U.S. transportation network the company depends on and hurt its business."
  ],
- "risks_note": "The first 4 risk factors, summarised by AI.",
+ "risks_note": "The first 3 risk factors, summarised by AI.",
  "model": {
   "key": [
-   "https://www.sec.gov/Archives/edgar/data/2108686/000121390026119865/ea0275531-07.htm",
+   "https://www.sec.gov/Archives/edgar/data/2108686/000121390026131996/ea0275531-08.htm",
    [
     3,
     1
@@ -141,6 +137,6 @@
    "claude-sonnet-5-5",
    "claude-haiku-5-5"
   ],
-  "read": "2026-11-18"
+  "read": "2026-12-23"
  }
 }

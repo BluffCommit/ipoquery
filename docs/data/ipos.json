@@ -1,14 +1,195 @@
 {
  "source": "SEC EDGAR",
- "data_changed": "2026-12-22",
+ "data_changed": "2026-12-23",
  "counts": {
-  "amended": 233,
+  "withdrawn": 56,
+  "amended": 234,
   "effective": 166,
-  "priced": 314,
   "filed": 127,
-  "withdrawn": 55
+  "priced": 314
  },
  "ipos": [
+  {
+   "cik": 2065707,
+   "name": "Hillhouse Frontier Holdings Inc.",
+   "tickers": [],
+   "exchanges": [],
+   "sic": 5010,
+   "industry": "Wholesale-Motor Vehicles & Motor Vehicle Parts & Supplies",
+   "sector": "Industrials",
+   "kind": "company",
+   "location": "CA",
+   "foreign": false,
+   "form": "S-1",
+   "stage": "withdrawn",
+   "stalled": false,
+   "unpriced": false,
+   "first_filed": "2025-07-21",
+   "draft_date": "2025-04-25",
+   "amendments": 8,
+   "marketing": true,
+   "effective_date": null,
+   "listing_date": null,
+   "priced_date": null,
+   "withdrawn_date": "2026-12-22",
+   "last_activity": "2026-12-22",
+   "prior_attempts": 0,
+   "latest": {
+    "form": "S-1/A",
+    "date": "2026-02-23",
+    "url": "https://www.sec.gov/Archives/edgar/data/2065707/000147793226000984/hillhouse_s1a.htm"
+   },
+   "filings": [
+    {
+     "form": "S-1",
+     "date": "2025-07-21",
+     "url": "https://www.sec.gov/Archives/edgar/data/2065707/000147793225005172/hillhouse_s1.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2025-08-12",
+     "url": "https://www.sec.gov/Archives/edgar/data/2065707/000147793225005709/hillhouse_s1a.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2025-09-03",
+     "url": "https://www.sec.gov/Archives/edgar/data/2065707/000147793225006481/hillhouse_s1a.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2025-09-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/2065707/000147793225007244/hillhouse_s1a.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2025-11-24",
+     "url": "https://www.sec.gov/Archives/edgar/data/2065707/000147793225008562/hillhouse_s1a.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2025-12-03",
+     "url": "https://www.sec.gov/Archives/edgar/data/2065707/000147793225008753/hillhouse_s1a.htm"
+    },
+    {
+     "form": "FWP",
+     "date": "2025-12-08",
+     "url": "https://www.sec.gov/Archives/edgar/data/2065707/000147793225008840/hillhouse_fwp.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-01-15",
+     "url": "https://www.sec.gov/Archives/edgar/data/2065707/000147793226000239/hillhouse_s1a.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-01-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/2065707/000147793226000562/hillhouse_s1a.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-02-23",
+     "url": "https://www.sec.gov/Archives/edgar/data/2065707/000147793226000984/hillhouse_s1a.htm"
+    },
+    {
+     "form": "RW",
+     "date": "2026-12-22",
+     "url": "https://www.sec.gov/Archives/edgar/data/2065707/000147793226007685/hillhouse_rw.htm"
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2065707"
+  },
+  {
+   "cik": 2097702,
+   "name": "GOWell Energy Technology",
+   "tickers": [
+    "GOW"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": 3533,
+   "industry": "Oil & Gas Field Machinery & Equipment",
+   "sector": "Industrials",
+   "kind": "company",
+   "location": "Singapore",
+   "foreign": true,
+   "form": "F-1",
+   "stage": "amended",
+   "stalled": false,
+   "unpriced": false,
+   "first_filed": "2026-12-10",
+   "draft_date": "2025-12-23",
+   "amendments": 1,
+   "marketing": false,
+   "effective_date": null,
+   "listing_date": null,
+   "priced_date": null,
+   "withdrawn_date": null,
+   "last_activity": "2026-12-22",
+   "prior_attempts": 0,
+   "latest": {
+    "form": "F-1/A",
+    "date": "2026-12-22",
+    "url": "https://www.sec.gov/Archives/edgar/data/2097702/000121390026131961/ea0309762-06.htm"
+   },
+   "filings": [
+    {
+     "form": "F-1",
+     "date": "2026-12-10",
+     "url": "https://www.sec.gov/Archives/edgar/data/2097702/000121390026128123/ea0309762-04.htm"
+    },
+    {
+     "form": "F-1/A",
+     "date": "2026-12-22",
+     "url": "https://www.sec.gov/Archives/edgar/data/2097702/000121390026131961/ea0309762-06.htm"
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2097702"
+  },
+  {
+   "cik": 2108686,
+   "name": "CloudDepots Holdings Inc.",
+   "tickers": [],
+   "exchanges": [],
+   "sic": 4700,
+   "industry": "Transportation Services",
+   "sector": "Industrials",
+   "kind": "company",
+   "location": "NV",
+   "foreign": false,
+   "form": "S-1",
+   "stage": "amended",
+   "stalled": false,
+   "unpriced": false,
+   "first_filed": "2026-11-13",
+   "draft_date": "2026-03-31",
+   "amendments": 1,
+   "marketing": false,
+   "effective_date": null,
+   "listing_date": null,
+   "priced_date": null,
+   "withdrawn_date": null,
+   "last_activity": "2026-12-22",
+   "prior_attempts": 0,
+   "latest": {
+    "form": "S-1/A",
+    "date": "2026-12-22",
+    "url": "https://www.sec.gov/Archives/edgar/data/2108686/000121390026131996/ea0275531-08.htm"
+   },
+   "filings": [
+    {
+     "form": "S-1",
+     "date": "2026-11-13",
+     "url": "https://www.sec.gov/Archives/edgar/data/2108686/000121390026119865/ea0275531-07.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-12-22",
+     "url": "https://www.sec.gov/Archives/edgar/data/2108686/000121390026131996/ea0275531-08.htm"
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2108686"
+  },
   {
    "cik": 1976923,
    "name": "YOUNEEQAI TECHNICAL SERVICES, INC.",
@@ -198,6 +379,51 @@
     }
    ],
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=1795851"
+  },
+  {
+   "cik": 2145371,
+   "name": "Quantum Space, Inc.",
+   "tickers": [
+    "QSPC",
+    "QSPC-WT"
+   ],
+   "exchanges": [
+    "NYSE",
+    "NYSE"
+   ],
+   "sic": 3760,
+   "industry": "Guided Missiles & Space Vehicles & Parts",
+   "sector": "Industrials",
+   "kind": "company",
+   "location": "MD",
+   "foreign": false,
+   "form": "S-1",
+   "stage": "filed",
+   "stalled": false,
+   "unpriced": false,
+   "first_filed": "2026-12-21",
+   "draft_date": "2026-08-12",
+   "amendments": 0,
+   "marketing": false,
+   "effective_date": null,
+   "listing_date": null,
+   "priced_date": null,
+   "withdrawn_date": null,
+   "last_activity": "2026-12-21",
+   "prior_attempts": 0,
+   "latest": {
+    "form": "S-1",
+    "date": "2026-12-21",
+    "url": "https://www.sec.gov/Archives/edgar/data/2145371/000121390026131070/ea0315672-01.htm"
+   },
+   "filings": [
+    {
+     "form": "S-1",
+     "date": "2026-12-21",
+     "url": "https://www.sec.gov/Archives/edgar/data/2145371/000121390026131070/ea0315672-01.htm"
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2145371"
   },
   {
    "cik": 2140589,
@@ -396,6 +622,45 @@
     }
    ],
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2160342"
+  },
+  {
+   "cik": 2005295,
+   "name": "BluGlass Ltd",
+   "tickers": [],
+   "exchanges": [],
+   "sic": 3674,
+   "industry": "Semiconductors & Related Devices",
+   "sector": "Hardware and chips",
+   "kind": "company",
+   "location": "Australia",
+   "foreign": true,
+   "form": "F-1",
+   "stage": "filed",
+   "stalled": false,
+   "unpriced": false,
+   "first_filed": "2026-12-21",
+   "draft_date": "2026-10-13",
+   "amendments": 0,
+   "marketing": false,
+   "effective_date": null,
+   "listing_date": null,
+   "priced_date": null,
+   "withdrawn_date": null,
+   "last_activity": "2026-12-21",
+   "prior_attempts": 0,
+   "latest": {
+    "form": "F-1",
+    "date": "2026-12-21",
+    "url": "https://www.sec.gov/Archives/edgar/data/2005295/000121390026131464/ea0307798-04.htm"
+   },
+   "filings": [
+    {
+     "form": "F-1",
+     "date": "2026-12-21",
+     "url": "https://www.sec.gov/Archives/edgar/data/2005295/000121390026131464/ea0307798-04.htm"
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2005295"
   },
   {
    "cik": 2055301,
@@ -2506,49 +2771,6 @@
     }
    ],
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2070237"
-  },
-  {
-   "cik": 2097702,
-   "name": "GOWell Energy Technology",
-   "tickers": [
-    "GOW"
-   ],
-   "exchanges": [
-    "Nasdaq"
-   ],
-   "sic": 3533,
-   "industry": "Oil & Gas Field Machinery & Equipment",
-   "sector": "Industrials",
-   "kind": "company",
-   "location": "Singapore",
-   "foreign": true,
-   "form": "F-1",
-   "stage": "filed",
-   "stalled": false,
-   "unpriced": false,
-   "first_filed": "2026-12-10",
-   "draft_date": "2025-12-23",
-   "amendments": 0,
-   "marketing": false,
-   "effective_date": null,
-   "listing_date": null,
-   "priced_date": null,
-   "withdrawn_date": null,
-   "last_activity": "2026-12-10",
-   "prior_attempts": 0,
-   "latest": {
-    "form": "F-1",
-    "date": "2026-12-10",
-    "url": "https://www.sec.gov/Archives/edgar/data/2097702/000121390026128123/ea0309762-04.htm"
-   },
-   "filings": [
-    {
-     "form": "F-1",
-     "date": "2026-12-10",
-     "url": "https://www.sec.gov/Archives/edgar/data/2097702/000121390026128123/ea0309762-04.htm"
-    }
-   ],
-   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2097702"
   },
   {
    "cik": 1838003,
@@ -7235,45 +7457,6 @@
     }
    ],
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2125056"
-  },
-  {
-   "cik": 2108686,
-   "name": "CloudDepots Holdings Inc.",
-   "tickers": [],
-   "exchanges": [],
-   "sic": 7374,
-   "industry": "Services-Computer Processing & Data Preparation",
-   "sector": "Software and internet",
-   "kind": "company",
-   "location": "NV",
-   "foreign": false,
-   "form": "S-1",
-   "stage": "filed",
-   "stalled": false,
-   "unpriced": false,
-   "first_filed": "2026-11-13",
-   "draft_date": "2026-03-31",
-   "amendments": 0,
-   "marketing": false,
-   "effective_date": null,
-   "listing_date": null,
-   "priced_date": null,
-   "withdrawn_date": null,
-   "last_activity": "2026-11-13",
-   "prior_attempts": 0,
-   "latest": {
-    "form": "S-1",
-    "date": "2026-11-13",
-    "url": "https://www.sec.gov/Archives/edgar/data/2108686/000121390026119865/ea0275531-07.htm"
-   },
-   "filings": [
-    {
-     "form": "S-1",
-     "date": "2026-11-13",
-     "url": "https://www.sec.gov/Archives/edgar/data/2108686/000121390026119865/ea0275531-07.htm"
-    }
-   ],
-   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2108686"
   },
   {
    "cik": 1972234,
@@ -42177,7 +42360,7 @@
    "foreign": true,
    "form": "F-1",
    "stage": "amended",
-   "stalled": false,
+   "stalled": true,
    "unpriced": false,
    "first_filed": "2025-01-15",
    "draft_date": "2024-03-29",
@@ -46306,90 +46489,6 @@
     }
    ],
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2078730"
-  },
-  {
-   "cik": 2065707,
-   "name": "Hillhouse Frontier Holdings Inc.",
-   "tickers": [],
-   "exchanges": [],
-   "sic": 5010,
-   "industry": "Wholesale-Motor Vehicles & Motor Vehicle Parts & Supplies",
-   "sector": "Industrials",
-   "kind": "company",
-   "location": "CA",
-   "foreign": false,
-   "form": "S-1",
-   "stage": "amended",
-   "stalled": true,
-   "unpriced": false,
-   "first_filed": "2025-07-21",
-   "draft_date": "2025-04-25",
-   "amendments": 8,
-   "marketing": true,
-   "effective_date": null,
-   "listing_date": null,
-   "priced_date": null,
-   "withdrawn_date": null,
-   "last_activity": "2026-02-23",
-   "prior_attempts": 0,
-   "latest": {
-    "form": "S-1/A",
-    "date": "2026-02-23",
-    "url": "https://www.sec.gov/Archives/edgar/data/2065707/000147793226000984/hillhouse_s1a.htm"
-   },
-   "filings": [
-    {
-     "form": "S-1",
-     "date": "2025-07-21",
-     "url": "https://www.sec.gov/Archives/edgar/data/2065707/000147793225005172/hillhouse_s1.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2025-08-12",
-     "url": "https://www.sec.gov/Archives/edgar/data/2065707/000147793225005709/hillhouse_s1a.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2025-09-03",
-     "url": "https://www.sec.gov/Archives/edgar/data/2065707/000147793225006481/hillhouse_s1a.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2025-09-30",
-     "url": "https://www.sec.gov/Archives/edgar/data/2065707/000147793225007244/hillhouse_s1a.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2025-11-24",
-     "url": "https://www.sec.gov/Archives/edgar/data/2065707/000147793225008562/hillhouse_s1a.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2025-12-03",
-     "url": "https://www.sec.gov/Archives/edgar/data/2065707/000147793225008753/hillhouse_s1a.htm"
-    },
-    {
-     "form": "FWP",
-     "date": "2025-12-08",
-     "url": "https://www.sec.gov/Archives/edgar/data/2065707/000147793225008840/hillhouse_fwp.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2026-01-15",
-     "url": "https://www.sec.gov/Archives/edgar/data/2065707/000147793226000239/hillhouse_s1a.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2026-01-30",
-     "url": "https://www.sec.gov/Archives/edgar/data/2065707/000147793226000562/hillhouse_s1a.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2026-02-23",
-     "url": "https://www.sec.gov/Archives/edgar/data/2065707/000147793226000984/hillhouse_s1a.htm"
-    }
-   ],
-   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2065707"
   },
   {
    "cik": 2102072,

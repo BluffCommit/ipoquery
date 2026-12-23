@@ -14184,6 +14184,45 @@
    "unpriced": false,
    "withdrawn_date": null
   },
+  "2005295": {
+   "amendments": 0,
+   "cik": 2005295,
+   "draft_date": "2026-10-13",
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2005295",
+   "effective_date": null,
+   "exchanges": [],
+   "filings": [
+    {
+     "date": "2026-12-21",
+     "form": "F-1",
+     "url": "https://www.sec.gov/Archives/edgar/data/2005295/000121390026131464/ea0307798-04.htm"
+    }
+   ],
+   "first_filed": "2026-12-21",
+   "foreign": true,
+   "form": "F-1",
+   "industry": "Semiconductors & Related Devices",
+   "kind": "company",
+   "last_activity": "2026-12-21",
+   "latest": {
+    "date": "2026-12-21",
+    "form": "F-1",
+    "url": "https://www.sec.gov/Archives/edgar/data/2005295/000121390026131464/ea0307798-04.htm"
+   },
+   "listing_date": null,
+   "location": "Australia",
+   "marketing": false,
+   "name": "BluGlass Ltd",
+   "priced_date": null,
+   "prior_attempts": 0,
+   "sector": "Hardware and chips",
+   "sic": 3674,
+   "stage": "filed",
+   "stalled": false,
+   "tickers": [],
+   "unpriced": false,
+   "withdrawn_date": null
+  },
   "2006960": {
    "amendments": 1,
    "cik": 2006960,
@@ -14389,7 +14428,7 @@
    "sector": "Real estate",
    "sic": 6500,
    "stage": "amended",
-   "stalled": false,
+   "stalled": true,
    "tickers": [],
    "unpriced": false,
    "withdrawn_date": null
@@ -22536,6 +22575,11 @@
      "date": "2026-02-23",
      "form": "S-1/A",
      "url": "https://www.sec.gov/Archives/edgar/data/2065707/000147793226000984/hillhouse_s1a.htm"
+    },
+    {
+     "date": "2026-12-22",
+     "form": "RW",
+     "url": "https://www.sec.gov/Archives/edgar/data/2065707/000147793226007685/hillhouse_rw.htm"
     }
    ],
    "first_filed": "2025-07-21",
@@ -22543,7 +22587,7 @@
    "form": "S-1",
    "industry": "Wholesale-Motor Vehicles & Motor Vehicle Parts & Supplies",
    "kind": "company",
-   "last_activity": "2026-02-23",
+   "last_activity": "2026-12-22",
    "latest": {
     "date": "2026-02-23",
     "form": "S-1/A",
@@ -22557,11 +22601,11 @@
    "prior_attempts": 0,
    "sector": "Industrials",
    "sic": 5010,
-   "stage": "amended",
-   "stalled": true,
+   "stage": "withdrawn",
+   "stalled": false,
    "tickers": [],
    "unpriced": false,
-   "withdrawn_date": null
+   "withdrawn_date": "2026-12-22"
   },
   "2065708": {
    "amendments": 2,
@@ -39718,7 +39762,7 @@
    "withdrawn_date": null
   },
   "2097702": {
-   "amendments": 0,
+   "amendments": 1,
    "cik": 2097702,
    "draft_date": "2025-12-23",
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2097702",
@@ -39731,6 +39775,11 @@
      "date": "2026-12-10",
      "form": "F-1",
      "url": "https://www.sec.gov/Archives/edgar/data/2097702/000121390026128123/ea0309762-04.htm"
+    },
+    {
+     "date": "2026-12-22",
+     "form": "F-1/A",
+     "url": "https://www.sec.gov/Archives/edgar/data/2097702/000121390026131961/ea0309762-06.htm"
     }
    ],
    "first_filed": "2026-12-10",
@@ -39738,11 +39787,11 @@
    "form": "F-1",
    "industry": "Oil & Gas Field Machinery & Equipment",
    "kind": "company",
-   "last_activity": "2026-12-10",
+   "last_activity": "2026-12-22",
    "latest": {
-    "date": "2026-12-10",
-    "form": "F-1",
-    "url": "https://www.sec.gov/Archives/edgar/data/2097702/000121390026128123/ea0309762-04.htm"
+    "date": "2026-12-22",
+    "form": "F-1/A",
+    "url": "https://www.sec.gov/Archives/edgar/data/2097702/000121390026131961/ea0309762-06.htm"
    },
    "listing_date": null,
    "location": "Singapore",
@@ -39752,7 +39801,7 @@
    "prior_attempts": 0,
    "sector": "Industrials",
    "sic": 3533,
-   "stage": "filed",
+   "stage": "amended",
    "stalled": false,
    "tickers": [
     "GOW"
@@ -45225,7 +45274,7 @@
    "withdrawn_date": null
   },
   "2108686": {
-   "amendments": 0,
+   "amendments": 1,
    "cik": 2108686,
    "draft_date": "2026-03-31",
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2108686",
@@ -45236,18 +45285,23 @@
      "date": "2026-11-13",
      "form": "S-1",
      "url": "https://www.sec.gov/Archives/edgar/data/2108686/000121390026119865/ea0275531-07.htm"
+    },
+    {
+     "date": "2026-12-22",
+     "form": "S-1/A",
+     "url": "https://www.sec.gov/Archives/edgar/data/2108686/000121390026131996/ea0275531-08.htm"
     }
    ],
    "first_filed": "2026-11-13",
    "foreign": false,
    "form": "S-1",
-   "industry": "Services-Computer Processing & Data Preparation",
+   "industry": "Transportation Services",
    "kind": "company",
-   "last_activity": "2026-11-13",
+   "last_activity": "2026-12-22",
    "latest": {
-    "date": "2026-11-13",
-    "form": "S-1",
-    "url": "https://www.sec.gov/Archives/edgar/data/2108686/000121390026119865/ea0275531-07.htm"
+    "date": "2026-12-22",
+    "form": "S-1/A",
+    "url": "https://www.sec.gov/Archives/edgar/data/2108686/000121390026131996/ea0275531-08.htm"
    },
    "listing_date": null,
    "location": "NV",
@@ -45255,9 +45309,9 @@
    "name": "CloudDepots Holdings Inc.",
    "priced_date": null,
    "prior_attempts": 0,
-   "sector": "Software and internet",
-   "sic": 7374,
-   "stage": "filed",
+   "sector": "Industrials",
+   "sic": 4700,
+   "stage": "amended",
    "stalled": false,
    "tickers": [],
    "unpriced": false,
@@ -55406,6 +55460,51 @@
    "unpriced": false,
    "withdrawn_date": null
   },
+  "2145371": {
+   "amendments": 0,
+   "cik": 2145371,
+   "draft_date": "2026-08-12",
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2145371",
+   "effective_date": null,
+   "exchanges": [
+    "NYSE",
+    "NYSE"
+   ],
+   "filings": [
+    {
+     "date": "2026-12-21",
+     "form": "S-1",
+     "url": "https://www.sec.gov/Archives/edgar/data/2145371/000121390026131070/ea0315672-01.htm"
+    }
+   ],
+   "first_filed": "2026-12-21",
+   "foreign": false,
+   "form": "S-1",
+   "industry": "Guided Missiles & Space Vehicles & Parts",
+   "kind": "company",
+   "last_activity": "2026-12-21",
+   "latest": {
+    "date": "2026-12-21",
+    "form": "S-1",
+    "url": "https://www.sec.gov/Archives/edgar/data/2145371/000121390026131070/ea0315672-01.htm"
+   },
+   "listing_date": null,
+   "location": "MD",
+   "marketing": false,
+   "name": "Quantum Space, Inc.",
+   "priced_date": null,
+   "prior_attempts": 0,
+   "sector": "Industrials",
+   "sic": 3760,
+   "stage": "filed",
+   "stalled": false,
+   "tickers": [
+    "QSPC",
+    "QSPC-WT"
+   ],
+   "unpriced": false,
+   "withdrawn_date": null
+  },
   "2145384": {
    "amendments": 0,
    "cik": 2145384,
@@ -58453,7 +58552,7 @@
    "withdrawn_date": "2026-09-16"
   }
  },
- "index_day": "2026-12-22",
+ "index_day": "2026-12-23",
  "quarters_done": [
   "2025Q4",
   "2026Q1",
@@ -59791,6 +59890,10 @@
   },
   "1948294": {
    "name": "CL Workshop Group Ltd",
+   "reason": "outside_window"
+  },
+  "1949478": {
+   "name": "DAVIS COMMODITIES Ltd",
    "reason": "outside_window"
   },
   "1951067": {
