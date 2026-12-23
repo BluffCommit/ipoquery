@@ -4216,7 +4216,7 @@
    "withdrawn_date": null
   },
   "1700844": {
-   "amendments": 11,
+   "amendments": 12,
    "cik": 1700844,
    "draft_date": null,
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=1700844",
@@ -4225,11 +4225,6 @@
     "OTC"
    ],
    "filings": [
-    {
-     "date": "2019-02-11",
-     "form": "EFFECT",
-     "url": "https://www.sec.gov/Archives/edgar/data/1700844/999999999519000157/xslEFFECTX01/primary_doc.xml"
-    },
     {
      "date": "2023-11-28",
      "form": "S-1",
@@ -4284,6 +4279,11 @@
      "date": "2026-07-24",
      "form": "S-1/A",
      "url": "https://www.sec.gov/Archives/edgar/data/1700844/000149315226034502/forms-1a.htm"
+    },
+    {
+     "date": "2026-12-23",
+     "form": "S-1/A",
+     "url": "https://www.sec.gov/Archives/edgar/data/1700844/000149315226057960/forms-1a.htm"
     }
    ],
    "first_filed": "2018-11-05",
@@ -4291,11 +4291,11 @@
    "form": "S-1",
    "industry": "Air-Cond & Warm Air Heatg Equip & Comm & Indl Refrig Equip",
    "kind": "company",
-   "last_activity": "2026-07-24",
+   "last_activity": "2026-12-23",
    "latest": {
-    "date": "2026-07-24",
+    "date": "2026-12-23",
     "form": "S-1/A",
-    "url": "https://www.sec.gov/Archives/edgar/data/1700844/000149315226034502/forms-1a.htm"
+    "url": "https://www.sec.gov/Archives/edgar/data/1700844/000149315226057960/forms-1a.htm"
    },
    "listing_date": null,
    "location": "Malaysia",
@@ -42921,7 +42921,7 @@
    "withdrawn_date": null
   },
   "2102972": {
-   "amendments": 2,
+   "amendments": 3,
    "cik": 2102972,
    "draft_date": "2025-12-30",
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2102972",
@@ -42942,6 +42942,11 @@
      "date": "2026-06-03",
      "form": "F-1/A",
      "url": "https://www.sec.gov/Archives/edgar/data/2102972/000121390026064626/ea0267908-07.htm"
+    },
+    {
+     "date": "2026-12-23",
+     "form": "F-1/A",
+     "url": "https://www.sec.gov/Archives/edgar/data/2102972/000121390026132048/ea0267908-09.htm"
     }
    ],
    "first_filed": "2026-03-17",
@@ -42949,11 +42954,11 @@
    "form": "F-1",
    "industry": "Wholesale-Durable Goods, NEC",
    "kind": "company",
-   "last_activity": "2026-06-03",
+   "last_activity": "2026-12-23",
    "latest": {
-    "date": "2026-06-03",
+    "date": "2026-12-23",
     "form": "F-1/A",
-    "url": "https://www.sec.gov/Archives/edgar/data/2102972/000121390026064626/ea0267908-07.htm"
+    "url": "https://www.sec.gov/Archives/edgar/data/2102972/000121390026132048/ea0267908-09.htm"
    },
    "listing_date": null,
    "location": "Singapore",
@@ -46252,7 +46257,7 @@
    "withdrawn_date": null
   },
   "2111009": {
-   "amendments": 1,
+   "amendments": 2,
    "cik": 2111009,
    "draft_date": "2026-04-08",
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2111009",
@@ -46268,6 +46273,11 @@
      "date": "2026-11-05",
      "form": "S-1/A",
      "url": "https://www.sec.gov/Archives/edgar/data/2111009/000121390026116032/ea0307112-s1a1_american1.htm"
+    },
+    {
+     "date": "2026-12-23",
+     "form": "S-1/A",
+     "url": "https://www.sec.gov/Archives/edgar/data/2111009/000121390026132051/ea0315467-s1a2_american.htm"
     }
    ],
    "first_filed": "2026-06-10",
@@ -46275,11 +46285,11 @@
    "form": "S-1",
    "industry": "Blank Checks",
    "kind": "spac",
-   "last_activity": "2026-11-05",
+   "last_activity": "2026-12-23",
    "latest": {
-    "date": "2026-11-05",
+    "date": "2026-12-23",
     "form": "S-1/A",
-    "url": "https://www.sec.gov/Archives/edgar/data/2111009/000121390026116032/ea0307112-s1a1_american1.htm"
+    "url": "https://www.sec.gov/Archives/edgar/data/2111009/000121390026132051/ea0315467-s1a2_american.htm"
    },
    "listing_date": null,
    "location": "FL",
@@ -46291,7 +46301,9 @@
    "sic": 6770,
    "stage": "amended",
    "stalled": false,
-   "tickers": [],
+   "tickers": [
+    "AVAC"
+   ],
    "unpriced": false,
    "withdrawn_date": null
   },
@@ -51384,7 +51396,7 @@
    "withdrawn_date": null
   },
   "2130959": {
-   "amendments": 2,
+   "amendments": 3,
    "cik": 2130959,
    "draft_date": null,
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2130959",
@@ -51405,6 +51417,11 @@
      "date": "2026-10-16",
      "form": "S-1/A",
      "url": "https://www.sec.gov/Archives/edgar/data/2130959/000213095926000008/rz_s1a2.htm"
+    },
+    {
+     "date": "2026-12-23",
+     "form": "S-1/A",
+     "url": "https://www.sec.gov/Archives/edgar/data/2130959/000213095926000009/rz_s1a3.htm"
     }
    ],
    "first_filed": "2026-07-20",
@@ -51412,11 +51429,11 @@
    "form": "S-1",
    "industry": "Wholesale-Drugs, Proprietaries & Druggists' Sundries",
    "kind": "company",
-   "last_activity": "2026-10-16",
+   "last_activity": "2026-12-23",
    "latest": {
-    "date": "2026-10-16",
+    "date": "2026-12-23",
     "form": "S-1/A",
-    "url": "https://www.sec.gov/Archives/edgar/data/2130959/000213095926000008/rz_s1a2.htm"
+    "url": "https://www.sec.gov/Archives/edgar/data/2130959/000213095926000009/rz_s1a3.htm"
    },
    "listing_date": null,
    "location": "Malaysia",
@@ -57234,7 +57251,7 @@
    "withdrawn_date": null
   },
   "2155673": {
-   "amendments": 1,
+   "amendments": 2,
    "cik": 2155673,
    "draft_date": null,
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2155673",
@@ -57250,6 +57267,11 @@
      "date": "2026-12-07",
      "form": "S-1/A",
      "url": "https://www.sec.gov/Archives/edgar/data/2155673/000168316826009332/cashlin_s1a1.htm"
+    },
+    {
+     "date": "2026-12-23",
+     "form": "S-1/A",
+     "url": "https://www.sec.gov/Archives/edgar/data/2155673/000168316826009746/cashlin_s1a2.htm"
     }
    ],
    "first_filed": "2026-10-15",
@@ -57257,11 +57279,11 @@
    "form": "S-1",
    "industry": "Services-Prepackaged Software",
    "kind": "company",
-   "last_activity": "2026-12-07",
+   "last_activity": "2026-12-23",
    "latest": {
-    "date": "2026-12-07",
+    "date": "2026-12-23",
     "form": "S-1/A",
-    "url": "https://www.sec.gov/Archives/edgar/data/2155673/000168316826009332/cashlin_s1a1.htm"
+    "url": "https://www.sec.gov/Archives/edgar/data/2155673/000168316826009746/cashlin_s1a2.htm"
    },
    "listing_date": null,
    "location": "United Kingdom",

@@ -2,13 +2,319 @@
  "source": "SEC EDGAR",
  "data_changed": "2026-12-23",
  "counts": {
-  "withdrawn": 56,
   "amended": 234,
   "effective": 166,
+  "withdrawn": 56,
   "filed": 127,
   "priced": 314
  },
  "ipos": [
+  {
+   "cik": 2130959,
+   "name": "RZ Wellness Ltd",
+   "tickers": [],
+   "exchanges": [],
+   "sic": 5122,
+   "industry": "Wholesale-Drugs, Proprietaries & Druggists' Sundries",
+   "sector": "Industrials",
+   "kind": "company",
+   "location": "Malaysia",
+   "foreign": true,
+   "form": "S-1",
+   "stage": "amended",
+   "stalled": false,
+   "unpriced": false,
+   "first_filed": "2026-07-20",
+   "draft_date": null,
+   "amendments": 3,
+   "marketing": false,
+   "effective_date": null,
+   "listing_date": null,
+   "priced_date": null,
+   "withdrawn_date": null,
+   "last_activity": "2026-12-23",
+   "prior_attempts": 0,
+   "latest": {
+    "form": "S-1/A",
+    "date": "2026-12-23",
+    "url": "https://www.sec.gov/Archives/edgar/data/2130959/000213095926000009/rz_s1a3.htm"
+   },
+   "filings": [
+    {
+     "form": "S-1",
+     "date": "2026-07-20",
+     "url": "https://www.sec.gov/Archives/edgar/data/2130959/000213095926000005/rz_s1.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-08-26",
+     "url": "https://www.sec.gov/Archives/edgar/data/2130959/000213095926000007/rz_s1a1.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-10-16",
+     "url": "https://www.sec.gov/Archives/edgar/data/2130959/000213095926000008/rz_s1a2.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-12-23",
+     "url": "https://www.sec.gov/Archives/edgar/data/2130959/000213095926000009/rz_s1a3.htm"
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2130959"
+  },
+  {
+   "cik": 2102972,
+   "name": "FF Global Holdings Ltd",
+   "tickers": [],
+   "exchanges": [],
+   "sic": 5099,
+   "industry": "Wholesale-Durable Goods, NEC",
+   "sector": "Industrials",
+   "kind": "company",
+   "location": "Singapore",
+   "foreign": true,
+   "form": "F-1",
+   "stage": "amended",
+   "stalled": false,
+   "unpriced": false,
+   "first_filed": "2026-03-17",
+   "draft_date": "2025-12-30",
+   "amendments": 3,
+   "marketing": false,
+   "effective_date": null,
+   "listing_date": null,
+   "priced_date": null,
+   "withdrawn_date": null,
+   "last_activity": "2026-12-23",
+   "prior_attempts": 0,
+   "latest": {
+    "form": "F-1/A",
+    "date": "2026-12-23",
+    "url": "https://www.sec.gov/Archives/edgar/data/2102972/000121390026132048/ea0267908-09.htm"
+   },
+   "filings": [
+    {
+     "form": "F-1",
+     "date": "2026-03-17",
+     "url": "https://www.sec.gov/Archives/edgar/data/2102972/000121390026028884/ea0267908-04.htm"
+    },
+    {
+     "form": "F-1/A",
+     "date": "2026-05-14",
+     "url": "https://www.sec.gov/Archives/edgar/data/2102972/000121390026056419/ea0267908-06.htm"
+    },
+    {
+     "form": "F-1/A",
+     "date": "2026-06-03",
+     "url": "https://www.sec.gov/Archives/edgar/data/2102972/000121390026064626/ea0267908-07.htm"
+    },
+    {
+     "form": "F-1/A",
+     "date": "2026-12-23",
+     "url": "https://www.sec.gov/Archives/edgar/data/2102972/000121390026132048/ea0267908-09.htm"
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2102972"
+  },
+  {
+   "cik": 1700844,
+   "name": "EvoAir Holdings Inc.",
+   "tickers": [
+    "EVOH"
+   ],
+   "exchanges": [
+    "OTC"
+   ],
+   "sic": 3585,
+   "industry": "Air-Cond & Warm Air Heatg Equip & Comm & Indl Refrig Equip",
+   "sector": "Industrials",
+   "kind": "company",
+   "location": "Malaysia",
+   "foreign": false,
+   "form": "S-1",
+   "stage": "effective",
+   "stalled": false,
+   "unpriced": true,
+   "first_filed": "2018-11-05",
+   "draft_date": null,
+   "amendments": 12,
+   "marketing": true,
+   "effective_date": "2019-02-11",
+   "listing_date": null,
+   "priced_date": null,
+   "withdrawn_date": null,
+   "last_activity": "2026-12-23",
+   "prior_attempts": 0,
+   "latest": {
+    "form": "S-1/A",
+    "date": "2026-12-23",
+    "url": "https://www.sec.gov/Archives/edgar/data/1700844/000149315226057960/forms-1a.htm"
+   },
+   "filings": [
+    {
+     "form": "S-1",
+     "date": "2023-11-28",
+     "url": "https://www.sec.gov/Archives/edgar/data/1700844/000149315223042908/forms-1.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2023-12-21",
+     "url": "https://www.sec.gov/Archives/edgar/data/1700844/000149315223045724/forms-1a.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2024-02-05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1700844/000149315224004916/forms-1a.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2024-02-22",
+     "url": "https://www.sec.gov/Archives/edgar/data/1700844/000149315224007550/forms-1a.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2024-12-26",
+     "url": "https://www.sec.gov/Archives/edgar/data/1700844/000149315224052088/forms-1a.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2025-05-23",
+     "url": "https://www.sec.gov/Archives/edgar/data/1700844/000164117225012206/forms-1a.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2025-07-29",
+     "url": "https://www.sec.gov/Archives/edgar/data/1700844/000164117225021302/forms-1a.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2025-09-19",
+     "url": "https://www.sec.gov/Archives/edgar/data/1700844/000149315225014121/forms-1a.htm"
+    },
+    {
+     "form": "FWP",
+     "date": "2025-09-23",
+     "url": "https://www.sec.gov/Archives/edgar/data/1700844/000149315225014575/formfwp.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2025-11-12",
+     "url": "https://www.sec.gov/Archives/edgar/data/1700844/000149315225021812/forms-1a.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-07-24",
+     "url": "https://www.sec.gov/Archives/edgar/data/1700844/000149315226034502/forms-1a.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-12-23",
+     "url": "https://www.sec.gov/Archives/edgar/data/1700844/000149315226057960/forms-1a.htm"
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=1700844"
+  },
+  {
+   "cik": 2155673,
+   "name": "Cashlin",
+   "tickers": [],
+   "exchanges": [],
+   "sic": 7372,
+   "industry": "Services-Prepackaged Software",
+   "sector": "Software and internet",
+   "kind": "company",
+   "location": "United Kingdom",
+   "foreign": true,
+   "form": "S-1",
+   "stage": "amended",
+   "stalled": false,
+   "unpriced": false,
+   "first_filed": "2026-10-15",
+   "draft_date": null,
+   "amendments": 2,
+   "marketing": false,
+   "effective_date": null,
+   "listing_date": null,
+   "priced_date": null,
+   "withdrawn_date": null,
+   "last_activity": "2026-12-23",
+   "prior_attempts": 0,
+   "latest": {
+    "form": "S-1/A",
+    "date": "2026-12-23",
+    "url": "https://www.sec.gov/Archives/edgar/data/2155673/000168316826009746/cashlin_s1a2.htm"
+   },
+   "filings": [
+    {
+     "form": "S-1",
+     "date": "2026-10-15",
+     "url": "https://www.sec.gov/Archives/edgar/data/2155673/000168316826007889/cashlin_ex107.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-12-07",
+     "url": "https://www.sec.gov/Archives/edgar/data/2155673/000168316826009332/cashlin_s1a1.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-12-23",
+     "url": "https://www.sec.gov/Archives/edgar/data/2155673/000168316826009746/cashlin_s1a2.htm"
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2155673"
+  },
+  {
+   "cik": 2111009,
+   "name": "American Ventures Acquisition Corp. I",
+   "tickers": [
+    "AVAC"
+   ],
+   "exchanges": [],
+   "sic": 6770,
+   "industry": "Blank Checks",
+   "sector": "Finance",
+   "kind": "spac",
+   "location": "FL",
+   "foreign": false,
+   "form": "S-1",
+   "stage": "amended",
+   "stalled": false,
+   "unpriced": false,
+   "first_filed": "2026-06-10",
+   "draft_date": "2026-04-08",
+   "amendments": 2,
+   "marketing": false,
+   "effective_date": null,
+   "listing_date": null,
+   "priced_date": null,
+   "withdrawn_date": null,
+   "last_activity": "2026-12-23",
+   "prior_attempts": 0,
+   "latest": {
+    "form": "S-1/A",
+    "date": "2026-12-23",
+    "url": "https://www.sec.gov/Archives/edgar/data/2111009/000121390026132051/ea0315467-s1a2_american.htm"
+   },
+   "filings": [
+    {
+     "form": "S-1",
+     "date": "2026-06-10",
+     "url": "https://www.sec.gov/Archives/edgar/data/2111009/000121390026066994/ea0293721-s1_american1.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-11-05",
+     "url": "https://www.sec.gov/Archives/edgar/data/2111009/000121390026116032/ea0307112-s1a1_american1.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-12-23",
+     "url": "https://www.sec.gov/Archives/edgar/data/2111009/000121390026132051/ea0315467-s1a2_american.htm"
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2111009"
+  },
   {
    "amendments": 8,
    "cik": 2065707,
@@ -3574,50 +3880,6 @@
     }
    ],
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=1741489"
-  },
-  {
-   "cik": 2155673,
-   "name": "Cashlin",
-   "tickers": [],
-   "exchanges": [],
-   "sic": 7372,
-   "industry": "Services-Prepackaged Software",
-   "sector": "Software and internet",
-   "kind": "company",
-   "location": "United Kingdom",
-   "foreign": true,
-   "form": "S-1",
-   "stage": "amended",
-   "stalled": false,
-   "unpriced": false,
-   "first_filed": "2026-10-15",
-   "draft_date": null,
-   "amendments": 1,
-   "marketing": false,
-   "effective_date": null,
-   "listing_date": null,
-   "priced_date": null,
-   "withdrawn_date": null,
-   "last_activity": "2026-12-07",
-   "prior_attempts": 0,
-   "latest": {
-    "form": "S-1/A",
-    "date": "2026-12-07",
-    "url": "https://www.sec.gov/Archives/edgar/data/2155673/000168316826009332/cashlin_s1a1.htm"
-   },
-   "filings": [
-    {
-     "form": "S-1",
-     "date": "2026-10-15",
-     "url": "https://www.sec.gov/Archives/edgar/data/2155673/000168316826007889/cashlin_ex107.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2026-12-07",
-     "url": "https://www.sec.gov/Archives/edgar/data/2155673/000168316826009332/cashlin_s1a1.htm"
-    }
-   ],
-   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2155673"
   },
   {
    "cik": 2074409,
@@ -8711,50 +8973,6 @@
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2073616"
   },
   {
-   "cik": 2111009,
-   "name": "American Ventures Acquisition Corp. I",
-   "tickers": [],
-   "exchanges": [],
-   "sic": 6770,
-   "industry": "Blank Checks",
-   "sector": "Finance",
-   "kind": "spac",
-   "location": "FL",
-   "foreign": false,
-   "form": "S-1",
-   "stage": "amended",
-   "stalled": false,
-   "unpriced": false,
-   "first_filed": "2026-06-10",
-   "draft_date": "2026-04-08",
-   "amendments": 1,
-   "marketing": false,
-   "effective_date": null,
-   "listing_date": null,
-   "priced_date": null,
-   "withdrawn_date": null,
-   "last_activity": "2026-11-05",
-   "prior_attempts": 0,
-   "latest": {
-    "form": "S-1/A",
-    "date": "2026-11-05",
-    "url": "https://www.sec.gov/Archives/edgar/data/2111009/000121390026116032/ea0307112-s1a1_american1.htm"
-   },
-   "filings": [
-    {
-     "form": "S-1",
-     "date": "2026-06-10",
-     "url": "https://www.sec.gov/Archives/edgar/data/2111009/000121390026066994/ea0293721-s1_american1.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2026-11-05",
-     "url": "https://www.sec.gov/Archives/edgar/data/2111009/000121390026116032/ea0307112-s1a1_american1.htm"
-    }
-   ],
-   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2111009"
-  },
-  {
    "amendments": 0,
    "cik": 2047713,
    "draft_date": "2025-01-03",
@@ -11255,55 +11473,6 @@
     }
    ],
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2151808"
-  },
-  {
-   "cik": 2130959,
-   "name": "RZ Wellness Ltd",
-   "tickers": [],
-   "exchanges": [],
-   "sic": 5122,
-   "industry": "Wholesale-Drugs, Proprietaries & Druggists' Sundries",
-   "sector": "Industrials",
-   "kind": "company",
-   "location": "Malaysia",
-   "foreign": true,
-   "form": "S-1",
-   "stage": "amended",
-   "stalled": false,
-   "unpriced": false,
-   "first_filed": "2026-07-20",
-   "draft_date": null,
-   "amendments": 2,
-   "marketing": false,
-   "effective_date": null,
-   "listing_date": null,
-   "priced_date": null,
-   "withdrawn_date": null,
-   "last_activity": "2026-10-16",
-   "prior_attempts": 0,
-   "latest": {
-    "form": "S-1/A",
-    "date": "2026-10-16",
-    "url": "https://www.sec.gov/Archives/edgar/data/2130959/000213095926000008/rz_s1a2.htm"
-   },
-   "filings": [
-    {
-     "form": "S-1",
-     "date": "2026-07-20",
-     "url": "https://www.sec.gov/Archives/edgar/data/2130959/000213095926000005/rz_s1.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2026-08-26",
-     "url": "https://www.sec.gov/Archives/edgar/data/2130959/000213095926000007/rz_s1a1.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2026-10-16",
-     "url": "https://www.sec.gov/Archives/edgar/data/2130959/000213095926000008/rz_s1a2.htm"
-    }
-   ],
-   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2130959"
   },
   {
    "cik": 2083345,
@@ -23924,104 +24093,6 @@
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2145384"
   },
   {
-   "cik": 1700844,
-   "name": "EvoAir Holdings Inc.",
-   "tickers": [
-    "EVOH"
-   ],
-   "exchanges": [
-    "OTC"
-   ],
-   "sic": 3585,
-   "industry": "Air-Cond & Warm Air Heatg Equip & Comm & Indl Refrig Equip",
-   "sector": "Industrials",
-   "kind": "company",
-   "location": "Malaysia",
-   "foreign": false,
-   "form": "S-1",
-   "stage": "effective",
-   "stalled": false,
-   "unpriced": true,
-   "first_filed": "2018-11-05",
-   "draft_date": null,
-   "amendments": 11,
-   "marketing": true,
-   "effective_date": "2019-02-11",
-   "listing_date": null,
-   "priced_date": null,
-   "withdrawn_date": null,
-   "last_activity": "2026-07-24",
-   "prior_attempts": 0,
-   "latest": {
-    "form": "S-1/A",
-    "date": "2026-07-24",
-    "url": "https://www.sec.gov/Archives/edgar/data/1700844/000149315226034502/forms-1a.htm"
-   },
-   "filings": [
-    {
-     "form": "EFFECT",
-     "date": "2019-02-11",
-     "url": "https://www.sec.gov/Archives/edgar/data/1700844/999999999519000157/xslEFFECTX01/primary_doc.xml"
-    },
-    {
-     "form": "S-1",
-     "date": "2023-11-28",
-     "url": "https://www.sec.gov/Archives/edgar/data/1700844/000149315223042908/forms-1.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2023-12-21",
-     "url": "https://www.sec.gov/Archives/edgar/data/1700844/000149315223045724/forms-1a.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2024-02-05",
-     "url": "https://www.sec.gov/Archives/edgar/data/1700844/000149315224004916/forms-1a.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2024-02-22",
-     "url": "https://www.sec.gov/Archives/edgar/data/1700844/000149315224007550/forms-1a.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2024-12-26",
-     "url": "https://www.sec.gov/Archives/edgar/data/1700844/000149315224052088/forms-1a.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2025-05-23",
-     "url": "https://www.sec.gov/Archives/edgar/data/1700844/000164117225012206/forms-1a.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2025-07-29",
-     "url": "https://www.sec.gov/Archives/edgar/data/1700844/000164117225021302/forms-1a.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2025-09-19",
-     "url": "https://www.sec.gov/Archives/edgar/data/1700844/000149315225014121/forms-1a.htm"
-    },
-    {
-     "form": "FWP",
-     "date": "2025-09-23",
-     "url": "https://www.sec.gov/Archives/edgar/data/1700844/000149315225014575/formfwp.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2025-11-12",
-     "url": "https://www.sec.gov/Archives/edgar/data/1700844/000149315225021812/forms-1a.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2026-07-24",
-     "url": "https://www.sec.gov/Archives/edgar/data/1700844/000149315226034502/forms-1a.htm"
-    }
-   ],
-   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=1700844"
-  },
-  {
    "cik": 1498148,
    "name": "Artificial Intelligence Technology Solutions Inc.",
    "tickers": [
@@ -30972,55 +31043,6 @@
     }
    ],
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2106762"
-  },
-  {
-   "cik": 2102972,
-   "name": "FF Global Holdings Ltd",
-   "tickers": [],
-   "exchanges": [],
-   "sic": 5099,
-   "industry": "Wholesale-Durable Goods, NEC",
-   "sector": "Industrials",
-   "kind": "company",
-   "location": "Singapore",
-   "foreign": true,
-   "form": "F-1",
-   "stage": "amended",
-   "stalled": false,
-   "unpriced": false,
-   "first_filed": "2026-03-17",
-   "draft_date": "2025-12-30",
-   "amendments": 2,
-   "marketing": false,
-   "effective_date": null,
-   "listing_date": null,
-   "priced_date": null,
-   "withdrawn_date": null,
-   "last_activity": "2026-06-03",
-   "prior_attempts": 0,
-   "latest": {
-    "form": "F-1/A",
-    "date": "2026-06-03",
-    "url": "https://www.sec.gov/Archives/edgar/data/2102972/000121390026064626/ea0267908-07.htm"
-   },
-   "filings": [
-    {
-     "form": "F-1",
-     "date": "2026-03-17",
-     "url": "https://www.sec.gov/Archives/edgar/data/2102972/000121390026028884/ea0267908-04.htm"
-    },
-    {
-     "form": "F-1/A",
-     "date": "2026-05-14",
-     "url": "https://www.sec.gov/Archives/edgar/data/2102972/000121390026056419/ea0267908-06.htm"
-    },
-    {
-     "form": "F-1/A",
-     "date": "2026-06-03",
-     "url": "https://www.sec.gov/Archives/edgar/data/2102972/000121390026064626/ea0267908-07.htm"
-    }
-   ],
-   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2102972"
   },
   {
    "amendments": 1,

@@ -2062,9 +2062,9 @@
   },
   "2130959": {
    "form": "S-1/A",
-   "date": "2026-10-16",
-   "url": "https://www.sec.gov/Archives/edgar/data/2130959/000213095926000008/rz_s1a2.htm",
-   "read": "2026-11-18",
+   "date": "2026-12-23",
+   "url": "https://www.sec.gov/Archives/edgar/data/2130959/000213095926000009/rz_s1a3.htm",
+   "read": "2026-12-23",
    "result": "not confirmed",
    "notes": [
     "no price range in this filing yet"
@@ -2103,9 +2103,9 @@
   },
   "2155673": {
    "form": "S-1/A",
-   "date": "2026-12-07",
-   "url": "https://www.sec.gov/Archives/edgar/data/2155673/000168316826009332/cashlin_s1a1.htm",
-   "read": "2026-12-08",
+   "date": "2026-12-23",
+   "url": "https://www.sec.gov/Archives/edgar/data/2155673/000168316826009746/cashlin_s1a2.htm",
+   "read": "2026-12-23",
    "result": "not confirmed",
    "notes": [
     "no price range in this filing yet"
@@ -2787,13 +2787,13 @@
   },
   "2102972": {
    "form": "F-1/A",
-   "date": "2026-06-03",
-   "url": "https://www.sec.gov/Archives/edgar/data/2102972/000121390026064626/ea0267908-07.htm",
-   "read": "2026-11-18",
+   "date": "2026-12-23",
+   "url": "https://www.sec.gov/Archives/edgar/data/2102972/000121390026132048/ea0267908-09.htm",
+   "read": "2026-12-23",
    "result": "not confirmed",
    "notes": [
     "the number of shares the company is selling is not stated the same way twice",
-    "near: ted june 3, 2026 ff global holdings ltd 6,250,000 class a ordinary shares being offered by the company this is an initial public offering of our class a ordinary shares, par value $0.00001 per share (the \"class a ordinary shares\"). we are offering, on a firm commitment basis, 6,2"
+    "near: ecember 22, 2026 ff global holdings ltd 6,250,000 class a ordinary shares being offered by the company this is an initial public offering of our class a ordinary shares, par value $0.00001 per share (the \"class a ordinary shares\"). we are offering, on a firm commitment basis, 6,2"
    ]
   },
   "2077714": {
