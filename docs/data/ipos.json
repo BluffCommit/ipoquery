@@ -404,7 +404,7 @@
     {
      "form": "S-1",
      "date": "2026-10-15",
-     "url": "https://www.sec.gov/Archives/edgar/data/2155673/000168316826007889/cashlin_ex107.htm"
+     "url": "https://www.sec.gov/Archives/edgar/data/2155673/000168316826007889/cashlin_s1.htm"
     },
     {
      "form": "S-1/A",
@@ -5161,7 +5161,7 @@
     {
      "form": "S-1",
      "date": "2026-07-29",
-     "url": "https://www.sec.gov/Archives/edgar/data/2142855/000121390026082502/ea029925801ex-fee.htm"
+     "url": "https://www.sec.gov/Archives/edgar/data/2142855/000121390026082502/ea0299258-01.htm"
     },
     {
      "form": "S-1/A",
@@ -19806,7 +19806,7 @@
     {
      "form": "S-1",
      "date": "2025-11-21",
-     "url": "https://www.sec.gov/Archives/edgar/data/1641631/000149315225024614/ex107.htm"
+     "url": "https://www.sec.gov/Archives/edgar/data/1641631/000149315225024614/forms-1.htm"
     },
     {
      "form": "S-1/A",
@@ -45521,11 +45521,9 @@
    "cik": 1593001,
    "name": "NightFood Holdings, Inc.",
    "tickers": [
-    "NGTF",
-    "NGTFD"
+    "NGTF"
    ],
    "exchanges": [
-    "OTC",
     "OTC"
    ],
    "sic": 3590,
