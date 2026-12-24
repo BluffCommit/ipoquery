@@ -560,6 +560,18 @@
    "name": "Quantum Space",
    "items": [],
    "problem": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  "2152921": {
+   "checked": "",
+   "name": "Rafex Gold",
+   "items": [],
+   "problem": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  "1898722": {
+   "checked": "",
+   "name": "Modern Mining Technology",
+   "items": [],
+   "problem": "HTTPError: HTTP Error 429: Too Many Requests"
   }
  }
 }

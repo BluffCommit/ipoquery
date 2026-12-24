@@ -866,22 +866,12 @@
   },
   "2141583": {
    "form": "S-1/A",
-   "date": "2026-11-09",
-   "url": "https://www.sec.gov/Archives/edgar/data/2141583/000110465926124074/tmq-20261109xs1a.htm",
-   "read": "2026-11-18",
-   "result": "read",
-   "found": {
-    "low": 11.0,
-    "high": 13.0,
-    "holder_shares": 0,
-    "company_shares": 16666667
-   },
-   "left_out": [
-    "the shares sold would be more than 60% of the company, which suggests a share class is missing from the count",
-    "the financial statements are printed in the filing but not tagged, and the printed ones have not been read yet"
-   ],
+   "date": "2026-12-23",
+   "url": "https://www.sec.gov/Archives/edgar/data/2141583/000110465926140673/tmq-20261223xs1a.htm",
+   "read": "2026-12-24",
+   "result": "not confirmed",
    "notes": [
-    "company facts file: the financial statements are not tagged with an operating or net result"
+    "no price range in this filing yet"
    ]
   },
   "2123920": {
@@ -1365,10 +1355,10 @@
    ]
   },
   "2152921": {
-   "form": "S-1",
-   "date": "2026-09-10",
-   "url": "https://www.sec.gov/Archives/edgar/data/2152921/000168316826007060/rafex_s1.htm",
-   "read": "2026-11-18",
+   "form": "S-1/A",
+   "date": "2026-12-23",
+   "url": "https://www.sec.gov/Archives/edgar/data/2152921/000168316826009778/rafex_s1a1.htm",
+   "read": "2026-12-24",
    "result": "not confirmed",
    "notes": [
     "no price range in this filing yet"
@@ -3674,6 +3664,36 @@
    "date": "2026-12-21",
    "url": "https://www.sec.gov/Archives/edgar/data/2005295/000121390026131464/ea0307798-04.htm",
    "read": "2026-12-23",
+   "result": "not confirmed",
+   "notes": [
+    "no price range in this filing yet"
+   ]
+  },
+  "1898722": {
+   "form": "F-1",
+   "date": "2026-12-22",
+   "url": "https://www.sec.gov/Archives/edgar/data/1898722/000121390026131957/ea0315830-f1_modern.htm",
+   "read": "2026-12-24",
+   "result": "not confirmed",
+   "notes": [
+    "no price range in this filing yet"
+   ]
+  },
+  "2171217": {
+   "form": "S-1",
+   "date": "2026-12-22",
+   "url": "https://www.sec.gov/Archives/edgar/data/2171217/000217121726000002/yijia_s1.htm",
+   "read": "2026-12-24",
+   "result": "not confirmed",
+   "notes": [
+    "no price range in this filing yet"
+   ]
+  },
+  "2165147": {
+   "form": "S-1",
+   "date": "2026-12-22",
+   "url": "https://www.sec.gov/Archives/edgar/data/2165147/000121390026131505/ea0312584-02.htm",
+   "read": "2026-12-24",
    "result": "not confirmed",
    "notes": [
     "no price range in this filing yet"

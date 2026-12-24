@@ -1,14 +1,169 @@
 {
  "source": "SEC EDGAR",
- "data_changed": "2026-12-23",
+ "data_changed": "2026-12-24",
  "counts": {
-  "amended": 234,
+  "amended": 237,
   "effective": 166,
-  "withdrawn": 56,
   "filed": 127,
+  "withdrawn": 56,
   "priced": 314
  },
  "ipos": [
+  {
+   "cik": 2158471,
+   "name": "Winklevoss Zcash ETF",
+   "tickers": [
+    "WINK"
+   ],
+   "exchanges": [],
+   "sic": 6221,
+   "industry": "Commodity Contracts Brokers & Dealers",
+   "sector": "Finance",
+   "kind": "fund",
+   "location": "DE",
+   "foreign": false,
+   "form": "S-1",
+   "stage": "amended",
+   "stalled": false,
+   "unpriced": false,
+   "first_filed": "2026-10-06",
+   "draft_date": null,
+   "amendments": 1,
+   "marketing": false,
+   "effective_date": null,
+   "listing_date": null,
+   "priced_date": null,
+   "withdrawn_date": null,
+   "last_activity": "2026-12-23",
+   "prior_attempts": 0,
+   "latest": {
+    "form": "S-1/A",
+    "date": "2026-12-23",
+    "url": "https://www.sec.gov/Archives/edgar/data/2158471/000110465926140643/tm2626975-2_s1a.htm"
+   },
+   "filings": [
+    {
+     "form": "S-1",
+     "date": "2026-10-06",
+     "url": "https://www.sec.gov/Archives/edgar/data/2158471/000110465926113940/tm2626975-1_s1.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-12-23",
+     "url": "https://www.sec.gov/Archives/edgar/data/2158471/000110465926140643/tm2626975-2_s1a.htm"
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2158471"
+  },
+  {
+   "cik": 2141583,
+   "name": "Rezera Inc.",
+   "tickers": [
+    "RZRA"
+   ],
+   "exchanges": [],
+   "sic": 2834,
+   "industry": "Pharmaceutical Preparations",
+   "sector": "Biotech and pharma",
+   "kind": "company",
+   "location": "MA",
+   "foreign": false,
+   "form": "S-1",
+   "stage": "amended",
+   "stalled": false,
+   "unpriced": false,
+   "first_filed": "2026-10-21",
+   "draft_date": "2026-07-07",
+   "amendments": 3,
+   "marketing": false,
+   "effective_date": null,
+   "listing_date": "2026-11-06",
+   "priced_date": null,
+   "withdrawn_date": null,
+   "last_activity": "2026-12-23",
+   "prior_attempts": 0,
+   "latest": {
+    "form": "S-1/A",
+    "date": "2026-12-23",
+    "url": "https://www.sec.gov/Archives/edgar/data/2141583/000110465926140673/tmq-20261223xs1a.htm"
+   },
+   "filings": [
+    {
+     "form": "S-1",
+     "date": "2026-10-21",
+     "url": "https://www.sec.gov/Archives/edgar/data/2141583/000110465926117853/tmq-20261021xdrsa.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-11-05",
+     "url": "https://www.sec.gov/Archives/edgar/data/2141583/000110465926122953/tmq-20261105xs1.htm"
+    },
+    {
+     "form": "8-A12B",
+     "date": "2026-11-06",
+     "url": "https://www.sec.gov/Archives/edgar/data/2141583/000110465926123866/tmb-20261106x8a12b.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-11-09",
+     "url": "https://www.sec.gov/Archives/edgar/data/2141583/000110465926124074/tmq-20261109xs1a.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-12-23",
+     "url": "https://www.sec.gov/Archives/edgar/data/2141583/000110465926140673/tmq-20261223xs1a.htm"
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2141583"
+  },
+  {
+   "cik": 2152921,
+   "name": "Rafex Gold Corp.",
+   "tickers": [
+    "RAFX"
+   ],
+   "exchanges": [
+    "OTC"
+   ],
+   "sic": 1040,
+   "industry": "Gold and Silver Ores",
+   "sector": "Energy and utilities",
+   "kind": "company",
+   "location": "WY",
+   "foreign": false,
+   "form": "S-1",
+   "stage": "amended",
+   "stalled": false,
+   "unpriced": false,
+   "first_filed": "2026-09-10",
+   "draft_date": null,
+   "amendments": 1,
+   "marketing": false,
+   "effective_date": null,
+   "listing_date": null,
+   "priced_date": null,
+   "withdrawn_date": null,
+   "last_activity": "2026-12-23",
+   "prior_attempts": 0,
+   "latest": {
+    "form": "S-1/A",
+    "date": "2026-12-23",
+    "url": "https://www.sec.gov/Archives/edgar/data/2152921/000168316826009778/rafex_s1a1.htm"
+   },
+   "filings": [
+    {
+     "form": "S-1",
+     "date": "2026-09-10",
+     "url": "https://www.sec.gov/Archives/edgar/data/2152921/000168316826007060/rafex_s1.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-12-23",
+     "url": "https://www.sec.gov/Archives/edgar/data/2152921/000168316826009778/rafex_s1a1.htm"
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2152921"
+  },
   {
    "cik": 2130959,
    "name": "RZ Wellness Ltd",
@@ -316,6 +471,128 @@
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2111009"
   },
   {
+   "cik": 2171217,
+   "name": "YIJIA HOLDINGS INC.",
+   "tickers": [],
+   "exchanges": [],
+   "sic": 0,
+   "industry": "",
+   "sector": "Not yet classified",
+   "kind": "company",
+   "location": "China",
+   "foreign": true,
+   "form": "S-1",
+   "stage": "filed",
+   "stalled": false,
+   "unpriced": false,
+   "first_filed": "2026-12-22",
+   "draft_date": null,
+   "amendments": 0,
+   "marketing": false,
+   "effective_date": null,
+   "listing_date": null,
+   "priced_date": null,
+   "withdrawn_date": null,
+   "last_activity": "2026-12-22",
+   "prior_attempts": 0,
+   "latest": {
+    "form": "S-1",
+    "date": "2026-12-22",
+    "url": "https://www.sec.gov/Archives/edgar/data/2171217/000217121726000002/yijia_s1.htm"
+   },
+   "filings": [
+    {
+     "form": "S-1",
+     "date": "2026-12-22",
+     "url": "https://www.sec.gov/Archives/edgar/data/2171217/000217121726000002/yijia_s1.htm"
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2171217"
+  },
+  {
+   "cik": 1898722,
+   "name": "Modern Mining Technology Corp.",
+   "tickers": [
+    "MDRN"
+   ],
+   "exchanges": [
+    "NYSE"
+   ],
+   "sic": 4953,
+   "industry": "Refuse Systems",
+   "sector": "Energy and utilities",
+   "kind": "company",
+   "location": "British Columbia, Canada",
+   "foreign": true,
+   "form": "F-1",
+   "stage": "amended",
+   "stalled": false,
+   "unpriced": false,
+   "first_filed": "2023-06-09",
+   "draft_date": "2022-11-10",
+   "amendments": 5,
+   "marketing": false,
+   "effective_date": null,
+   "listing_date": "2026-11-05",
+   "priced_date": null,
+   "withdrawn_date": null,
+   "last_activity": "2026-12-22",
+   "prior_attempts": 0,
+   "latest": {
+    "form": "F-1",
+    "date": "2026-12-22",
+    "url": "https://www.sec.gov/Archives/edgar/data/1898722/000121390026131957/ea0315830-f1_modern.htm"
+   },
+   "filings": [
+    {
+     "form": "F-1",
+     "date": "2023-06-09",
+     "url": "https://www.sec.gov/Archives/edgar/data/1898722/000121390023047597/ff12023_modernmining.htm"
+    },
+    {
+     "form": "F-1/A",
+     "date": "2023-07-25",
+     "url": "https://www.sec.gov/Archives/edgar/data/1898722/000121390023059717/ff12023a1_modern.htm"
+    },
+    {
+     "form": "F-1/A",
+     "date": "2023-08-07",
+     "url": "https://www.sec.gov/Archives/edgar/data/1898722/000121390023064103/ff12023a2_modernmining.htm"
+    },
+    {
+     "form": "F-1/A",
+     "date": "2023-08-16",
+     "url": "https://www.sec.gov/Archives/edgar/data/1898722/000121390023068085/ea183675-f1a3_modern.htm"
+    },
+    {
+     "form": "F-1/A",
+     "date": "2023-12-21",
+     "url": "https://www.sec.gov/Archives/edgar/data/1898722/000121390023097733/ff12023a4_modern.htm"
+    },
+    {
+     "form": "F-1/A",
+     "date": "2024-02-13",
+     "url": "https://www.sec.gov/Archives/edgar/data/1898722/000121390024013022/ff12024a5_modernmining.htm"
+    },
+    {
+     "form": "8-A12B",
+     "date": "2026-11-05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1898722/000121390026116102/ea0311027-8a12b_modern.htm"
+    },
+    {
+     "form": "CERT",
+     "date": "2026-11-05",
+     "url": "https://www.sec.gov/Archives/edgar/data/1898722/000114331326000053/MDRN110526.pdf"
+    },
+    {
+     "form": "F-1",
+     "date": "2026-12-22",
+     "url": "https://www.sec.gov/Archives/edgar/data/1898722/000121390026131957/ea0315830-f1_modern.htm"
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=1898722"
+  },
+  {
    "amendments": 8,
    "cik": 2065707,
    "draft_date": "2025-04-25",
@@ -495,6 +772,45 @@
     }
    ],
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2108686"
+  },
+  {
+   "cik": 2165147,
+   "name": "Beauty Star Inc.",
+   "tickers": [],
+   "exchanges": [],
+   "sic": 7822,
+   "industry": "Services-Motion Picture & Video Tape Distribution",
+   "sector": "Telecom and media",
+   "kind": "company",
+   "location": "Singapore",
+   "foreign": true,
+   "form": "S-1",
+   "stage": "filed",
+   "stalled": false,
+   "unpriced": false,
+   "first_filed": "2026-12-22",
+   "draft_date": "2026-11-18",
+   "amendments": 0,
+   "marketing": false,
+   "effective_date": null,
+   "listing_date": null,
+   "priced_date": null,
+   "withdrawn_date": null,
+   "last_activity": "2026-12-22",
+   "prior_attempts": 0,
+   "latest": {
+    "form": "S-1",
+    "date": "2026-12-22",
+    "url": "https://www.sec.gov/Archives/edgar/data/2165147/000121390026131505/ea0312584-02.htm"
+   },
+   "filings": [
+    {
+     "form": "S-1",
+     "date": "2026-12-22",
+     "url": "https://www.sec.gov/Archives/edgar/data/2165147/000121390026131505/ea0312584-02.htm"
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2165147"
   },
   {
    "cik": 1976923,
@@ -6232,7 +6548,7 @@
    "form": "F-1",
    "stage": "effective",
    "stalled": false,
-   "unpriced": false,
+   "unpriced": true,
    "first_filed": "2026-11-10",
    "draft_date": "2025-01-28",
    "amendments": 1,
@@ -6322,7 +6638,7 @@
    "form": "F-1",
    "stage": "effective",
    "stalled": false,
-   "unpriced": false,
+   "unpriced": true,
    "first_filed": "2026-11-10",
    "draft_date": "2025-01-28",
    "amendments": 1,
@@ -8432,62 +8748,6 @@
     }
    ],
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2114145"
-  },
-  {
-   "cik": 2141583,
-   "name": "Rezera Inc.",
-   "tickers": [
-    "RZRA"
-   ],
-   "exchanges": [],
-   "sic": 2834,
-   "industry": "Pharmaceutical Preparations",
-   "sector": "Biotech and pharma",
-   "kind": "company",
-   "location": "MA",
-   "foreign": false,
-   "form": "S-1",
-   "stage": "amended",
-   "stalled": false,
-   "unpriced": false,
-   "first_filed": "2026-10-21",
-   "draft_date": "2026-07-07",
-   "amendments": 2,
-   "marketing": false,
-   "effective_date": null,
-   "listing_date": "2026-11-06",
-   "priced_date": null,
-   "withdrawn_date": null,
-   "last_activity": "2026-11-09",
-   "prior_attempts": 0,
-   "latest": {
-    "form": "S-1/A",
-    "date": "2026-11-09",
-    "url": "https://www.sec.gov/Archives/edgar/data/2141583/000110465926124074/tmq-20261109xs1a.htm"
-   },
-   "filings": [
-    {
-     "form": "S-1",
-     "date": "2026-10-21",
-     "url": "https://www.sec.gov/Archives/edgar/data/2141583/000110465926117853/tmq-20261021xdrsa.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2026-11-05",
-     "url": "https://www.sec.gov/Archives/edgar/data/2141583/000110465926122953/tmq-20261105xs1.htm"
-    },
-    {
-     "form": "8-A12B",
-     "date": "2026-11-06",
-     "url": "https://www.sec.gov/Archives/edgar/data/2141583/000110465926123866/tmb-20261106x8a12b.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2026-11-09",
-     "url": "https://www.sec.gov/Archives/edgar/data/2141583/000110465926124074/tmq-20261109xs1a.htm"
-    }
-   ],
-   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2141583"
   },
   {
    "cik": 2092592,
@@ -13272,47 +13532,6 @@
    "withdrawn_date": "2026-10-07"
   },
   {
-   "cik": 2158471,
-   "name": "Winklevoss Zcash ETF",
-   "tickers": [
-    "WINK"
-   ],
-   "exchanges": [],
-   "sic": 0,
-   "industry": "",
-   "sector": "Not yet classified",
-   "kind": "fund",
-   "location": "DE",
-   "foreign": false,
-   "form": "S-1",
-   "stage": "filed",
-   "stalled": false,
-   "unpriced": false,
-   "first_filed": "2026-10-06",
-   "draft_date": null,
-   "amendments": 0,
-   "marketing": false,
-   "effective_date": null,
-   "listing_date": null,
-   "priced_date": null,
-   "withdrawn_date": null,
-   "last_activity": "2026-10-06",
-   "prior_attempts": 0,
-   "latest": {
-    "form": "S-1",
-    "date": "2026-10-06",
-    "url": "https://www.sec.gov/Archives/edgar/data/2158471/000110465926113940/tm2626975-1_s1.htm"
-   },
-   "filings": [
-    {
-     "form": "S-1",
-     "date": "2026-10-06",
-     "url": "https://www.sec.gov/Archives/edgar/data/2158471/000110465926113940/tm2626975-1_s1.htm"
-    }
-   ],
-   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2158471"
-  },
-  {
    "cik": 2112466,
    "name": "Silentium Ltd.",
    "tickers": [
@@ -17760,49 +17979,6 @@
     }
    ],
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=1631463"
-  },
-  {
-   "cik": 2152921,
-   "name": "Rafex Gold Corp.",
-   "tickers": [
-    "RAFX"
-   ],
-   "exchanges": [
-    "OTC"
-   ],
-   "sic": 1040,
-   "industry": "Gold and Silver Ores",
-   "sector": "Energy and utilities",
-   "kind": "company",
-   "location": "WY",
-   "foreign": false,
-   "form": "S-1",
-   "stage": "filed",
-   "stalled": false,
-   "unpriced": false,
-   "first_filed": "2026-09-10",
-   "draft_date": null,
-   "amendments": 0,
-   "marketing": false,
-   "effective_date": null,
-   "listing_date": null,
-   "priced_date": null,
-   "withdrawn_date": null,
-   "last_activity": "2026-09-10",
-   "prior_attempts": 0,
-   "latest": {
-    "form": "S-1",
-    "date": "2026-09-10",
-    "url": "https://www.sec.gov/Archives/edgar/data/2152921/000168316826007060/rafex_s1.htm"
-   },
-   "filings": [
-    {
-     "form": "S-1",
-     "date": "2026-09-10",
-     "url": "https://www.sec.gov/Archives/edgar/data/2152921/000168316826007060/rafex_s1.htm"
-    }
-   ],
-   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2152921"
   },
   {
    "amendments": 0,

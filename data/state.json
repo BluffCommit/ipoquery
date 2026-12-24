@@ -9723,6 +9723,89 @@
    "unpriced": false,
    "withdrawn_date": null
   },
+  "1898722": {
+   "amendments": 5,
+   "cik": 1898722,
+   "draft_date": "2022-11-10",
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=1898722",
+   "effective_date": null,
+   "exchanges": [
+    "NYSE"
+   ],
+   "filings": [
+    {
+     "date": "2023-06-09",
+     "form": "F-1",
+     "url": "https://www.sec.gov/Archives/edgar/data/1898722/000121390023047597/ff12023_modernmining.htm"
+    },
+    {
+     "date": "2023-07-25",
+     "form": "F-1/A",
+     "url": "https://www.sec.gov/Archives/edgar/data/1898722/000121390023059717/ff12023a1_modern.htm"
+    },
+    {
+     "date": "2023-08-07",
+     "form": "F-1/A",
+     "url": "https://www.sec.gov/Archives/edgar/data/1898722/000121390023064103/ff12023a2_modernmining.htm"
+    },
+    {
+     "date": "2023-08-16",
+     "form": "F-1/A",
+     "url": "https://www.sec.gov/Archives/edgar/data/1898722/000121390023068085/ea183675-f1a3_modern.htm"
+    },
+    {
+     "date": "2023-12-21",
+     "form": "F-1/A",
+     "url": "https://www.sec.gov/Archives/edgar/data/1898722/000121390023097733/ff12023a4_modern.htm"
+    },
+    {
+     "date": "2024-02-13",
+     "form": "F-1/A",
+     "url": "https://www.sec.gov/Archives/edgar/data/1898722/000121390024013022/ff12024a5_modernmining.htm"
+    },
+    {
+     "date": "2026-11-05",
+     "form": "8-A12B",
+     "url": "https://www.sec.gov/Archives/edgar/data/1898722/000121390026116102/ea0311027-8a12b_modern.htm"
+    },
+    {
+     "date": "2026-11-05",
+     "form": "CERT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1898722/000114331326000053/MDRN110526.pdf"
+    },
+    {
+     "date": "2026-12-22",
+     "form": "F-1",
+     "url": "https://www.sec.gov/Archives/edgar/data/1898722/000121390026131957/ea0315830-f1_modern.htm"
+    }
+   ],
+   "first_filed": "2023-06-09",
+   "foreign": true,
+   "form": "F-1",
+   "industry": "Refuse Systems",
+   "kind": "company",
+   "last_activity": "2026-12-22",
+   "latest": {
+    "date": "2026-12-22",
+    "form": "F-1",
+    "url": "https://www.sec.gov/Archives/edgar/data/1898722/000121390026131957/ea0315830-f1_modern.htm"
+   },
+   "listing_date": "2026-11-05",
+   "location": "British Columbia, Canada",
+   "marketing": false,
+   "name": "Modern Mining Technology Corp.",
+   "priced_date": null,
+   "prior_attempts": 0,
+   "sector": "Energy and utilities",
+   "sic": 4953,
+   "stage": "amended",
+   "stalled": false,
+   "tickers": [
+    "MDRN"
+   ],
+   "unpriced": false,
+   "withdrawn_date": null
+  },
   "1900851": {
    "amendments": 5,
    "cik": 1900851,
@@ -19153,7 +19236,7 @@
    "tickers": [
     "EUEV"
    ],
-   "unpriced": false,
+   "unpriced": true,
    "withdrawn_date": null
   },
   "2048803": {
@@ -19285,7 +19368,7 @@
    "stage": "effective",
    "stalled": false,
    "tickers": [],
-   "unpriced": false,
+   "unpriced": true,
    "withdrawn_date": null
   },
   "2049323": {
@@ -54573,7 +54656,7 @@
    "withdrawn_date": null
   },
   "2141583": {
-   "amendments": 2,
+   "amendments": 3,
    "cik": 2141583,
    "draft_date": "2026-07-07",
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2141583",
@@ -54599,6 +54682,11 @@
      "date": "2026-11-09",
      "form": "S-1/A",
      "url": "https://www.sec.gov/Archives/edgar/data/2141583/000110465926124074/tmq-20261109xs1a.htm"
+    },
+    {
+     "date": "2026-12-23",
+     "form": "S-1/A",
+     "url": "https://www.sec.gov/Archives/edgar/data/2141583/000110465926140673/tmq-20261223xs1a.htm"
     }
    ],
    "first_filed": "2026-10-21",
@@ -54606,11 +54694,11 @@
    "form": "S-1",
    "industry": "Pharmaceutical Preparations",
    "kind": "company",
-   "last_activity": "2026-11-09",
+   "last_activity": "2026-12-23",
    "latest": {
-    "date": "2026-11-09",
+    "date": "2026-12-23",
     "form": "S-1/A",
-    "url": "https://www.sec.gov/Archives/edgar/data/2141583/000110465926124074/tmq-20261109xs1a.htm"
+    "url": "https://www.sec.gov/Archives/edgar/data/2141583/000110465926140673/tmq-20261223xs1a.htm"
    },
    "listing_date": "2026-11-06",
    "location": "MA",
@@ -56892,7 +56980,7 @@
    "withdrawn_date": null
   },
   "2152921": {
-   "amendments": 0,
+   "amendments": 1,
    "cik": 2152921,
    "draft_date": null,
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2152921",
@@ -56905,6 +56993,11 @@
      "date": "2026-09-10",
      "form": "S-1",
      "url": "https://www.sec.gov/Archives/edgar/data/2152921/000168316826007060/rafex_s1.htm"
+    },
+    {
+     "date": "2026-12-23",
+     "form": "S-1/A",
+     "url": "https://www.sec.gov/Archives/edgar/data/2152921/000168316826009778/rafex_s1a1.htm"
     }
    ],
    "first_filed": "2026-09-10",
@@ -56912,11 +57005,11 @@
    "form": "S-1",
    "industry": "Gold and Silver Ores",
    "kind": "company",
-   "last_activity": "2026-09-10",
+   "last_activity": "2026-12-23",
    "latest": {
-    "date": "2026-09-10",
-    "form": "S-1",
-    "url": "https://www.sec.gov/Archives/edgar/data/2152921/000168316826007060/rafex_s1.htm"
+    "date": "2026-12-23",
+    "form": "S-1/A",
+    "url": "https://www.sec.gov/Archives/edgar/data/2152921/000168316826009778/rafex_s1a1.htm"
    },
    "listing_date": null,
    "location": "WY",
@@ -56926,7 +57019,7 @@
    "prior_attempts": 0,
    "sector": "Energy and utilities",
    "sic": 1040,
-   "stage": "filed",
+   "stage": "amended",
    "stalled": false,
    "tickers": [
     "RAFX"
@@ -57478,7 +57571,7 @@
    "withdrawn_date": null
   },
   "2158471": {
-   "amendments": 0,
+   "amendments": 1,
    "cik": 2158471,
    "draft_date": null,
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2158471",
@@ -57489,18 +57582,23 @@
      "date": "2026-10-06",
      "form": "S-1",
      "url": "https://www.sec.gov/Archives/edgar/data/2158471/000110465926113940/tm2626975-1_s1.htm"
+    },
+    {
+     "date": "2026-12-23",
+     "form": "S-1/A",
+     "url": "https://www.sec.gov/Archives/edgar/data/2158471/000110465926140643/tm2626975-2_s1a.htm"
     }
    ],
    "first_filed": "2026-10-06",
    "foreign": false,
    "form": "S-1",
-   "industry": "",
+   "industry": "Commodity Contracts Brokers & Dealers",
    "kind": "fund",
-   "last_activity": "2026-10-06",
+   "last_activity": "2026-12-23",
    "latest": {
-    "date": "2026-10-06",
-    "form": "S-1",
-    "url": "https://www.sec.gov/Archives/edgar/data/2158471/000110465926113940/tm2626975-1_s1.htm"
+    "date": "2026-12-23",
+    "form": "S-1/A",
+    "url": "https://www.sec.gov/Archives/edgar/data/2158471/000110465926140643/tm2626975-2_s1a.htm"
    },
    "listing_date": null,
    "location": "DE",
@@ -57508,9 +57606,9 @@
    "name": "Winklevoss Zcash ETF",
    "priced_date": null,
    "prior_attempts": 0,
-   "sector": "Not yet classified",
-   "sic": 0,
-   "stage": "filed",
+   "sector": "Finance",
+   "sic": 6221,
+   "stage": "amended",
    "stalled": false,
    "tickers": [
     "WINK"
@@ -58201,6 +58299,45 @@
    "unpriced": false,
    "withdrawn_date": null
   },
+  "2165147": {
+   "amendments": 0,
+   "cik": 2165147,
+   "draft_date": "2026-11-18",
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2165147",
+   "effective_date": null,
+   "exchanges": [],
+   "filings": [
+    {
+     "date": "2026-12-22",
+     "form": "S-1",
+     "url": "https://www.sec.gov/Archives/edgar/data/2165147/000121390026131505/ea0312584-02.htm"
+    }
+   ],
+   "first_filed": "2026-12-22",
+   "foreign": true,
+   "form": "S-1",
+   "industry": "Services-Motion Picture & Video Tape Distribution",
+   "kind": "company",
+   "last_activity": "2026-12-22",
+   "latest": {
+    "date": "2026-12-22",
+    "form": "S-1",
+    "url": "https://www.sec.gov/Archives/edgar/data/2165147/000121390026131505/ea0312584-02.htm"
+   },
+   "listing_date": null,
+   "location": "Singapore",
+   "marketing": false,
+   "name": "Beauty Star Inc.",
+   "priced_date": null,
+   "prior_attempts": 0,
+   "sector": "Telecom and media",
+   "sic": 7822,
+   "stage": "filed",
+   "stalled": false,
+   "tickers": [],
+   "unpriced": false,
+   "withdrawn_date": null
+  },
   "2166322": {
    "amendments": 0,
    "cik": 2166322,
@@ -58396,6 +58533,45 @@
    "unpriced": false,
    "withdrawn_date": null
   },
+  "2171217": {
+   "amendments": 0,
+   "cik": 2171217,
+   "draft_date": null,
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2171217",
+   "effective_date": null,
+   "exchanges": [],
+   "filings": [
+    {
+     "date": "2026-12-22",
+     "form": "S-1",
+     "url": "https://www.sec.gov/Archives/edgar/data/2171217/000217121726000002/yijia_s1.htm"
+    }
+   ],
+   "first_filed": "2026-12-22",
+   "foreign": true,
+   "form": "S-1",
+   "industry": "",
+   "kind": "company",
+   "last_activity": "2026-12-22",
+   "latest": {
+    "date": "2026-12-22",
+    "form": "S-1",
+    "url": "https://www.sec.gov/Archives/edgar/data/2171217/000217121726000002/yijia_s1.htm"
+   },
+   "listing_date": null,
+   "location": "China",
+   "marketing": false,
+   "name": "YIJIA HOLDINGS INC.",
+   "priced_date": null,
+   "prior_attempts": 0,
+   "sector": "Not yet classified",
+   "sic": 0,
+   "stage": "filed",
+   "stalled": false,
+   "tickers": [],
+   "unpriced": false,
+   "withdrawn_date": null
+  },
   "715837": {
    "amendments": 0,
    "cik": 715837,
@@ -58574,7 +58750,7 @@
    "withdrawn_date": "2026-09-16"
   }
  },
- "index_day": "2026-12-23",
+ "index_day": "2026-12-24",
  "quarters_done": [
   "2025Q4",
   "2026Q1",
@@ -60484,6 +60660,10 @@
   },
   "2130606": {
    "name": "Obsidian Therapeutics, Inc.",
+   "reason": "already_public"
+  },
+  "2140859": {
+   "name": "Talawar Tx Inc.",
    "reason": "already_public"
   },
   "2143673": {
