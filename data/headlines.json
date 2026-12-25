@@ -485,7 +485,7 @@
    "checked": "",
    "name": "MED-X",
    "items": [],
-   "problem": "One or more of your keywords contained an illegal character. To use a dash in a word, place it in quotes like \"f-16\"."
+   "problem": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "1670747": {
    "checked": "2026-12-18T05:40",
@@ -533,10 +533,9 @@
    "items": []
   },
   "1966126": {
-   "checked": "",
+   "checked": "2026-12-25T10:52",
    "name": "NuvOx Therapeutics",
-   "items": [],
-   "problem": "HTTPError: HTTP Error 429: Too Many Requests"
+   "items": []
   },
   "2084031": {
    "checked": "",
@@ -545,10 +544,9 @@
    "problem": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "2039072": {
-   "checked": "",
+   "checked": "2026-12-25T10:52",
    "name": "DAVION HEALTHCARE",
-   "items": [],
-   "problem": "HTTPError: HTTP Error 429: Too Many Requests"
+   "items": []
   },
   "1976923": {
    "checked": "2026-12-23T10:31",
@@ -567,8 +565,36 @@
    "items": []
   },
   "1898722": {
-   "checked": "",
+   "checked": "2026-12-25T10:52",
    "name": "Modern Mining Technology",
+   "items": []
+  },
+  "1934387": {
+   "checked": "",
+   "name": "CGL Logistics",
+   "items": [],
+   "problem": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  "2159678": {
+   "checked": "2026-12-25T10:52",
+   "name": "Apex Treasury Corp II",
+   "items": []
+  },
+  "1834868": {
+   "checked": "",
+   "name": "Alternative Ballistics",
+   "items": [],
+   "problem": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  "2120528": {
+   "checked": "",
+   "name": "Kainan",
+   "items": [],
+   "problem": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  "2132065": {
+   "checked": "",
+   "name": "Centinel Spine Holdco",
    "items": [],
    "problem": "HTTPError: HTTP Error 429: Too Many Requests"
   }
