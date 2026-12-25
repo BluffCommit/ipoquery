@@ -3698,6 +3698,36 @@
    "notes": [
     "no price range in this filing yet"
    ]
+  },
+  "2107094": {
+   "form": "S-1",
+   "date": "2026-12-23",
+   "url": "https://www.sec.gov/Archives/edgar/data/2107094/000121390026132380/ea0272204-06.htm",
+   "read": "2026-12-25",
+   "result": "not confirmed",
+   "notes": [
+    "no price range in this filing yet"
+   ]
+  },
+  "2151855": {
+   "form": "F-1",
+   "date": "2026-12-23",
+   "url": "https://www.sec.gov/Archives/edgar/data/2151855/000121390026132543/ea0304696-05.htm",
+   "read": "2026-12-25",
+   "result": "not confirmed",
+   "notes": [
+    "no price range in this filing yet"
+   ]
+  },
+  "2110730": {
+   "form": "F-1",
+   "date": "2026-12-23",
+   "url": "https://www.sec.gov/Archives/edgar/data/2110730/000153949726003407/n5655_x8-f1.htm",
+   "read": "2026-12-25",
+   "result": "not confirmed",
+   "notes": [
+    "no price range in this filing yet"
+   ]
   }
  }
 }

@@ -1,10 +1,10 @@
 {
  "source": "SEC EDGAR",
- "data_changed": "2026-12-24",
+ "data_changed": "2026-12-25",
  "counts": {
-  "amended": 237,
+  "amended": 238,
+  "filed": 130,
   "effective": 166,
-  "filed": 127,
   "withdrawn": 56,
   "priced": 314
  },
@@ -117,6 +117,45 @@
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2141583"
   },
   {
+   "cik": 2107094,
+   "name": "ReadySpaces Industrial Growth Partners, Inc.",
+   "tickers": [],
+   "exchanges": [],
+   "sic": 4220,
+   "industry": "Public Warehousing & Storage",
+   "sector": "Industrials",
+   "kind": "company",
+   "location": "VA",
+   "foreign": false,
+   "form": "S-1",
+   "stage": "filed",
+   "stalled": false,
+   "unpriced": false,
+   "first_filed": "2026-12-23",
+   "draft_date": "2026-03-25",
+   "amendments": 0,
+   "marketing": false,
+   "effective_date": null,
+   "listing_date": null,
+   "priced_date": null,
+   "withdrawn_date": null,
+   "last_activity": "2026-12-23",
+   "prior_attempts": 0,
+   "latest": {
+    "form": "S-1",
+    "date": "2026-12-23",
+    "url": "https://www.sec.gov/Archives/edgar/data/2107094/000121390026132380/ea0272204-06.htm"
+   },
+   "filings": [
+    {
+     "form": "S-1",
+     "date": "2026-12-23",
+     "url": "https://www.sec.gov/Archives/edgar/data/2107094/000121390026132380/ea0272204-06.htm"
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2107094"
+  },
+  {
    "cik": 2152921,
    "name": "Rafex Gold Corp.",
    "tickers": [
@@ -217,6 +256,84 @@
     }
    ],
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2130959"
+  },
+  {
+   "cik": 2151855,
+   "name": "IntelliCloud Warehouse Holdings Ltd.",
+   "tickers": [],
+   "exchanges": [],
+   "sic": 4220,
+   "industry": "Public Warehousing & Storage",
+   "sector": "Industrials",
+   "kind": "company",
+   "location": "China",
+   "foreign": true,
+   "form": "F-1",
+   "stage": "filed",
+   "stalled": false,
+   "unpriced": false,
+   "first_filed": "2026-12-23",
+   "draft_date": "2026-10-13",
+   "amendments": 0,
+   "marketing": false,
+   "effective_date": null,
+   "listing_date": null,
+   "priced_date": null,
+   "withdrawn_date": null,
+   "last_activity": "2026-12-23",
+   "prior_attempts": 0,
+   "latest": {
+    "form": "F-1",
+    "date": "2026-12-23",
+    "url": "https://www.sec.gov/Archives/edgar/data/2151855/000121390026132543/ea0304696-05.htm"
+   },
+   "filings": [
+    {
+     "form": "F-1",
+     "date": "2026-12-23",
+     "url": "https://www.sec.gov/Archives/edgar/data/2151855/000121390026132543/ea0304696-05.htm"
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2151855"
+  },
+  {
+   "cik": 2110730,
+   "name": "Forest One Network Enterprise Sdn. Bhd.",
+   "tickers": [],
+   "exchanges": [],
+   "sic": 7370,
+   "industry": "Services-Computer Programming, Data Processing, Etc.",
+   "sector": "Software and internet",
+   "kind": "company",
+   "location": "Malaysia",
+   "foreign": true,
+   "form": "F-1",
+   "stage": "filed",
+   "stalled": false,
+   "unpriced": false,
+   "first_filed": "2026-12-23",
+   "draft_date": "2026-03-06",
+   "amendments": 0,
+   "marketing": false,
+   "effective_date": null,
+   "listing_date": null,
+   "priced_date": null,
+   "withdrawn_date": null,
+   "last_activity": "2026-12-23",
+   "prior_attempts": 0,
+   "latest": {
+    "form": "F-1",
+    "date": "2026-12-23",
+    "url": "https://www.sec.gov/Archives/edgar/data/2110730/000153949726003407/n5655_x8-f1.htm"
+   },
+   "filings": [
+    {
+     "form": "F-1",
+     "date": "2026-12-23",
+     "url": "https://www.sec.gov/Archives/edgar/data/2110730/000153949726003407/n5655_x8-f1.htm"
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2110730"
   },
   {
    "cik": 2102972,
@@ -418,6 +535,60 @@
     }
    ],
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2155673"
+  },
+  {
+   "cik": 2078482,
+   "name": "BoluoC Acquisition Corp",
+   "tickers": [],
+   "exchanges": [],
+   "sic": 6770,
+   "industry": "Blank Checks",
+   "sector": "Finance",
+   "kind": "spac",
+   "location": "NY",
+   "foreign": false,
+   "form": "S-1",
+   "stage": "amended",
+   "stalled": false,
+   "unpriced": false,
+   "first_filed": "2025-08-08",
+   "draft_date": null,
+   "amendments": 3,
+   "marketing": false,
+   "effective_date": null,
+   "listing_date": null,
+   "priced_date": null,
+   "withdrawn_date": null,
+   "last_activity": "2026-12-23",
+   "prior_attempts": 0,
+   "latest": {
+    "form": "S-1/A",
+    "date": "2026-12-23",
+    "url": "https://www.sec.gov/Archives/edgar/data/2078482/000149315226058074/forms-1a.htm"
+   },
+   "filings": [
+    {
+     "form": "S-1",
+     "date": "2025-08-08",
+     "url": "https://www.sec.gov/Archives/edgar/data/2078482/000164117225022738/forms-1.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2025-09-12",
+     "url": "https://www.sec.gov/Archives/edgar/data/2078482/000149315225013170/forms-1a.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2025-09-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/2078482/000149315225016296/forms-1a.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-12-23",
+     "url": "https://www.sec.gov/Archives/edgar/data/2078482/000149315226058074/forms-1a.htm"
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2078482"
   },
   {
    "cik": 2111009,
