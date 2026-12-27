@@ -4428,7 +4428,7 @@
    "sector": "Biotech and pharma",
    "sic": 2836,
    "stage": "amended",
-   "stalled": false,
+   "stalled": true,
    "tickers": [],
    "unpriced": false,
    "withdrawn_date": null
@@ -14563,7 +14563,7 @@
    "sector": "Finance",
    "sic": 6221,
    "stage": "amended",
-   "stalled": false,
+   "stalled": true,
    "tickers": [],
    "unpriced": false,
    "withdrawn_date": null
@@ -41067,7 +41067,7 @@
    "sector": "Finance",
    "sic": 6770,
    "stage": "amended",
-   "stalled": false,
+   "stalled": true,
    "tickers": [],
    "unpriced": false,
    "withdrawn_date": null
@@ -58919,7 +58919,7 @@
    "withdrawn_date": "2026-09-16"
   }
  },
- "index_day": "2026-12-26",
+ "index_day": "2026-12-27",
  "quarters_done": [
   "2025Q4",
   "2026Q1",
