@@ -3,12 +3,165 @@
  "data_changed": "2026-12-28",
  "counts": {
   "amended": 238,
-  "filed": 130,
-  "effective": 166,
+  "filed": 129,
+  "effective": 167,
   "withdrawn": 56,
   "priced": 314
  },
  "ipos": [
+  {
+   "cik": 2083345,
+   "name": "Optimal AI Ltd",
+   "tickers": [],
+   "exchanges": [],
+   "sic": 7370,
+   "industry": "Services-Computer Programming, Data Processing, Etc.",
+   "sector": "Software and internet",
+   "kind": "company",
+   "location": "Cayman Islands",
+   "foreign": true,
+   "form": "F-1",
+   "stage": "amended",
+   "stalled": false,
+   "unpriced": false,
+   "first_filed": "2025-12-30",
+   "draft_date": "2025-09-02",
+   "amendments": 4,
+   "marketing": false,
+   "effective_date": null,
+   "listing_date": null,
+   "priced_date": null,
+   "withdrawn_date": null,
+   "last_activity": "2026-12-28",
+   "prior_attempts": 0,
+   "latest": {
+    "form": "F-1/A",
+    "date": "2026-12-28",
+    "url": "https://www.sec.gov/Archives/edgar/data/2083345/000121390026132739/ea0316433-f1a4_optimal.htm"
+   },
+   "filings": [
+    {
+     "form": "F-1",
+     "date": "2025-12-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/2083345/000121390025126476/ea0271093-f1_optimal.htm"
+    },
+    {
+     "form": "F-1/A",
+     "date": "2026-01-26",
+     "url": "https://www.sec.gov/Archives/edgar/data/2083345/000121390026007642/ea0273888-f1a1_optimal.htm"
+    },
+    {
+     "form": "F-1/A",
+     "date": "2026-03-06",
+     "url": "https://www.sec.gov/Archives/edgar/data/2083345/000121390026024460/ea0277218-f1a2_optimal.htm"
+    },
+    {
+     "form": "F-1/A",
+     "date": "2026-10-16",
+     "url": "https://www.sec.gov/Archives/edgar/data/2083345/000121390026110121/ea0305679-f1a3_optimal.htm"
+    },
+    {
+     "form": "F-1/A",
+     "date": "2026-12-28",
+     "url": "https://www.sec.gov/Archives/edgar/data/2083345/000121390026132739/ea0316433-f1a4_optimal.htm"
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2083345"
+  },
+  {
+   "cik": 1858939,
+   "name": "Giant Oak Acquisition Corp",
+   "tickers": [],
+   "exchanges": [],
+   "sic": 6770,
+   "industry": "Blank Checks",
+   "sector": "Finance",
+   "kind": "spac",
+   "location": "NY",
+   "foreign": false,
+   "form": "S-1",
+   "stage": "amended",
+   "stalled": false,
+   "unpriced": false,
+   "first_filed": "2022-02-22",
+   "draft_date": "2021-05-07",
+   "amendments": 12,
+   "marketing": false,
+   "effective_date": null,
+   "listing_date": null,
+   "priced_date": null,
+   "withdrawn_date": null,
+   "last_activity": "2026-12-28",
+   "prior_attempts": 0,
+   "latest": {
+    "form": "S-1/A",
+    "date": "2026-12-28",
+    "url": "https://www.sec.gov/Archives/edgar/data/1858939/000110465926140689/tm2623801d2_s1a.htm"
+   },
+   "filings": [
+    {
+     "form": "S-1/A",
+     "date": "2023-01-17",
+     "url": "https://www.sec.gov/Archives/edgar/data/1858939/000110465923004156/tm232279d1_s1a.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2023-10-13",
+     "url": "https://www.sec.gov/Archives/edgar/data/1858939/000110465923108903/tm2327117d1_s1a.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2024-05-17",
+     "url": "https://www.sec.gov/Archives/edgar/data/1858939/000110465924062942/tm2331286d1_s1a.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2024-07-09",
+     "url": "https://www.sec.gov/Archives/edgar/data/1858939/000110465924078393/tm2418714d1_s1a.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2024-09-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/1858939/000110465924103801/tm2331286d3_s1a.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2024-11-22",
+     "url": "https://www.sec.gov/Archives/edgar/data/1858939/000110465924121964/tm2428978d1_s1a.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2025-01-31",
+     "url": "https://www.sec.gov/Archives/edgar/data/1858939/000110465925007934/tm2428978d2_s1a.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2025-03-19",
+     "url": "https://www.sec.gov/Archives/edgar/data/1858939/000110465925025498/tm2428978d3_s1a.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2025-04-08",
+     "url": "https://www.sec.gov/Archives/edgar/data/1858939/000110465925032999/tm2428978d5_s1a.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2025-10-24",
+     "url": "https://www.sec.gov/Archives/edgar/data/1858939/000110465925102095/tm2428978d7_s1a.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-08-28",
+     "url": "https://www.sec.gov/Archives/edgar/data/1858939/000110465926103090/tm2623801d1_s1a.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-12-28",
+     "url": "https://www.sec.gov/Archives/edgar/data/1858939/000110465926140689/tm2623801d2_s1a.htm"
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=1858939"
+  },
   {
    "cik": 2158471,
    "name": "Winklevoss Zcash ETF",
@@ -256,6 +409,61 @@
     }
    ],
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2130959"
+  },
+  {
+   "cik": 2145371,
+   "name": "Quantum Space, Inc.",
+   "tickers": [
+    "QSPC",
+    "QSPC-WT"
+   ],
+   "exchanges": [
+    "NYSE",
+    "NYSE"
+   ],
+   "sic": 3760,
+   "industry": "Guided Missiles & Space Vehicles & Parts",
+   "sector": "Industrials",
+   "kind": "company",
+   "location": "MD",
+   "foreign": false,
+   "form": "S-1",
+   "stage": "effective",
+   "stalled": false,
+   "unpriced": false,
+   "first_filed": "2026-12-21",
+   "draft_date": "2026-08-12",
+   "amendments": 0,
+   "marketing": false,
+   "effective_date": "2026-12-23",
+   "listing_date": null,
+   "priced_date": null,
+   "withdrawn_date": null,
+   "last_activity": "2026-12-23",
+   "prior_attempts": 0,
+   "latest": {
+    "form": "S-1",
+    "date": "2026-12-21",
+    "url": "https://www.sec.gov/Archives/edgar/data/2145371/000121390026131070/ea0315672-01.htm"
+   },
+   "filings": [
+    {
+     "form": "S-1",
+     "date": "2026-12-21",
+     "url": "https://www.sec.gov/Archives/edgar/data/2145371/000121390026131070/ea0315672-01.htm"
+    },
+    {
+     "form": "EFFECT",
+     "date": "2026-12-23",
+     "url": "https://www.sec.gov/Archives/edgar/data/2145371/999999999526003933/xslEFFECTX01/primary_doc.xml"
+    },
+    {
+     "form": "EFFECT",
+     "date": "2026-12-23",
+     "url": "https://www.sec.gov/Archives/edgar/data/2145371/999999999526003948/xslEFFECTX01/primary_doc.xml"
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2145371"
   },
   {
    "cik": 2151855,
@@ -1172,51 +1380,6 @@
     }
    ],
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=1795851"
-  },
-  {
-   "cik": 2145371,
-   "name": "Quantum Space, Inc.",
-   "tickers": [
-    "QSPC",
-    "QSPC-WT"
-   ],
-   "exchanges": [
-    "NYSE",
-    "NYSE"
-   ],
-   "sic": 3760,
-   "industry": "Guided Missiles & Space Vehicles & Parts",
-   "sector": "Industrials",
-   "kind": "company",
-   "location": "MD",
-   "foreign": false,
-   "form": "S-1",
-   "stage": "filed",
-   "stalled": false,
-   "unpriced": false,
-   "first_filed": "2026-12-21",
-   "draft_date": "2026-08-12",
-   "amendments": 0,
-   "marketing": false,
-   "effective_date": null,
-   "listing_date": null,
-   "priced_date": null,
-   "withdrawn_date": null,
-   "last_activity": "2026-12-21",
-   "prior_attempts": 0,
-   "latest": {
-    "form": "S-1",
-    "date": "2026-12-21",
-    "url": "https://www.sec.gov/Archives/edgar/data/2145371/000121390026131070/ea0315672-01.htm"
-   },
-   "filings": [
-    {
-     "form": "S-1",
-     "date": "2026-12-21",
-     "url": "https://www.sec.gov/Archives/edgar/data/2145371/000121390026131070/ea0315672-01.htm"
-    }
-   ],
-   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2145371"
   },
   {
    "cik": 2140589,
@@ -11906,60 +12069,6 @@
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2151808"
   },
   {
-   "cik": 2083345,
-   "name": "Optimal AI Ltd",
-   "tickers": [],
-   "exchanges": [],
-   "sic": 7370,
-   "industry": "Services-Computer Programming, Data Processing, Etc.",
-   "sector": "Software and internet",
-   "kind": "company",
-   "location": "Cayman Islands",
-   "foreign": true,
-   "form": "F-1",
-   "stage": "amended",
-   "stalled": false,
-   "unpriced": false,
-   "first_filed": "2025-12-30",
-   "draft_date": "2025-09-02",
-   "amendments": 3,
-   "marketing": false,
-   "effective_date": null,
-   "listing_date": null,
-   "priced_date": null,
-   "withdrawn_date": null,
-   "last_activity": "2026-10-16",
-   "prior_attempts": 0,
-   "latest": {
-    "form": "F-1/A",
-    "date": "2026-10-16",
-    "url": "https://www.sec.gov/Archives/edgar/data/2083345/000121390026110121/ea0305679-f1a3_optimal.htm"
-   },
-   "filings": [
-    {
-     "form": "F-1",
-     "date": "2025-12-30",
-     "url": "https://www.sec.gov/Archives/edgar/data/2083345/000121390025126476/ea0271093-f1_optimal.htm"
-    },
-    {
-     "form": "F-1/A",
-     "date": "2026-01-26",
-     "url": "https://www.sec.gov/Archives/edgar/data/2083345/000121390026007642/ea0273888-f1a1_optimal.htm"
-    },
-    {
-     "form": "F-1/A",
-     "date": "2026-03-06",
-     "url": "https://www.sec.gov/Archives/edgar/data/2083345/000121390026024460/ea0277218-f1a2_optimal.htm"
-    },
-    {
-     "form": "F-1/A",
-     "date": "2026-10-16",
-     "url": "https://www.sec.gov/Archives/edgar/data/2083345/000121390026110121/ea0305679-f1a3_optimal.htm"
-    }
-   ],
-   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2083345"
-  },
-  {
    "cik": 2004385,
    "name": "FG Holdings Ltd",
    "tickers": [],
@@ -19357,102 +19466,6 @@
     }
    ],
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2113088"
-  },
-  {
-   "cik": 1858939,
-   "name": "Giant Oak Acquisition Corp",
-   "tickers": [
-    "GOSC"
-   ],
-   "exchanges": [],
-   "sic": 6770,
-   "industry": "Blank Checks",
-   "sector": "Finance",
-   "kind": "spac",
-   "location": "NY",
-   "foreign": false,
-   "form": "S-1",
-   "stage": "amended",
-   "stalled": false,
-   "unpriced": false,
-   "first_filed": "2022-02-22",
-   "draft_date": "2021-05-07",
-   "amendments": 11,
-   "marketing": false,
-   "effective_date": null,
-   "listing_date": null,
-   "priced_date": null,
-   "withdrawn_date": null,
-   "last_activity": "2026-08-28",
-   "prior_attempts": 0,
-   "latest": {
-    "form": "S-1/A",
-    "date": "2026-08-28",
-    "url": "https://www.sec.gov/Archives/edgar/data/1858939/000110465926103090/tm2623801d1_s1a.htm"
-   },
-   "filings": [
-    {
-     "form": "S-1",
-     "date": "2022-02-22",
-     "url": "https://www.sec.gov/Archives/edgar/data/1858939/000110465922025525/tm2115135-2_s1.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2023-01-17",
-     "url": "https://www.sec.gov/Archives/edgar/data/1858939/000110465923004156/tm232279d1_s1a.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2023-10-13",
-     "url": "https://www.sec.gov/Archives/edgar/data/1858939/000110465923108903/tm2327117d1_s1a.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2024-05-17",
-     "url": "https://www.sec.gov/Archives/edgar/data/1858939/000110465924062942/tm2331286d1_s1a.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2024-07-09",
-     "url": "https://www.sec.gov/Archives/edgar/data/1858939/000110465924078393/tm2418714d1_s1a.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2024-09-30",
-     "url": "https://www.sec.gov/Archives/edgar/data/1858939/000110465924103801/tm2331286d3_s1a.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2024-11-22",
-     "url": "https://www.sec.gov/Archives/edgar/data/1858939/000110465924121964/tm2428978d1_s1a.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2025-01-31",
-     "url": "https://www.sec.gov/Archives/edgar/data/1858939/000110465925007934/tm2428978d2_s1a.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2025-03-19",
-     "url": "https://www.sec.gov/Archives/edgar/data/1858939/000110465925025498/tm2428978d3_s1a.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2025-04-08",
-     "url": "https://www.sec.gov/Archives/edgar/data/1858939/000110465925032999/tm2428978d5_s1a.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2025-10-24",
-     "url": "https://www.sec.gov/Archives/edgar/data/1858939/000110465925102095/tm2428978d7_s1a.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2026-08-28",
-     "url": "https://www.sec.gov/Archives/edgar/data/1858939/000110465926103090/tm2623801d1_s1a.htm"
-    }
-   ],
-   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=1858939"
   },
   {
    "amendments": 1,

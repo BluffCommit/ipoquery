@@ -8131,18 +8131,13 @@
    "withdrawn_date": null
   },
   "1858939": {
-   "amendments": 11,
+   "amendments": 12,
    "cik": 1858939,
    "draft_date": "2021-05-07",
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=1858939",
    "effective_date": null,
    "exchanges": [],
    "filings": [
-    {
-     "date": "2022-02-22",
-     "form": "S-1",
-     "url": "https://www.sec.gov/Archives/edgar/data/1858939/000110465922025525/tm2115135-2_s1.htm"
-    },
     {
      "date": "2023-01-17",
      "form": "S-1/A",
@@ -8197,6 +8192,11 @@
      "date": "2026-08-28",
      "form": "S-1/A",
      "url": "https://www.sec.gov/Archives/edgar/data/1858939/000110465926103090/tm2623801d1_s1a.htm"
+    },
+    {
+     "date": "2026-12-28",
+     "form": "S-1/A",
+     "url": "https://www.sec.gov/Archives/edgar/data/1858939/000110465926140689/tm2623801d2_s1a.htm"
     }
    ],
    "first_filed": "2022-02-22",
@@ -8204,11 +8204,11 @@
    "form": "S-1",
    "industry": "Blank Checks",
    "kind": "spac",
-   "last_activity": "2026-08-28",
+   "last_activity": "2026-12-28",
    "latest": {
-    "date": "2026-08-28",
+    "date": "2026-12-28",
     "form": "S-1/A",
-    "url": "https://www.sec.gov/Archives/edgar/data/1858939/000110465926103090/tm2623801d1_s1a.htm"
+    "url": "https://www.sec.gov/Archives/edgar/data/1858939/000110465926140689/tm2623801d2_s1a.htm"
    },
    "listing_date": null,
    "location": "NY",
@@ -8220,9 +8220,7 @@
    "sic": 6770,
    "stage": "amended",
    "stalled": false,
-   "tickers": [
-    "GOSC"
-   ],
+   "tickers": [],
    "unpriced": false,
    "withdrawn_date": null
   },
@@ -29963,7 +29961,7 @@
    "withdrawn_date": null
   },
   "2083345": {
-   "amendments": 3,
+   "amendments": 4,
    "cik": 2083345,
    "draft_date": "2025-09-02",
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2083345",
@@ -29989,6 +29987,11 @@
      "date": "2026-10-16",
      "form": "F-1/A",
      "url": "https://www.sec.gov/Archives/edgar/data/2083345/000121390026110121/ea0305679-f1a3_optimal.htm"
+    },
+    {
+     "date": "2026-12-28",
+     "form": "F-1/A",
+     "url": "https://www.sec.gov/Archives/edgar/data/2083345/000121390026132739/ea0316433-f1a4_optimal.htm"
     }
    ],
    "first_filed": "2025-12-30",
@@ -29996,11 +29999,11 @@
    "form": "F-1",
    "industry": "Services-Computer Programming, Data Processing, Etc.",
    "kind": "company",
-   "last_activity": "2026-10-16",
+   "last_activity": "2026-12-28",
    "latest": {
-    "date": "2026-10-16",
+    "date": "2026-12-28",
     "form": "F-1/A",
-    "url": "https://www.sec.gov/Archives/edgar/data/2083345/000121390026110121/ea0305679-f1a3_optimal.htm"
+    "url": "https://www.sec.gov/Archives/edgar/data/2083345/000121390026132739/ea0316433-f1a4_optimal.htm"
    },
    "listing_date": null,
    "location": "Cayman Islands",
@@ -55700,7 +55703,7 @@
    "cik": 2145371,
    "draft_date": "2026-08-12",
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2145371",
-   "effective_date": null,
+   "effective_date": "2026-12-23",
    "exchanges": [
     "NYSE",
     "NYSE"
@@ -55710,6 +55713,16 @@
      "date": "2026-12-21",
      "form": "S-1",
      "url": "https://www.sec.gov/Archives/edgar/data/2145371/000121390026131070/ea0315672-01.htm"
+    },
+    {
+     "date": "2026-12-23",
+     "form": "EFFECT",
+     "url": "https://www.sec.gov/Archives/edgar/data/2145371/999999999526003933/xslEFFECTX01/primary_doc.xml"
+    },
+    {
+     "date": "2026-12-23",
+     "form": "EFFECT",
+     "url": "https://www.sec.gov/Archives/edgar/data/2145371/999999999526003948/xslEFFECTX01/primary_doc.xml"
     }
    ],
    "first_filed": "2026-12-21",
@@ -55717,7 +55730,7 @@
    "form": "S-1",
    "industry": "Guided Missiles & Space Vehicles & Parts",
    "kind": "company",
-   "last_activity": "2026-12-21",
+   "last_activity": "2026-12-23",
    "latest": {
     "date": "2026-12-21",
     "form": "S-1",
@@ -55731,7 +55744,7 @@
    "prior_attempts": 0,
    "sector": "Industrials",
    "sic": 3760,
-   "stage": "filed",
+   "stage": "effective",
    "stalled": false,
    "tickers": [
     "QSPC",
