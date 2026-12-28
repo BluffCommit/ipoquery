@@ -11716,7 +11716,7 @@
    "withdrawn_date": null
   },
   "1954227": {
-   "amendments": 4,
+   "amendments": 5,
    "cik": 1954227,
    "draft_date": null,
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=1954227",
@@ -11757,6 +11757,11 @@
      "date": "2026-10-07",
      "form": "S-1/A",
      "url": "https://www.sec.gov/Archives/edgar/data/1954227/000147793226006096/elements_s1a.htm"
+    },
+    {
+     "date": "2026-12-28",
+     "form": "S-1/A",
+     "url": "https://www.sec.gov/Archives/edgar/data/1954227/000147793226007755/elements_s1a.htm"
     }
    ],
    "first_filed": "2023-05-02",
@@ -11764,11 +11769,11 @@
    "form": "S-1",
    "industry": "Services-Misc Health & Allied Services, NEC",
    "kind": "company",
-   "last_activity": "2026-10-07",
+   "last_activity": "2026-12-28",
    "latest": {
-    "date": "2026-10-07",
+    "date": "2026-12-28",
     "form": "S-1/A",
-    "url": "https://www.sec.gov/Archives/edgar/data/1954227/000147793226006096/elements_s1a.htm"
+    "url": "https://www.sec.gov/Archives/edgar/data/1954227/000147793226007755/elements_s1a.htm"
    },
    "listing_date": null,
    "location": "Ontario, Canada",
@@ -20993,7 +20998,7 @@
    "withdrawn_date": null
   },
   "2057930": {
-   "amendments": 0,
+   "amendments": 1,
    "cik": 2057930,
    "draft_date": "2025-03-07",
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2057930",
@@ -21004,6 +21009,11 @@
      "date": "2026-12-10",
      "form": "F-1",
      "url": "https://www.sec.gov/Archives/edgar/data/2057930/000168316826009399/citylife_ex107.htm"
+    },
+    {
+     "date": "2026-12-28",
+     "form": "F-1/A",
+     "url": "https://www.sec.gov/Archives/edgar/data/2057930/000168316826009788/citylife_f1a1.htm"
     }
    ],
    "first_filed": "2026-12-10",
@@ -21011,11 +21021,11 @@
    "form": "F-1",
    "industry": "Wholesale-Machinery, Equipment & Supplies",
    "kind": "company",
-   "last_activity": "2026-12-10",
+   "last_activity": "2026-12-28",
    "latest": {
-    "date": "2026-12-10",
-    "form": "F-1",
-    "url": "https://www.sec.gov/Archives/edgar/data/2057930/000168316826009399/citylife_ex107.htm"
+    "date": "2026-12-28",
+    "form": "F-1/A",
+    "url": "https://www.sec.gov/Archives/edgar/data/2057930/000168316826009788/citylife_f1a1.htm"
    },
    "listing_date": null,
    "location": "China",
@@ -21025,7 +21035,7 @@
    "prior_attempts": 0,
    "sector": "Industrials",
    "sic": 5080,
-   "stage": "filed",
+   "stage": "amended",
    "stalled": false,
    "tickers": [],
    "unpriced": false,
@@ -57843,7 +57853,7 @@
    "withdrawn_date": null
   },
   "2159455": {
-   "amendments": 0,
+   "amendments": 1,
    "cik": 2159455,
    "draft_date": null,
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2159455",
@@ -57854,18 +57864,23 @@
      "date": "2026-11-23",
      "form": "S-1",
      "url": "https://www.sec.gov/Archives/edgar/data/2159455/000152013826000519/pggc_s1.htm"
+    },
+    {
+     "date": "2026-12-28",
+     "form": "S-1/A",
+     "url": "https://www.sec.gov/Archives/edgar/data/2159455/000152013826000600/pggc_s1a1.htm"
     }
    ],
    "first_filed": "2026-11-23",
    "foreign": false,
    "form": "S-1",
-   "industry": "",
+   "industry": "Wholesale-Groceries & Related Products",
    "kind": "company",
-   "last_activity": "2026-11-23",
+   "last_activity": "2026-12-28",
    "latest": {
-    "date": "2026-11-23",
-    "form": "S-1",
-    "url": "https://www.sec.gov/Archives/edgar/data/2159455/000152013826000519/pggc_s1.htm"
+    "date": "2026-12-28",
+    "form": "S-1/A",
+    "url": "https://www.sec.gov/Archives/edgar/data/2159455/000152013826000600/pggc_s1a1.htm"
    },
    "listing_date": null,
    "location": "NY",
@@ -57873,9 +57888,9 @@
    "name": "PGGC Technology Holding Group Inc.",
    "priced_date": null,
    "prior_attempts": 0,
-   "sector": "Not yet classified",
-   "sic": 0,
-   "stage": "filed",
+   "sector": "Industrials",
+   "sic": 5140,
+   "stage": "amended",
    "stalled": false,
    "tickers": [],
    "unpriced": false,

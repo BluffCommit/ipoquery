@@ -2,13 +2,57 @@
  "source": "SEC EDGAR",
  "data_changed": "2026-12-28",
  "counts": {
-  "amended": 238,
-  "filed": 129,
+  "amended": 240,
+  "filed": 127,
   "effective": 167,
   "withdrawn": 56,
   "priced": 314
  },
  "ipos": [
+  {
+   "cik": 2159455,
+   "name": "PGGC Technology Holding Group Inc.",
+   "tickers": [],
+   "exchanges": [],
+   "sic": 5140,
+   "industry": "Wholesale-Groceries & Related Products",
+   "sector": "Industrials",
+   "kind": "company",
+   "location": "NY",
+   "foreign": false,
+   "form": "S-1",
+   "stage": "amended",
+   "stalled": false,
+   "unpriced": false,
+   "first_filed": "2026-11-23",
+   "draft_date": null,
+   "amendments": 1,
+   "marketing": false,
+   "effective_date": null,
+   "listing_date": null,
+   "priced_date": null,
+   "withdrawn_date": null,
+   "last_activity": "2026-12-28",
+   "prior_attempts": 0,
+   "latest": {
+    "form": "S-1/A",
+    "date": "2026-12-28",
+    "url": "https://www.sec.gov/Archives/edgar/data/2159455/000152013826000600/pggc_s1a1.htm"
+   },
+   "filings": [
+    {
+     "form": "S-1",
+     "date": "2026-11-23",
+     "url": "https://www.sec.gov/Archives/edgar/data/2159455/000152013826000519/pggc_s1.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-12-28",
+     "url": "https://www.sec.gov/Archives/edgar/data/2159455/000152013826000600/pggc_s1a1.htm"
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2159455"
+  },
   {
    "cik": 2083345,
    "name": "Optimal AI Ltd",
@@ -161,6 +205,124 @@
     }
    ],
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=1858939"
+  },
+  {
+   "cik": 1954227,
+   "name": "Elements Ventures Group Inc.",
+   "tickers": [],
+   "exchanges": [],
+   "sic": 8090,
+   "industry": "Services-Misc Health & Allied Services, NEC",
+   "sector": "Health care",
+   "kind": "company",
+   "location": "Ontario, Canada",
+   "foreign": false,
+   "form": "S-1",
+   "stage": "amended",
+   "stalled": false,
+   "unpriced": false,
+   "first_filed": "2023-05-02",
+   "draft_date": null,
+   "amendments": 5,
+   "marketing": false,
+   "effective_date": null,
+   "listing_date": null,
+   "priced_date": null,
+   "withdrawn_date": null,
+   "last_activity": "2026-12-28",
+   "prior_attempts": 0,
+   "latest": {
+    "form": "S-1/A",
+    "date": "2026-12-28",
+    "url": "https://www.sec.gov/Archives/edgar/data/1954227/000147793226007755/elements_s1a.htm"
+   },
+   "filings": [
+    {
+     "form": "S-1",
+     "date": "2023-05-02",
+     "url": "https://www.sec.gov/Archives/edgar/data/1954227/000156288423000005/elem-20230502_s1.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2023-11-27",
+     "url": "https://www.sec.gov/Archives/edgar/data/1954227/000156288423000015/elem-20231117_s1a1.htm"
+    },
+    {
+     "form": "RW",
+     "date": "2023-12-20",
+     "url": "https://www.sec.gov/Archives/edgar/data/1954227/000156288423000020/elem-20231220_corresp.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2024-01-04",
+     "url": "https://www.sec.gov/Archives/edgar/data/1954227/000160706224000014/elements010324forms1a2.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2024-04-25",
+     "url": "https://www.sec.gov/Archives/edgar/data/1954227/000160706224000139/elements042524forms1a3.htm"
+    },
+    {
+     "form": "S-1",
+     "date": "2026-07-17",
+     "url": "https://www.sec.gov/Archives/edgar/data/1954227/000209757026000025/elements-20260707_s1.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-10-07",
+     "url": "https://www.sec.gov/Archives/edgar/data/1954227/000147793226006096/elements_s1a.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-12-28",
+     "url": "https://www.sec.gov/Archives/edgar/data/1954227/000147793226007755/elements_s1a.htm"
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=1954227"
+  },
+  {
+   "cik": 2057930,
+   "name": "CITYLIFE CREATOR Ltd",
+   "tickers": [],
+   "exchanges": [],
+   "sic": 5080,
+   "industry": "Wholesale-Machinery, Equipment & Supplies",
+   "sector": "Industrials",
+   "kind": "company",
+   "location": "China",
+   "foreign": true,
+   "form": "F-1",
+   "stage": "amended",
+   "stalled": false,
+   "unpriced": false,
+   "first_filed": "2026-12-10",
+   "draft_date": "2025-03-07",
+   "amendments": 1,
+   "marketing": false,
+   "effective_date": null,
+   "listing_date": null,
+   "priced_date": null,
+   "withdrawn_date": null,
+   "last_activity": "2026-12-28",
+   "prior_attempts": 0,
+   "latest": {
+    "form": "F-1/A",
+    "date": "2026-12-28",
+    "url": "https://www.sec.gov/Archives/edgar/data/2057930/000168316826009788/citylife_f1a1.htm"
+   },
+   "filings": [
+    {
+     "form": "F-1",
+     "date": "2026-12-10",
+     "url": "https://www.sec.gov/Archives/edgar/data/2057930/000168316826009399/citylife_ex107.htm"
+    },
+    {
+     "form": "F-1/A",
+     "date": "2026-12-28",
+     "url": "https://www.sec.gov/Archives/edgar/data/2057930/000168316826009788/citylife_f1a1.htm"
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2057930"
   },
   {
    "cik": 2158471,
@@ -3904,45 +4066,6 @@
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2115027"
   },
   {
-   "cik": 2057930,
-   "name": "CITYLIFE CREATOR Ltd",
-   "tickers": [],
-   "exchanges": [],
-   "sic": 5080,
-   "industry": "Wholesale-Machinery, Equipment & Supplies",
-   "sector": "Industrials",
-   "kind": "company",
-   "location": "China",
-   "foreign": true,
-   "form": "F-1",
-   "stage": "filed",
-   "stalled": false,
-   "unpriced": false,
-   "first_filed": "2026-12-10",
-   "draft_date": "2025-03-07",
-   "amendments": 0,
-   "marketing": false,
-   "effective_date": null,
-   "listing_date": null,
-   "priced_date": null,
-   "withdrawn_date": null,
-   "last_activity": "2026-12-10",
-   "prior_attempts": 0,
-   "latest": {
-    "form": "F-1",
-    "date": "2026-12-10",
-    "url": "https://www.sec.gov/Archives/edgar/data/2057930/000168316826009399/citylife_ex107.htm"
-   },
-   "filings": [
-    {
-     "form": "F-1",
-     "date": "2026-12-10",
-     "url": "https://www.sec.gov/Archives/edgar/data/2057930/000168316826009399/citylife_ex107.htm"
-    }
-   ],
-   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2057930"
-  },
-  {
    "cik": 2033264,
    "name": "Vertical Data Inc.",
    "tickers": [
@@ -6826,45 +6949,6 @@
     }
    ],
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=1589150"
-  },
-  {
-   "cik": 2159455,
-   "name": "PGGC Technology Holding Group Inc.",
-   "tickers": [],
-   "exchanges": [],
-   "sic": 0,
-   "industry": "",
-   "sector": "Not yet classified",
-   "kind": "company",
-   "location": "NY",
-   "foreign": false,
-   "form": "S-1",
-   "stage": "filed",
-   "stalled": false,
-   "unpriced": false,
-   "first_filed": "2026-11-23",
-   "draft_date": null,
-   "amendments": 0,
-   "marketing": false,
-   "effective_date": null,
-   "listing_date": null,
-   "priced_date": null,
-   "withdrawn_date": null,
-   "last_activity": "2026-11-23",
-   "prior_attempts": 0,
-   "latest": {
-    "form": "S-1",
-    "date": "2026-11-23",
-    "url": "https://www.sec.gov/Archives/edgar/data/2159455/000152013826000519/pggc_s1.htm"
-   },
-   "filings": [
-    {
-     "form": "S-1",
-     "date": "2026-11-23",
-     "url": "https://www.sec.gov/Archives/edgar/data/2159455/000152013826000519/pggc_s1.htm"
-    }
-   ],
-   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2159455"
   },
   {
    "cik": 2048740,
@@ -13652,75 +13736,6 @@
    "tickers": [],
    "unpriced": false,
    "withdrawn_date": "2026-10-07"
-  },
-  {
-   "cik": 1954227,
-   "name": "Elements Ventures Group Inc.",
-   "tickers": [],
-   "exchanges": [],
-   "sic": 8090,
-   "industry": "Services-Misc Health & Allied Services, NEC",
-   "sector": "Health care",
-   "kind": "company",
-   "location": "Ontario, Canada",
-   "foreign": false,
-   "form": "S-1",
-   "stage": "amended",
-   "stalled": false,
-   "unpriced": false,
-   "first_filed": "2023-05-02",
-   "draft_date": null,
-   "amendments": 4,
-   "marketing": false,
-   "effective_date": null,
-   "listing_date": null,
-   "priced_date": null,
-   "withdrawn_date": null,
-   "last_activity": "2026-10-07",
-   "prior_attempts": 0,
-   "latest": {
-    "form": "S-1/A",
-    "date": "2026-10-07",
-    "url": "https://www.sec.gov/Archives/edgar/data/1954227/000147793226006096/elements_s1a.htm"
-   },
-   "filings": [
-    {
-     "form": "S-1",
-     "date": "2023-05-02",
-     "url": "https://www.sec.gov/Archives/edgar/data/1954227/000156288423000005/elem-20230502_s1.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2023-11-27",
-     "url": "https://www.sec.gov/Archives/edgar/data/1954227/000156288423000015/elem-20231117_s1a1.htm"
-    },
-    {
-     "form": "RW",
-     "date": "2023-12-20",
-     "url": "https://www.sec.gov/Archives/edgar/data/1954227/000156288423000020/elem-20231220_corresp.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2024-01-04",
-     "url": "https://www.sec.gov/Archives/edgar/data/1954227/000160706224000014/elements010324forms1a2.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2024-04-25",
-     "url": "https://www.sec.gov/Archives/edgar/data/1954227/000160706224000139/elements042524forms1a3.htm"
-    },
-    {
-     "form": "S-1",
-     "date": "2026-07-17",
-     "url": "https://www.sec.gov/Archives/edgar/data/1954227/000209757026000025/elements-20260707_s1.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2026-10-07",
-     "url": "https://www.sec.gov/Archives/edgar/data/1954227/000147793226006096/elements_s1a.htm"
-    }
-   ],
-   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=1954227"
   },
   {
    "cik": 2132065,
