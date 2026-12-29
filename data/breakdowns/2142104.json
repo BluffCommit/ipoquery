@@ -1,10 +1,10 @@
 {
  "cik": 2142104,
  "method": "auto",
- "loaded": "2026-12-03",
- "basis": "S-1 amendment filed Dec 2, 2026",
- "doc": "https://www.sec.gov/Archives/edgar/data/2142104/000121390026125682/ea0297900-07.htm",
- "doc_date": "2026-12-02",
+ "loaded": "2026-12-29",
+ "basis": "S-1 amendment filed Dec 29, 2026",
+ "doc": "https://www.sec.gov/Archives/edgar/data/2142104/000121390026133634/ea0297900-08.htm",
+ "doc_date": "2026-12-29",
  "offer": {
   "low": 5.0,
   "high": 7.0,
@@ -90,23 +90,23 @@
   "by": "model"
  },
  "lockup": {
-  "summary": "Directors, officers and holders of more than 5% cannot sell shares for 180 days after the offering closes. The lead underwriter can release shares sooner.",
+  "summary": "Directors, officers and holders of more than 5% of the stock cannot sell for 180 days after the offering closes. The company also agreed not to issue new stock in that time.",
   "days": 180
  },
- "what": "It makes and installs stone countertops and surfaces for builders and remodelers in the Dallas-Fort Worth area.",
+ "what": "It cuts and installs natural and engineered stone, such as countertops, for builders and home remodelers in the Dallas-Fort Worth area.",
  "short": "KAT Construction",
- "proceeds": "It plans to spend $7,125,000 of the money on buying other stone fabricators. The rest is for working capital, marketing, repaying a credit line and equipment.",
+ "proceeds": "It expects about $13,125,000 in net proceeds. Most, about $7,125,000, is for buying smaller stone fabricators. The rest is for working capital, marketing, repaying a credit line and equipment.",
  "risks": [
-  "Demand for its work rises and falls with the construction and remodeling industries, which weaken when the economy slows.",
-  "The stone fabrication industry is crowded and split among many players, and smaller rivals may charge less.",
-  "Lasting effects of COVID-19 or future health crises could disrupt construction, supply chains and its business.",
-  "It may struggle to find and keep skilled workers, which could raise costs, delay projects and limit growth.",
+  "Demand for its work depends on the construction and remodeling industries, which rise and fall with the economy.",
+  "The stone fabrication industry is crowded, and smaller rivals may charge lower prices, which could cost it customers and profit.",
+  "Effects of COVID-19 or future health crises could again disrupt construction, supply chains and demand.",
+  "It may struggle to find and keep skilled workers, which could delay projects and raise costs.",
   "Most of its revenue comes from the Dallas-Fort Worth area, so a local downturn or severe weather could hurt it badly."
  ],
  "risks_note": "The first 5 risk factors, summarised by AI.",
  "model": {
   "key": [
-   "https://www.sec.gov/Archives/edgar/data/2142104/000121390026125682/ea0297900-07.htm",
+   "https://www.sec.gov/Archives/edgar/data/2142104/000121390026133634/ea0297900-08.htm",
    [
     3,
     1
@@ -116,6 +116,6 @@
    "claude-sonnet-5-5",
    "claude-haiku-5-5"
   ],
-  "read": "2026-12-03"
+  "read": "2026-12-29"
  }
 }

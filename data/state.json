@@ -18731,7 +18731,7 @@
    "withdrawn_date": null
   },
   "2045931": {
-   "amendments": 4,
+   "amendments": 5,
    "cik": 2045931,
    "draft_date": null,
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2045931",
@@ -18762,6 +18762,11 @@
      "date": "2026-12-18",
      "form": "S-1/A",
      "url": "https://www.sec.gov/Archives/edgar/data/2045931/000192998026000653/afjku_s1a.htm"
+    },
+    {
+     "date": "2026-12-29",
+     "form": "S-1/A",
+     "url": "https://www.sec.gov/Archives/edgar/data/2045931/000192998026000681/afjku_s1a.htm"
     }
    ],
    "first_filed": "2024-12-23",
@@ -18769,11 +18774,11 @@
    "form": "S-1",
    "industry": "Blank Checks",
    "kind": "spac",
-   "last_activity": "2026-12-18",
+   "last_activity": "2026-12-29",
    "latest": {
-    "date": "2026-12-18",
+    "date": "2026-12-29",
     "form": "S-1/A",
-    "url": "https://www.sec.gov/Archives/edgar/data/2045931/000192998026000653/afjku_s1a.htm"
+    "url": "https://www.sec.gov/Archives/edgar/data/2045931/000192998026000681/afjku_s1a.htm"
    },
    "listing_date": null,
    "location": "China",
@@ -55043,7 +55048,7 @@
    "withdrawn_date": null
   },
   "2142104": {
-   "amendments": 1,
+   "amendments": 2,
    "cik": 2142104,
    "draft_date": "2026-07-21",
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2142104",
@@ -55064,6 +55069,11 @@
      "date": "2026-12-02",
      "form": "FWP",
      "url": "https://www.sec.gov/Archives/edgar/data/2142104/000121390026126097/ea0313997-fwp_kat.htm"
+    },
+    {
+     "date": "2026-12-29",
+     "form": "S-1/A",
+     "url": "https://www.sec.gov/Archives/edgar/data/2142104/000121390026133634/ea0297900-08.htm"
     }
    ],
    "first_filed": "2026-10-29",
@@ -55071,11 +55081,11 @@
    "form": "S-1",
    "industry": "Cut Stone & Stone Products",
    "kind": "company",
-   "last_activity": "2026-12-02",
+   "last_activity": "2026-12-29",
    "latest": {
-    "date": "2026-12-02",
+    "date": "2026-12-29",
     "form": "S-1/A",
-    "url": "https://www.sec.gov/Archives/edgar/data/2142104/000121390026125682/ea0297900-07.htm"
+    "url": "https://www.sec.gov/Archives/edgar/data/2142104/000121390026133634/ea0297900-08.htm"
    },
    "listing_date": null,
    "location": "TX",

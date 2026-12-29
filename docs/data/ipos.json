@@ -64,6 +64,60 @@
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2080335"
   },
   {
+   "cik": 2142104,
+   "name": "KAT Construction Services, Inc.",
+   "tickers": [],
+   "exchanges": [],
+   "sic": 3281,
+   "industry": "Cut Stone & Stone Products",
+   "sector": "Industrials",
+   "kind": "company",
+   "location": "TX",
+   "foreign": false,
+   "form": "S-1",
+   "stage": "amended",
+   "stalled": false,
+   "unpriced": false,
+   "first_filed": "2026-10-29",
+   "draft_date": "2026-07-21",
+   "amendments": 2,
+   "marketing": true,
+   "effective_date": null,
+   "listing_date": null,
+   "priced_date": null,
+   "withdrawn_date": null,
+   "last_activity": "2026-12-29",
+   "prior_attempts": 0,
+   "latest": {
+    "form": "S-1/A",
+    "date": "2026-12-29",
+    "url": "https://www.sec.gov/Archives/edgar/data/2142104/000121390026133634/ea0297900-08.htm"
+   },
+   "filings": [
+    {
+     "form": "S-1",
+     "date": "2026-10-29",
+     "url": "https://www.sec.gov/Archives/edgar/data/2142104/000121390026113816/ea0297900-06.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-12-02",
+     "url": "https://www.sec.gov/Archives/edgar/data/2142104/000121390026125682/ea0297900-07.htm"
+    },
+    {
+     "form": "FWP",
+     "date": "2026-12-02",
+     "url": "https://www.sec.gov/Archives/edgar/data/2142104/000121390026126097/ea0313997-fwp_kat.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-12-29",
+     "url": "https://www.sec.gov/Archives/edgar/data/2142104/000121390026133634/ea0297900-08.htm"
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2142104"
+  },
+  {
    "cik": 1996450,
    "name": "DMINT, Inc.",
    "tickers": [],
@@ -141,6 +195,72 @@
     }
    ],
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=1996450"
+  },
+  {
+   "cik": 2045931,
+   "name": "Aimei Health Technology II Co., Ltd.",
+   "tickers": [
+    "AHJK"
+   ],
+   "exchanges": [],
+   "sic": 6770,
+   "industry": "Blank Checks",
+   "sector": "Finance",
+   "kind": "spac",
+   "location": "China",
+   "foreign": false,
+   "form": "S-1",
+   "stage": "amended",
+   "stalled": false,
+   "unpriced": false,
+   "first_filed": "2024-12-23",
+   "draft_date": null,
+   "amendments": 5,
+   "marketing": false,
+   "effective_date": null,
+   "listing_date": null,
+   "priced_date": null,
+   "withdrawn_date": null,
+   "last_activity": "2026-12-29",
+   "prior_attempts": 0,
+   "latest": {
+    "form": "S-1/A",
+    "date": "2026-12-29",
+    "url": "https://www.sec.gov/Archives/edgar/data/2045931/000192998026000681/afjku_s1a.htm"
+   },
+   "filings": [
+    {
+     "form": "S-1",
+     "date": "2024-12-23",
+     "url": "https://www.sec.gov/Archives/edgar/data/2045931/000192998024000665/afjku_s1.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2025-11-06",
+     "url": "https://www.sec.gov/Archives/edgar/data/2045931/000192998025000700/afjku_s1a.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-10-26",
+     "url": "https://www.sec.gov/Archives/edgar/data/2045931/000192998026000558/afjku_s1a.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-12-01",
+     "url": "https://www.sec.gov/Archives/edgar/data/2045931/000192998026000613/afjku_s1a.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-12-18",
+     "url": "https://www.sec.gov/Archives/edgar/data/2045931/000192998026000653/afjku_s1a.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-12-29",
+     "url": "https://www.sec.gov/Archives/edgar/data/2045931/000192998026000681/afjku_s1a.htm"
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2045931"
   },
   {
    "cik": 2159455,
@@ -2496,67 +2616,6 @@
     }
    ],
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=1871923"
-  },
-  {
-   "cik": 2045931,
-   "name": "Aimei Health Technology II Co., Ltd.",
-   "tickers": [
-    "AHJK"
-   ],
-   "exchanges": [],
-   "sic": 6770,
-   "industry": "Blank Checks",
-   "sector": "Finance",
-   "kind": "spac",
-   "location": "China",
-   "foreign": false,
-   "form": "S-1",
-   "stage": "amended",
-   "stalled": false,
-   "unpriced": false,
-   "first_filed": "2024-12-23",
-   "draft_date": null,
-   "amendments": 4,
-   "marketing": false,
-   "effective_date": null,
-   "listing_date": null,
-   "priced_date": null,
-   "withdrawn_date": null,
-   "last_activity": "2026-12-18",
-   "prior_attempts": 0,
-   "latest": {
-    "form": "S-1/A",
-    "date": "2026-12-18",
-    "url": "https://www.sec.gov/Archives/edgar/data/2045931/000192998026000653/afjku_s1a.htm"
-   },
-   "filings": [
-    {
-     "form": "S-1",
-     "date": "2024-12-23",
-     "url": "https://www.sec.gov/Archives/edgar/data/2045931/000192998024000665/afjku_s1.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2025-11-06",
-     "url": "https://www.sec.gov/Archives/edgar/data/2045931/000192998025000700/afjku_s1a.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2026-10-26",
-     "url": "https://www.sec.gov/Archives/edgar/data/2045931/000192998026000558/afjku_s1a.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2026-12-01",
-     "url": "https://www.sec.gov/Archives/edgar/data/2045931/000192998026000613/afjku_s1a.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2026-12-18",
-     "url": "https://www.sec.gov/Archives/edgar/data/2045931/000192998026000653/afjku_s1a.htm"
-    }
-   ],
-   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2045931"
   },
   {
    "cik": 2116517,
@@ -5727,55 +5786,6 @@
    "tickers": [],
    "unpriced": false,
    "withdrawn_date": "2026-12-02"
-  },
-  {
-   "cik": 2142104,
-   "name": "KAT Construction Services, Inc.",
-   "tickers": [],
-   "exchanges": [],
-   "sic": 3281,
-   "industry": "Cut Stone & Stone Products",
-   "sector": "Industrials",
-   "kind": "company",
-   "location": "TX",
-   "foreign": false,
-   "form": "S-1",
-   "stage": "amended",
-   "stalled": false,
-   "unpriced": false,
-   "first_filed": "2026-10-29",
-   "draft_date": "2026-07-21",
-   "amendments": 1,
-   "marketing": true,
-   "effective_date": null,
-   "listing_date": null,
-   "priced_date": null,
-   "withdrawn_date": null,
-   "last_activity": "2026-12-02",
-   "prior_attempts": 0,
-   "latest": {
-    "form": "S-1/A",
-    "date": "2026-12-02",
-    "url": "https://www.sec.gov/Archives/edgar/data/2142104/000121390026125682/ea0297900-07.htm"
-   },
-   "filings": [
-    {
-     "form": "S-1",
-     "date": "2026-10-29",
-     "url": "https://www.sec.gov/Archives/edgar/data/2142104/000121390026113816/ea0297900-06.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2026-12-02",
-     "url": "https://www.sec.gov/Archives/edgar/data/2142104/000121390026125682/ea0297900-07.htm"
-    },
-    {
-     "form": "FWP",
-     "date": "2026-12-02",
-     "url": "https://www.sec.gov/Archives/edgar/data/2142104/000121390026126097/ea0313997-fwp_kat.htm"
-    }
-   ],
-   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2142104"
   },
   {
    "amendments": 1,
