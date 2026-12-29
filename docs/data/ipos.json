@@ -10,6 +10,139 @@
  },
  "ipos": [
   {
+   "cik": 2080335,
+   "name": "TY AM Group (Holdings) Ltd",
+   "tickers": [],
+   "exchanges": [],
+   "sic": 8742,
+   "industry": "Services-Management Consulting Services",
+   "sector": "Business services",
+   "kind": "company",
+   "location": "Hong Kong",
+   "foreign": true,
+   "form": "F-1",
+   "stage": "amended",
+   "stalled": false,
+   "unpriced": false,
+   "first_filed": "2025-12-19",
+   "draft_date": "2025-08-22",
+   "amendments": 3,
+   "marketing": false,
+   "effective_date": null,
+   "listing_date": null,
+   "priced_date": null,
+   "withdrawn_date": null,
+   "last_activity": "2026-12-29",
+   "prior_attempts": 0,
+   "latest": {
+    "form": "F-1/A",
+    "date": "2026-12-29",
+    "url": "https://www.sec.gov/Archives/edgar/data/2080335/000121390026133396/ea0316213-f1a3_tyam.htm"
+   },
+   "filings": [
+    {
+     "form": "F-1",
+     "date": "2025-12-19",
+     "url": "https://www.sec.gov/Archives/edgar/data/2080335/000118518525002139/tyamgf1121725.htm"
+    },
+    {
+     "form": "F-1/A",
+     "date": "2026-02-13",
+     "url": "https://www.sec.gov/Archives/edgar/data/2080335/000118518526000550/tyamgf1a1020426.htm"
+    },
+    {
+     "form": "F-1/A",
+     "date": "2026-03-02",
+     "url": "https://www.sec.gov/Archives/edgar/data/2080335/000118518526000718/tyamgf1a2022626.htm"
+    },
+    {
+     "form": "F-1/A",
+     "date": "2026-12-29",
+     "url": "https://www.sec.gov/Archives/edgar/data/2080335/000121390026133396/ea0316213-f1a3_tyam.htm"
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2080335"
+  },
+  {
+   "cik": 1996450,
+   "name": "DMINT, Inc.",
+   "tickers": [],
+   "exchanges": [],
+   "sic": 6199,
+   "industry": "Finance Services",
+   "sector": "Finance",
+   "kind": "company",
+   "location": "NY",
+   "foreign": false,
+   "form": "S-1",
+   "stage": "amended",
+   "stalled": false,
+   "unpriced": false,
+   "first_filed": "2024-10-21",
+   "draft_date": "2023-10-10",
+   "amendments": 7,
+   "marketing": false,
+   "effective_date": null,
+   "listing_date": null,
+   "priced_date": null,
+   "withdrawn_date": null,
+   "last_activity": "2026-12-29",
+   "prior_attempts": 0,
+   "latest": {
+    "form": "S-1/A",
+    "date": "2026-12-29",
+    "url": "https://www.sec.gov/Archives/edgar/data/1996450/000118518526006261/dmints1a2121626.htm"
+   },
+   "filings": [
+    {
+     "form": "S-1",
+     "date": "2024-10-21",
+     "url": "https://www.sec.gov/Archives/edgar/data/1996450/000121390024089099/ea0217748-s1_dmint.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2024-12-31",
+     "url": "https://www.sec.gov/Archives/edgar/data/1996450/000121390024113992/ea0225566-s1a1_dmint.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2025-02-11",
+     "url": "https://www.sec.gov/Archives/edgar/data/1996450/000121390025011843/ea0230209-s1a2_dmint.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2025-05-06",
+     "url": "https://www.sec.gov/Archives/edgar/data/1996450/000121390025039870/ea0239365-s1a3_dmint.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2025-08-29",
+     "url": "https://www.sec.gov/Archives/edgar/data/1996450/000121390025081900/ea0241088-s1a4_dmint.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2025-10-01",
+     "url": "https://www.sec.gov/Archives/edgar/data/1996450/000121390025094636/ea0259132-s1a5_dmint.htm"
+    },
+    {
+     "form": "S-1",
+     "date": "2026-01-16",
+     "url": "https://www.sec.gov/Archives/edgar/data/1996450/000121390026004793/ea0272315-s1_dmint.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-03-03",
+     "url": "https://www.sec.gov/Archives/edgar/data/1996450/000121390026022622/ea0275904-s1a1_dmint.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-12-29",
+     "url": "https://www.sec.gov/Archives/edgar/data/1996450/000118518526006261/dmints1a2121626.htm"
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=1996450"
+  },
+  {
    "cik": 2159455,
    "name": "PGGC Technology Holding Group Inc.",
    "tickers": [],
@@ -431,7 +564,7 @@
     {
      "form": "F-1",
      "date": "2026-12-10",
-     "url": "https://www.sec.gov/Archives/edgar/data/2057930/000168316826009399/citylife_ex107.htm"
+     "url": "https://www.sec.gov/Archives/edgar/data/2057930/000168316826009399/citylife_f1.htm"
     },
     {
      "form": "F-1/A",
@@ -15034,7 +15167,7 @@
     {
      "form": "F-1",
      "date": "2026-03-12",
-     "url": "https://www.sec.gov/Archives/edgar/data/2088375/000121390026026605/ea027822301ex-fee.htm"
+     "url": "https://www.sec.gov/Archives/edgar/data/2088375/000121390026026605/ea0278223-f1_turbogen.htm"
     },
     {
      "form": "F-1/A",
@@ -19847,18 +19980,18 @@
    "latest": {
     "form": "F-1/A",
     "date": "2026-08-18",
-    "url": "https://www.sec.gov/Archives/edgar/data/2113060/000119312526355643/d36013dexfilingfees.htm"
+    "url": "https://www.sec.gov/Archives/edgar/data/2113060/000119312526355643/d36013df1a.htm"
    },
    "filings": [
     {
      "form": "F-1",
      "date": "2026-08-03",
-     "url": "https://www.sec.gov/Archives/edgar/data/2113060/000119312526330877/d36013dexfilingfees.htm"
+     "url": "https://www.sec.gov/Archives/edgar/data/2113060/000119312526330877/d36013df1.htm"
     },
     {
      "form": "F-1/A",
      "date": "2026-08-18",
-     "url": "https://www.sec.gov/Archives/edgar/data/2113060/000119312526355643/d36013dexfilingfees.htm"
+     "url": "https://www.sec.gov/Archives/edgar/data/2113060/000119312526355643/d36013df1a.htm"
     },
     {
      "form": "EFFECT",
@@ -45932,80 +46065,6 @@
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=1593001"
   },
   {
-   "cik": 1996450,
-   "name": "DMINT, Inc.",
-   "tickers": [],
-   "exchanges": [],
-   "sic": 6199,
-   "industry": "Finance Services",
-   "sector": "Finance",
-   "kind": "company",
-   "location": "NY",
-   "foreign": false,
-   "form": "S-1",
-   "stage": "amended",
-   "stalled": true,
-   "unpriced": false,
-   "first_filed": "2024-10-21",
-   "draft_date": "2023-10-10",
-   "amendments": 6,
-   "marketing": false,
-   "effective_date": null,
-   "listing_date": null,
-   "priced_date": null,
-   "withdrawn_date": null,
-   "last_activity": "2026-03-03",
-   "prior_attempts": 0,
-   "latest": {
-    "form": "S-1/A",
-    "date": "2026-03-03",
-    "url": "https://www.sec.gov/Archives/edgar/data/1996450/000121390026022622/ea0275904-s1a1_dmint.htm"
-   },
-   "filings": [
-    {
-     "form": "S-1",
-     "date": "2024-10-21",
-     "url": "https://www.sec.gov/Archives/edgar/data/1996450/000121390024089099/ea0217748-s1_dmint.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2024-12-31",
-     "url": "https://www.sec.gov/Archives/edgar/data/1996450/000121390024113992/ea0225566-s1a1_dmint.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2025-02-11",
-     "url": "https://www.sec.gov/Archives/edgar/data/1996450/000121390025011843/ea0230209-s1a2_dmint.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2025-05-06",
-     "url": "https://www.sec.gov/Archives/edgar/data/1996450/000121390025039870/ea0239365-s1a3_dmint.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2025-08-29",
-     "url": "https://www.sec.gov/Archives/edgar/data/1996450/000121390025081900/ea0241088-s1a4_dmint.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2025-10-01",
-     "url": "https://www.sec.gov/Archives/edgar/data/1996450/000121390025094636/ea0259132-s1a5_dmint.htm"
-    },
-    {
-     "form": "S-1",
-     "date": "2026-01-16",
-     "url": "https://www.sec.gov/Archives/edgar/data/1996450/000121390026004793/ea0272315-s1_dmint.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2026-03-03",
-     "url": "https://www.sec.gov/Archives/edgar/data/1996450/000121390026022622/ea0275904-s1a1_dmint.htm"
-    }
-   ],
-   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=1996450"
-  },
-  {
    "cik": 2069821,
    "name": "BILLION GROUP HOLDINGS Ltd",
    "tickers": [],
@@ -46043,55 +46102,6 @@
     }
    ],
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2069821"
-  },
-  {
-   "cik": 2080335,
-   "name": "TY AM Group (Holdings) Ltd",
-   "tickers": [],
-   "exchanges": [],
-   "sic": 8742,
-   "industry": "Services-Management Consulting Services",
-   "sector": "Business services",
-   "kind": "company",
-   "location": "Hong Kong",
-   "foreign": true,
-   "form": "F-1",
-   "stage": "amended",
-   "stalled": true,
-   "unpriced": false,
-   "first_filed": "2025-12-19",
-   "draft_date": "2025-08-22",
-   "amendments": 2,
-   "marketing": false,
-   "effective_date": null,
-   "listing_date": null,
-   "priced_date": null,
-   "withdrawn_date": null,
-   "last_activity": "2026-03-02",
-   "prior_attempts": 0,
-   "latest": {
-    "form": "F-1/A",
-    "date": "2026-03-02",
-    "url": "https://www.sec.gov/Archives/edgar/data/2080335/000118518526000718/tyamgf1a2022626.htm"
-   },
-   "filings": [
-    {
-     "form": "F-1",
-     "date": "2025-12-19",
-     "url": "https://www.sec.gov/Archives/edgar/data/2080335/000118518525002139/tyamgf1121725.htm"
-    },
-    {
-     "form": "F-1/A",
-     "date": "2026-02-13",
-     "url": "https://www.sec.gov/Archives/edgar/data/2080335/000118518526000550/tyamgf1a1020426.htm"
-    },
-    {
-     "form": "F-1/A",
-     "date": "2026-03-02",
-     "url": "https://www.sec.gov/Archives/edgar/data/2080335/000118518526000718/tyamgf1a2022626.htm"
-    }
-   ],
-   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2080335"
   },
   {
    "cik": 2047859,

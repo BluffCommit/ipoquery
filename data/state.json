@@ -13336,7 +13336,7 @@
    "withdrawn_date": "2026-12-03"
   },
   "1996450": {
-   "amendments": 6,
+   "amendments": 7,
    "cik": 1996450,
    "draft_date": "2023-10-10",
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=1996450",
@@ -13382,6 +13382,11 @@
      "date": "2026-03-03",
      "form": "S-1/A",
      "url": "https://www.sec.gov/Archives/edgar/data/1996450/000121390026022622/ea0275904-s1a1_dmint.htm"
+    },
+    {
+     "date": "2026-12-29",
+     "form": "S-1/A",
+     "url": "https://www.sec.gov/Archives/edgar/data/1996450/000118518526006261/dmints1a2121626.htm"
     }
    ],
    "first_filed": "2024-10-21",
@@ -13389,11 +13394,11 @@
    "form": "S-1",
    "industry": "Finance Services",
    "kind": "company",
-   "last_activity": "2026-03-03",
+   "last_activity": "2026-12-29",
    "latest": {
-    "date": "2026-03-03",
+    "date": "2026-12-29",
     "form": "S-1/A",
-    "url": "https://www.sec.gov/Archives/edgar/data/1996450/000121390026022622/ea0275904-s1a1_dmint.htm"
+    "url": "https://www.sec.gov/Archives/edgar/data/1996450/000118518526006261/dmints1a2121626.htm"
    },
    "listing_date": null,
    "location": "NY",
@@ -13404,7 +13409,7 @@
    "sector": "Finance",
    "sic": 6199,
    "stage": "amended",
-   "stalled": true,
+   "stalled": false,
    "tickers": [],
    "unpriced": false,
    "withdrawn_date": null
@@ -21008,7 +21013,7 @@
     {
      "date": "2026-12-10",
      "form": "F-1",
-     "url": "https://www.sec.gov/Archives/edgar/data/2057930/000168316826009399/citylife_ex107.htm"
+     "url": "https://www.sec.gov/Archives/edgar/data/2057930/000168316826009399/citylife_f1.htm"
     },
     {
      "date": "2026-12-28",
@@ -27889,7 +27894,7 @@
    "withdrawn_date": null
   },
   "2080335": {
-   "amendments": 2,
+   "amendments": 3,
    "cik": 2080335,
    "draft_date": "2025-08-22",
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2080335",
@@ -27910,6 +27915,11 @@
      "date": "2026-03-02",
      "form": "F-1/A",
      "url": "https://www.sec.gov/Archives/edgar/data/2080335/000118518526000718/tyamgf1a2022626.htm"
+    },
+    {
+     "date": "2026-12-29",
+     "form": "F-1/A",
+     "url": "https://www.sec.gov/Archives/edgar/data/2080335/000121390026133396/ea0316213-f1a3_tyam.htm"
     }
    ],
    "first_filed": "2025-12-19",
@@ -27917,11 +27927,11 @@
    "form": "F-1",
    "industry": "Services-Management Consulting Services",
    "kind": "company",
-   "last_activity": "2026-03-02",
+   "last_activity": "2026-12-29",
    "latest": {
-    "date": "2026-03-02",
+    "date": "2026-12-29",
     "form": "F-1/A",
-    "url": "https://www.sec.gov/Archives/edgar/data/2080335/000118518526000718/tyamgf1a2022626.htm"
+    "url": "https://www.sec.gov/Archives/edgar/data/2080335/000121390026133396/ea0316213-f1a3_tyam.htm"
    },
    "listing_date": null,
    "location": "Hong Kong",
@@ -27932,7 +27942,7 @@
    "sector": "Business services",
    "sic": 8742,
    "stage": "amended",
-   "stalled": true,
+   "stalled": false,
    "tickers": [],
    "unpriced": false,
    "withdrawn_date": null
@@ -34568,7 +34578,7 @@
     {
      "date": "2026-03-12",
      "form": "F-1",
-     "url": "https://www.sec.gov/Archives/edgar/data/2088375/000121390026026605/ea027822301ex-fee.htm"
+     "url": "https://www.sec.gov/Archives/edgar/data/2088375/000121390026026605/ea0278223-f1_turbogen.htm"
     },
     {
      "date": "2026-03-20",
@@ -47439,12 +47449,12 @@
     {
      "date": "2026-08-03",
      "form": "F-1",
-     "url": "https://www.sec.gov/Archives/edgar/data/2113060/000119312526330877/d36013dexfilingfees.htm"
+     "url": "https://www.sec.gov/Archives/edgar/data/2113060/000119312526330877/d36013df1.htm"
     },
     {
      "date": "2026-08-18",
      "form": "F-1/A",
-     "url": "https://www.sec.gov/Archives/edgar/data/2113060/000119312526355643/d36013dexfilingfees.htm"
+     "url": "https://www.sec.gov/Archives/edgar/data/2113060/000119312526355643/d36013df1a.htm"
     },
     {
      "date": "2026-08-26",
@@ -47461,7 +47471,7 @@
    "latest": {
     "date": "2026-08-18",
     "form": "F-1/A",
-    "url": "https://www.sec.gov/Archives/edgar/data/2113060/000119312526355643/d36013dexfilingfees.htm"
+    "url": "https://www.sec.gov/Archives/edgar/data/2113060/000119312526355643/d36013df1a.htm"
    },
    "listing_date": null,
    "location": "Finland",

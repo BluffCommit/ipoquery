@@ -3220,9 +3220,9 @@
   },
   "1996450": {
    "form": "S-1/A",
-   "date": "2026-03-03",
-   "url": "https://www.sec.gov/Archives/edgar/data/1996450/000121390026022622/ea0275904-s1a1_dmint.htm",
-   "read": "2026-11-18",
+   "date": "2026-12-29",
+   "url": "https://www.sec.gov/Archives/edgar/data/1996450/000118518526006261/dmints1a2121626.htm",
+   "read": "2026-12-29",
    "result": "not confirmed",
    "notes": [
     "no price range in this filing yet"
@@ -3240,9 +3240,9 @@
   },
   "2080335": {
    "form": "F-1/A",
-   "date": "2026-03-02",
-   "url": "https://www.sec.gov/Archives/edgar/data/2080335/000118518526000718/tyamgf1a2022626.htm",
-   "read": "2026-11-18",
+   "date": "2026-12-29",
+   "url": "https://www.sec.gov/Archives/edgar/data/2080335/000121390026133396/ea0316213-f1a3_tyam.htm",
+   "read": "2026-12-29",
    "result": "not confirmed",
    "notes": [
     "price range 4.0 to 6.0 is not confirmed anywhere else in the filing"
