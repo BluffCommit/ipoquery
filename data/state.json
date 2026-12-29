@@ -18213,7 +18213,7 @@
    "sector": "Telecom and media",
    "sic": 7819,
    "stage": "amended",
-   "stalled": false,
+   "stalled": true,
    "tickers": [],
    "unpriced": false,
    "withdrawn_date": null
@@ -29575,7 +29575,7 @@
    "sector": "Finance",
    "sic": 6770,
    "stage": "amended",
-   "stalled": false,
+   "stalled": true,
    "tickers": [],
    "unpriced": false,
    "withdrawn_date": null
@@ -32652,6 +32652,45 @@
    "prior_attempts": 0,
    "sector": "Finance",
    "sic": 6770,
+   "stage": "filed",
+   "stalled": false,
+   "tickers": [],
+   "unpriced": false,
+   "withdrawn_date": null
+  },
+  "2086584": {
+   "amendments": 0,
+   "cik": 2086584,
+   "draft_date": "2026-10-13",
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2086584",
+   "effective_date": null,
+   "exchanges": [],
+   "filings": [
+    {
+     "date": "2026-12-28",
+     "form": "F-1",
+     "url": "https://www.sec.gov/Archives/edgar/data/2086584/000149315226058415/formf-1.htm"
+    }
+   ],
+   "first_filed": "2026-12-28",
+   "foreign": true,
+   "form": "F-1",
+   "industry": "Services-Prepackaged Software",
+   "kind": "company",
+   "last_activity": "2026-12-28",
+   "latest": {
+    "date": "2026-12-28",
+    "form": "F-1",
+    "url": "https://www.sec.gov/Archives/edgar/data/2086584/000149315226058415/formf-1.htm"
+   },
+   "listing_date": null,
+   "location": "VA",
+   "marketing": false,
+   "name": "Edge Total Intelligence Inc.",
+   "priced_date": null,
+   "prior_attempts": 0,
+   "sector": "Software and internet",
+   "sic": 7372,
    "stage": "filed",
    "stalled": false,
    "tickers": [],
@@ -58496,6 +58535,45 @@
    "unpriced": false,
    "withdrawn_date": null
   },
+  "2164352": {
+   "amendments": 0,
+   "cik": 2164352,
+   "draft_date": null,
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2164352",
+   "effective_date": null,
+   "exchanges": [],
+   "filings": [
+    {
+     "date": "2026-12-28",
+     "form": "S-1",
+     "url": "https://www.sec.gov/Archives/edgar/data/2164352/000118518526006258/ct2acs1120826.htm"
+    }
+   ],
+   "first_filed": "2026-12-28",
+   "foreign": false,
+   "form": "S-1",
+   "industry": "",
+   "kind": "spac",
+   "last_activity": "2026-12-28",
+   "latest": {
+    "date": "2026-12-28",
+    "form": "S-1",
+    "url": "https://www.sec.gov/Archives/edgar/data/2164352/000118518526006258/ct2acs1120826.htm"
+   },
+   "listing_date": null,
+   "location": "FL",
+   "marketing": false,
+   "name": "ClearThink 2 Acquisition Corp.",
+   "priced_date": null,
+   "prior_attempts": 0,
+   "sector": "Not yet classified",
+   "sic": 0,
+   "stage": "filed",
+   "stalled": false,
+   "tickers": [],
+   "unpriced": false,
+   "withdrawn_date": null
+  },
   "2165147": {
    "amendments": 0,
    "cik": 2165147,
@@ -58681,6 +58759,45 @@
    "location": "MA",
    "marketing": false,
    "name": "Fidelity Hyperliquid Fund",
+   "priced_date": null,
+   "prior_attempts": 0,
+   "sector": "Not yet classified",
+   "sic": 0,
+   "stage": "filed",
+   "stalled": false,
+   "tickers": [],
+   "unpriced": false,
+   "withdrawn_date": null
+  },
+  "2166689": {
+   "amendments": 0,
+   "cik": 2166689,
+   "draft_date": null,
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2166689",
+   "effective_date": null,
+   "exchanges": [],
+   "filings": [
+    {
+     "date": "2026-12-28",
+     "form": "S-1",
+     "url": "https://www.sec.gov/Archives/edgar/data/2166689/000216668926000003/s1_lavenzia.htm"
+    }
+   ],
+   "first_filed": "2026-12-28",
+   "foreign": false,
+   "form": "S-1",
+   "industry": "",
+   "kind": "company",
+   "last_activity": "2026-12-28",
+   "latest": {
+    "date": "2026-12-28",
+    "form": "S-1",
+    "url": "https://www.sec.gov/Archives/edgar/data/2166689/000216668926000003/s1_lavenzia.htm"
+   },
+   "listing_date": null,
+   "location": "WY",
+   "marketing": false,
+   "name": "Lavenzia Corp",
    "priced_date": null,
    "prior_attempts": 0,
    "sector": "Not yet classified",
@@ -58947,7 +59064,7 @@
    "withdrawn_date": "2026-09-16"
   }
  },
- "index_day": "2026-12-28",
+ "index_day": "2026-12-29",
  "quarters_done": [
   "2025Q4",
   "2026Q1",

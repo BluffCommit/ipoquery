@@ -1,9 +1,9 @@
 {
  "source": "SEC EDGAR",
- "data_changed": "2026-12-28",
+ "data_changed": "2026-12-29",
  "counts": {
   "amended": 240,
-  "filed": 127,
+  "filed": 130,
   "effective": 167,
   "withdrawn": 56,
   "priced": 314
@@ -111,6 +111,45 @@
     }
    ],
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2083345"
+  },
+  {
+   "cik": 2166689,
+   "name": "Lavenzia Corp",
+   "tickers": [],
+   "exchanges": [],
+   "sic": 0,
+   "industry": "",
+   "sector": "Not yet classified",
+   "kind": "company",
+   "location": "WY",
+   "foreign": false,
+   "form": "S-1",
+   "stage": "filed",
+   "stalled": false,
+   "unpriced": false,
+   "first_filed": "2026-12-28",
+   "draft_date": null,
+   "amendments": 0,
+   "marketing": false,
+   "effective_date": null,
+   "listing_date": null,
+   "priced_date": null,
+   "withdrawn_date": null,
+   "last_activity": "2026-12-28",
+   "prior_attempts": 0,
+   "latest": {
+    "form": "S-1",
+    "date": "2026-12-28",
+    "url": "https://www.sec.gov/Archives/edgar/data/2166689/000216668926000003/s1_lavenzia.htm"
+   },
+   "filings": [
+    {
+     "form": "S-1",
+     "date": "2026-12-28",
+     "url": "https://www.sec.gov/Archives/edgar/data/2166689/000216668926000003/s1_lavenzia.htm"
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2166689"
   },
   {
    "cik": 1858939,
@@ -279,6 +318,84 @@
     }
    ],
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=1954227"
+  },
+  {
+   "cik": 2086584,
+   "name": "Edge Total Intelligence Inc.",
+   "tickers": [],
+   "exchanges": [],
+   "sic": 7372,
+   "industry": "Services-Prepackaged Software",
+   "sector": "Software and internet",
+   "kind": "company",
+   "location": "VA",
+   "foreign": true,
+   "form": "F-1",
+   "stage": "filed",
+   "stalled": false,
+   "unpriced": false,
+   "first_filed": "2026-12-28",
+   "draft_date": "2026-10-13",
+   "amendments": 0,
+   "marketing": false,
+   "effective_date": null,
+   "listing_date": null,
+   "priced_date": null,
+   "withdrawn_date": null,
+   "last_activity": "2026-12-28",
+   "prior_attempts": 0,
+   "latest": {
+    "form": "F-1",
+    "date": "2026-12-28",
+    "url": "https://www.sec.gov/Archives/edgar/data/2086584/000149315226058415/formf-1.htm"
+   },
+   "filings": [
+    {
+     "form": "F-1",
+     "date": "2026-12-28",
+     "url": "https://www.sec.gov/Archives/edgar/data/2086584/000149315226058415/formf-1.htm"
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2086584"
+  },
+  {
+   "cik": 2164352,
+   "name": "ClearThink 2 Acquisition Corp.",
+   "tickers": [],
+   "exchanges": [],
+   "sic": 0,
+   "industry": "",
+   "sector": "Not yet classified",
+   "kind": "spac",
+   "location": "FL",
+   "foreign": false,
+   "form": "S-1",
+   "stage": "filed",
+   "stalled": false,
+   "unpriced": false,
+   "first_filed": "2026-12-28",
+   "draft_date": null,
+   "amendments": 0,
+   "marketing": false,
+   "effective_date": null,
+   "listing_date": null,
+   "priced_date": null,
+   "withdrawn_date": null,
+   "last_activity": "2026-12-28",
+   "prior_attempts": 0,
+   "latest": {
+    "form": "S-1",
+    "date": "2026-12-28",
+    "url": "https://www.sec.gov/Archives/edgar/data/2164352/000118518526006258/ct2acs1120826.htm"
+   },
+   "filings": [
+    {
+     "form": "S-1",
+     "date": "2026-12-28",
+     "url": "https://www.sec.gov/Archives/edgar/data/2164352/000118518526006258/ct2acs1120826.htm"
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2164352"
   },
   {
    "cik": 2057930,
@@ -41792,7 +41909,7 @@
    "foreign": true,
    "form": "F-1",
    "stage": "amended",
-   "stalled": false,
+   "stalled": true,
    "unpriced": false,
    "first_filed": "2025-02-21",
    "draft_date": "2024-10-18",
@@ -41861,7 +41978,7 @@
    "foreign": true,
    "form": "S-1",
    "stage": "amended",
-   "stalled": false,
+   "stalled": true,
    "unpriced": false,
    "first_filed": "2025-12-23",
    "draft_date": "2025-08-26",

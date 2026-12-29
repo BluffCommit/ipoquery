@@ -3728,6 +3728,26 @@
    "notes": [
     "no price range in this filing yet"
    ]
+  },
+  "2166689": {
+   "form": "S-1",
+   "date": "2026-12-28",
+   "url": "https://www.sec.gov/Archives/edgar/data/2166689/000216668926000003/s1_lavenzia.htm",
+   "read": "2026-12-29",
+   "result": "not confirmed",
+   "notes": [
+    "no price range in this filing yet"
+   ]
+  },
+  "2086584": {
+   "form": "F-1",
+   "date": "2026-12-28",
+   "url": "https://www.sec.gov/Archives/edgar/data/2086584/000149315226058415/formf-1.htm",
+   "read": "2026-12-29",
+   "result": "not confirmed",
+   "notes": [
+    "no price range in this filing yet"
+   ]
   }
  }
 }
