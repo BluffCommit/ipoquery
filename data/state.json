@@ -8913,7 +8913,7 @@
    "withdrawn_date": "2026-05-06"
   },
   "1876431": {
-   "amendments": 6,
+   "amendments": 7,
    "cik": 1876431,
    "draft_date": "2021-09-30",
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=1876431",
@@ -8923,11 +8923,6 @@
     "Nasdaq"
    ],
    "filings": [
-    {
-     "date": "2022-06-21",
-     "form": "F-1/A",
-     "url": "https://www.sec.gov/Archives/edgar/data/1876431/000110465922073042/tm2212435-8_f1a.htm"
-    },
     {
      "date": "2022-06-28",
      "form": "F-1/A",
@@ -8982,6 +8977,11 @@
      "date": "2026-09-22",
      "form": "F-1/A",
      "url": "https://www.sec.gov/Archives/edgar/data/1876431/000162828026062972/preneticsglobalf-1a3resale.htm"
+    },
+    {
+     "date": "2026-12-30",
+     "form": "F-1/A",
+     "url": "https://www.sec.gov/Archives/edgar/data/1876431/000162828026081468/preneticsglobalf-1a4resale.htm"
     }
    ],
    "first_filed": "2022-05-27",
@@ -8989,11 +8989,11 @@
    "form": "F-1",
    "industry": "Pharmaceutical Preparations",
    "kind": "company",
-   "last_activity": "2026-09-22",
+   "last_activity": "2026-12-30",
    "latest": {
-    "date": "2026-09-22",
+    "date": "2026-12-30",
     "form": "F-1/A",
-    "url": "https://www.sec.gov/Archives/edgar/data/1876431/000162828026062972/preneticsglobalf-1a3resale.htm"
+    "url": "https://www.sec.gov/Archives/edgar/data/1876431/000162828026081468/preneticsglobalf-1a4resale.htm"
    },
    "listing_date": null,
    "location": "Hong Kong",
