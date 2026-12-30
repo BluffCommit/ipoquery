@@ -9348,7 +9348,7 @@
    "sector": "Biotech and pharma",
    "sic": 2834,
    "stage": "amended",
-   "stalled": false,
+   "stalled": true,
    "tickers": [
     "INNPF"
    ],
@@ -59084,7 +59084,7 @@
    "withdrawn_date": "2026-09-16"
   }
  },
- "index_day": "2026-12-29",
+ "index_day": "2026-12-30",
  "quarters_done": [
   "2025Q4",
   "2026Q1",
