@@ -52434,7 +52434,7 @@
    "withdrawn_date": null
   },
   "2133022": {
-   "amendments": 1,
+   "amendments": 2,
    "cik": 2133022,
    "draft_date": "2026-05-19",
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2133022",
@@ -52460,6 +52460,11 @@
      "date": "2026-09-24",
      "form": "FWP",
      "url": "https://www.sec.gov/Archives/edgar/data/2133022/000119312526401224/d180208dfwp.htm"
+    },
+    {
+     "date": "2026-12-30",
+     "form": "S-1/A",
+     "url": "https://www.sec.gov/Archives/edgar/data/2133022/000162828026081480/oura-sx1a2.htm"
     }
    ],
    "first_filed": "2026-09-03",
@@ -52467,11 +52472,11 @@
    "form": "S-1",
    "industry": "Electronic Computers",
    "kind": "company",
-   "last_activity": "2026-09-24",
+   "last_activity": "2026-12-30",
    "latest": {
-    "date": "2026-09-21",
+    "date": "2026-12-30",
     "form": "S-1/A",
-    "url": "https://www.sec.gov/Archives/edgar/data/2133022/000119312526396051/d119865ds1a.htm"
+    "url": "https://www.sec.gov/Archives/edgar/data/2133022/000162828026081480/oura-sx1a2.htm"
    },
    "listing_date": null,
    "location": "CA",

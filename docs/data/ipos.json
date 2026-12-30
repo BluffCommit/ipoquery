@@ -110,6 +110,67 @@
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=1876431"
   },
   {
+   "cik": 2133022,
+   "name": "Oura Inc.",
+   "tickers": [
+    "OURA"
+   ],
+   "exchanges": [],
+   "sic": 3571,
+   "industry": "Electronic Computers",
+   "sector": "Hardware and chips",
+   "kind": "company",
+   "location": "CA",
+   "foreign": false,
+   "form": "S-1",
+   "stage": "amended",
+   "stalled": false,
+   "unpriced": false,
+   "first_filed": "2026-09-03",
+   "draft_date": "2026-05-19",
+   "amendments": 2,
+   "marketing": true,
+   "effective_date": null,
+   "listing_date": null,
+   "priced_date": null,
+   "withdrawn_date": null,
+   "last_activity": "2026-12-30",
+   "prior_attempts": 0,
+   "latest": {
+    "form": "S-1/A",
+    "date": "2026-12-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/2133022/000162828026081480/oura-sx1a2.htm"
+   },
+   "filings": [
+    {
+     "form": "S-1",
+     "date": "2026-09-03",
+     "url": "https://www.sec.gov/Archives/edgar/data/2133022/000119312526381855/d119865ds1.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-09-21",
+     "url": "https://www.sec.gov/Archives/edgar/data/2133022/000119312526396051/d119865ds1a.htm"
+    },
+    {
+     "form": "FWP",
+     "date": "2026-09-21",
+     "url": "https://www.sec.gov/Archives/edgar/data/2133022/000119312526396384/d79478dfwp.htm"
+    },
+    {
+     "form": "FWP",
+     "date": "2026-09-24",
+     "url": "https://www.sec.gov/Archives/edgar/data/2133022/000119312526401224/d180208dfwp.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-12-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/2133022/000162828026081480/oura-sx1a2.htm"
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2133022"
+  },
+  {
    "cik": 2080335,
    "name": "TY AM Group (Holdings) Ltd",
    "tickers": [],
@@ -16221,62 +16282,6 @@
    "tickers": [],
    "unpriced": false,
    "withdrawn_date": null
-  },
-  {
-   "cik": 2133022,
-   "name": "Oura Inc.",
-   "tickers": [
-    "OURA"
-   ],
-   "exchanges": [],
-   "sic": 3571,
-   "industry": "Electronic Computers",
-   "sector": "Hardware and chips",
-   "kind": "company",
-   "location": "CA",
-   "foreign": false,
-   "form": "S-1",
-   "stage": "amended",
-   "stalled": false,
-   "unpriced": false,
-   "first_filed": "2026-09-03",
-   "draft_date": "2026-05-19",
-   "amendments": 1,
-   "marketing": true,
-   "effective_date": null,
-   "listing_date": null,
-   "priced_date": null,
-   "withdrawn_date": null,
-   "last_activity": "2026-09-24",
-   "prior_attempts": 0,
-   "latest": {
-    "form": "S-1/A",
-    "date": "2026-09-21",
-    "url": "https://www.sec.gov/Archives/edgar/data/2133022/000119312526396051/d119865ds1a.htm"
-   },
-   "filings": [
-    {
-     "form": "S-1",
-     "date": "2026-09-03",
-     "url": "https://www.sec.gov/Archives/edgar/data/2133022/000119312526381855/d119865ds1.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2026-09-21",
-     "url": "https://www.sec.gov/Archives/edgar/data/2133022/000119312526396051/d119865ds1a.htm"
-    },
-    {
-     "form": "FWP",
-     "date": "2026-09-21",
-     "url": "https://www.sec.gov/Archives/edgar/data/2133022/000119312526396384/d79478dfwp.htm"
-    },
-    {
-     "form": "FWP",
-     "date": "2026-09-24",
-     "url": "https://www.sec.gov/Archives/edgar/data/2133022/000119312526401224/d180208dfwp.htm"
-    }
-   ],
-   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2133022"
   },
   {
    "cik": 2141512,
