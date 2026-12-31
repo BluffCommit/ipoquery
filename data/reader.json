@@ -3738,6 +3738,36 @@
    "notes": [
     "no price range in this filing yet"
    ]
+  },
+  "2169250": {
+   "form": "S-1",
+   "date": "2026-12-30",
+   "url": "https://www.sec.gov/Archives/edgar/data/2169250/000152013826000605/baiguyan_s1.htm",
+   "read": "2026-12-31",
+   "result": "not confirmed",
+   "notes": [
+    "no price range in this filing yet"
+   ]
+  },
+  "1807687": {
+   "form": "S-1",
+   "date": "2026-12-29",
+   "url": "https://www.sec.gov/Archives/edgar/data/1807687/000121390026133301/ea0316124-s1_soteria.htm",
+   "read": "2026-12-31",
+   "result": "not confirmed",
+   "notes": [
+    "existing holders are selling, but the number of shares could not be read"
+   ]
+  },
+  "2146981": {
+   "form": "F-1",
+   "date": "2026-12-29",
+   "url": "https://www.sec.gov/Archives/edgar/data/2146981/000110465926141341/tm2621185-15_f1.htm",
+   "read": "2026-12-31",
+   "result": "not confirmed",
+   "notes": [
+    "no price range in this filing yet"
+   ]
   }
  }
 }

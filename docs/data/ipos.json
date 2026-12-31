@@ -1,10 +1,10 @@
 {
  "source": "SEC EDGAR",
- "data_changed": "2026-12-30",
+ "data_changed": "2026-12-31",
  "counts": {
   "effective": 167,
   "amended": 240,
-  "filed": 130,
+  "filed": 134,
   "withdrawn": 56,
   "priced": 314
  },
@@ -112,9 +112,7 @@
   {
    "cik": 2133022,
    "name": "Oura Inc.",
-   "tickers": [
-    "OURA"
-   ],
+   "tickers": [],
    "exchanges": [],
    "sic": 3571,
    "industry": "Electronic Computers",
@@ -171,6 +169,45 @@
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2133022"
   },
   {
+   "cik": 2169250,
+   "name": "BAIGU YAN INC.",
+   "tickers": [],
+   "exchanges": [],
+   "sic": 0,
+   "industry": "",
+   "sector": "Not yet classified",
+   "kind": "company",
+   "location": "NY",
+   "foreign": false,
+   "form": "S-1",
+   "stage": "filed",
+   "stalled": false,
+   "unpriced": false,
+   "first_filed": "2026-12-30",
+   "draft_date": null,
+   "amendments": 0,
+   "marketing": false,
+   "effective_date": null,
+   "listing_date": null,
+   "priced_date": null,
+   "withdrawn_date": null,
+   "last_activity": "2026-12-30",
+   "prior_attempts": 0,
+   "latest": {
+    "form": "S-1",
+    "date": "2026-12-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/2169250/000152013826000605/baiguyan_s1.htm"
+   },
+   "filings": [
+    {
+     "form": "S-1",
+     "date": "2026-12-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/2169250/000152013826000605/baiguyan_s1.htm"
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2169250"
+  },
+  {
    "cik": 2080335,
    "name": "TY AM Group (Holdings) Ltd",
    "tickers": [],
@@ -223,6 +260,84 @@
     }
    ],
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2080335"
+  },
+  {
+   "cik": 1807687,
+   "name": "Soteria Battery Innovation Group Inc.",
+   "tickers": [],
+   "exchanges": [],
+   "sic": 3690,
+   "industry": "Miscellaneous Electrical Machinery, Equipment & Supplies",
+   "sector": "Industrials",
+   "kind": "company",
+   "location": "SC",
+   "foreign": false,
+   "form": "S-1",
+   "stage": "filed",
+   "stalled": false,
+   "unpriced": false,
+   "first_filed": "2026-12-29",
+   "draft_date": null,
+   "amendments": 0,
+   "marketing": false,
+   "effective_date": null,
+   "listing_date": null,
+   "priced_date": null,
+   "withdrawn_date": null,
+   "last_activity": "2026-12-29",
+   "prior_attempts": 0,
+   "latest": {
+    "form": "S-1",
+    "date": "2026-12-29",
+    "url": "https://www.sec.gov/Archives/edgar/data/1807687/000121390026133301/ea0316124-s1_soteria.htm"
+   },
+   "filings": [
+    {
+     "form": "S-1",
+     "date": "2026-12-29",
+     "url": "https://www.sec.gov/Archives/edgar/data/1807687/000121390026133301/ea0316124-s1_soteria.htm"
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=1807687"
+  },
+  {
+   "cik": 2167374,
+   "name": "Siris Performance Acquisition Corp.",
+   "tickers": [],
+   "exchanges": [],
+   "sic": 6770,
+   "industry": "Blank Checks",
+   "sector": "Finance",
+   "kind": "spac",
+   "location": "FL",
+   "foreign": false,
+   "form": "S-1",
+   "stage": "filed",
+   "stalled": false,
+   "unpriced": false,
+   "first_filed": "2026-12-29",
+   "draft_date": "2026-12-09",
+   "amendments": 0,
+   "marketing": false,
+   "effective_date": null,
+   "listing_date": null,
+   "priced_date": null,
+   "withdrawn_date": null,
+   "last_activity": "2026-12-29",
+   "prior_attempts": 0,
+   "latest": {
+    "form": "S-1",
+    "date": "2026-12-29",
+    "url": "https://www.sec.gov/Archives/edgar/data/2167374/000121390026133632/ea0316061-01.htm"
+   },
+   "filings": [
+    {
+     "form": "S-1",
+     "date": "2026-12-29",
+     "url": "https://www.sec.gov/Archives/edgar/data/2167374/000121390026133632/ea0316061-01.htm"
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2167374"
   },
   {
    "cik": 2142104,
@@ -422,6 +537,45 @@
     }
    ],
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2045931"
+  },
+  {
+   "cik": 2146981,
+   "name": "A.D.A.M. Innovations Corp",
+   "tickers": [],
+   "exchanges": [],
+   "sic": 8071,
+   "industry": "Services-Medical Laboratories",
+   "sector": "Health care",
+   "kind": "company",
+   "location": "Japan",
+   "foreign": true,
+   "form": "F-1",
+   "stage": "filed",
+   "stalled": false,
+   "unpriced": false,
+   "first_filed": "2026-12-29",
+   "draft_date": "2026-08-14",
+   "amendments": 0,
+   "marketing": false,
+   "effective_date": null,
+   "listing_date": null,
+   "priced_date": null,
+   "withdrawn_date": null,
+   "last_activity": "2026-12-29",
+   "prior_attempts": 0,
+   "latest": {
+    "form": "F-1",
+    "date": "2026-12-29",
+    "url": "https://www.sec.gov/Archives/edgar/data/2146981/000110465926141341/tm2621185-15_f1.htm"
+   },
+   "filings": [
+    {
+     "form": "F-1",
+     "date": "2026-12-29",
+     "url": "https://www.sec.gov/Archives/edgar/data/2146981/000110465926141341/tm2621185-15_f1.htm"
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2146981"
   },
   {
    "cik": 2159455,
@@ -6422,7 +6576,7 @@
    "form": "S-1",
    "stage": "effective",
    "stalled": false,
-   "unpriced": false,
+   "unpriced": true,
    "first_filed": "2018-08-30",
    "draft_date": "2017-12-01",
    "amendments": 3,
