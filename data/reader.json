@@ -1241,13 +1241,13 @@
   },
   "1977251": {
    "form": "F-1/A",
-   "date": "2026-09-18",
-   "url": "https://www.sec.gov/Archives/edgar/data/1977251/000149315226043327/formf-1a.htm",
-   "read": "2026-11-18",
+   "date": "2026-12-31",
+   "url": "https://www.sec.gov/Archives/edgar/data/1977251/000149315226058939/formf-1a.htm",
+   "read": "2026-12-31",
    "result": "not confirmed",
    "notes": [
     "the number of shares sold by existing holders is not stated the same way twice",
-    "near: ated september 18, 2026 skubbs holdings limited 4,000,000 ordinary shares being offered by the company 1,000,000 ordinary shares being offered by the selling shareholder this is an initial public offering of ordinary shares, $0.001 par value per share, of skubbs holdings limited,"
+    "near: dated december 30, 2026 skubbs holdings limited 4,000,000 ordinary shares being offered by the company 1,000,000 ordinary shares being offered by the selling shareholder this is an initial public offering of ordinary shares, $0.001 par value per share, of skubbs holdings limited,"
    ]
   },
   "2089160": {

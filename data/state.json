@@ -6404,16 +6404,11 @@
    "cik": 1795851,
    "draft_date": "2025-02-13",
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=1795851",
-   "effective_date": "2026-12-11",
+   "effective_date": "2026-12-30",
    "exchanges": [
     "Nasdaq"
    ],
    "filings": [
-    {
-     "date": "2026-01-29",
-     "form": "S-1/A",
-     "url": "https://www.sec.gov/Archives/edgar/data/1795851/000166357726000027/favo_s1a1.htm"
-    },
     {
      "date": "2026-04-28",
      "form": "S-1/A",
@@ -6468,6 +6463,11 @@
      "date": "2026-12-21",
      "form": "S-1",
      "url": "https://www.sec.gov/Archives/edgar/data/1795851/000166357726000423/swrd_s1envy.htm"
+    },
+    {
+     "date": "2026-12-30",
+     "form": "EFFECT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1795851/999999999526003994/xslEFFECTX01/primary_doc.xml"
     }
    ],
    "first_filed": "2025-11-17",
@@ -6475,7 +6475,7 @@
    "form": "S-1",
    "industry": "Short-Term Business Credit Institutions",
    "kind": "company",
-   "last_activity": "2026-12-21",
+   "last_activity": "2026-12-30",
    "latest": {
     "date": "2026-12-21",
     "form": "S-1",
@@ -6734,7 +6734,7 @@
   "1807687": {
    "amendments": 0,
    "cik": 1807687,
-   "draft_date": null,
+   "draft_date": "2026-10-16",
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=1807687",
    "effective_date": null,
    "exchanges": [],
@@ -12757,7 +12757,7 @@
    "withdrawn_date": null
   },
   "1977251": {
-   "amendments": 1,
+   "amendments": 2,
    "cik": 1977251,
    "draft_date": "2023-06-09",
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=1977251",
@@ -12783,6 +12783,11 @@
      "date": "2026-09-18",
      "form": "F-1/A",
      "url": "https://www.sec.gov/Archives/edgar/data/1977251/000149315226043327/formf-1a.htm"
+    },
+    {
+     "date": "2026-12-31",
+     "form": "F-1/A",
+     "url": "https://www.sec.gov/Archives/edgar/data/1977251/000149315226058939/formf-1a.htm"
     }
    ],
    "first_filed": "2024-03-04",
@@ -12790,11 +12795,11 @@
    "form": "F-1",
    "industry": "Services-Computer Programming Services",
    "kind": "company",
-   "last_activity": "2026-09-18",
+   "last_activity": "2026-12-31",
    "latest": {
-    "date": "2026-09-18",
+    "date": "2026-12-31",
     "form": "F-1/A",
-    "url": "https://www.sec.gov/Archives/edgar/data/1977251/000149315226043327/formf-1a.htm"
+    "url": "https://www.sec.gov/Archives/edgar/data/1977251/000149315226058939/formf-1a.htm"
    },
    "listing_date": null,
    "location": "Singapore",
@@ -12806,9 +12811,7 @@
    "sic": 7371,
    "stage": "amended",
    "stalled": false,
-   "tickers": [
-    "SKUB"
-   ],
+   "tickers": [],
    "unpriced": false,
    "withdrawn_date": null
   },
@@ -21051,7 +21054,7 @@
    "cik": 2057930,
    "draft_date": "2025-03-07",
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2057930",
-   "effective_date": null,
+   "effective_date": "2026-12-30",
    "exchanges": [],
    "filings": [
     {
@@ -21063,6 +21066,11 @@
      "date": "2026-12-28",
      "form": "F-1/A",
      "url": "https://www.sec.gov/Archives/edgar/data/2057930/000168316826009788/citylife_f1a1.htm"
+    },
+    {
+     "date": "2026-12-30",
+     "form": "EFFECT",
+     "url": "https://www.sec.gov/Archives/edgar/data/2057930/999999999526003985/xslEFFECTX01/primary_doc.xml"
     }
    ],
    "first_filed": "2026-12-10",
@@ -21070,7 +21078,7 @@
    "form": "F-1",
    "industry": "Wholesale-Machinery, Equipment & Supplies",
    "kind": "company",
-   "last_activity": "2026-12-28",
+   "last_activity": "2026-12-30",
    "latest": {
     "date": "2026-12-28",
     "form": "F-1/A",
@@ -21084,7 +21092,7 @@
    "prior_attempts": 0,
    "sector": "Industrials",
    "sic": 5080,
-   "stage": "amended",
+   "stage": "effective",
    "stalled": false,
    "tickers": [],
    "unpriced": false,
@@ -56126,7 +56134,7 @@
    "cik": 2146369,
    "draft_date": null,
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2146369",
-   "effective_date": null,
+   "effective_date": "2026-12-30",
    "exchanges": [],
    "filings": [
     {
@@ -56153,6 +56161,11 @@
      "date": "2026-12-18",
      "form": "S-1/A",
      "url": "https://www.sec.gov/Archives/edgar/data/2146369/000147793226007620/londonla_s1a.htm"
+    },
+    {
+     "date": "2026-12-30",
+     "form": "EFFECT",
+     "url": "https://www.sec.gov/Archives/edgar/data/2146369/999999999526003973/xslEFFECTX01/primary_doc.xml"
     }
    ],
    "first_filed": "2026-07-20",
@@ -56160,7 +56173,7 @@
    "form": "S-1",
    "industry": "Services-Educational Services",
    "kind": "company",
-   "last_activity": "2026-12-18",
+   "last_activity": "2026-12-30",
    "latest": {
     "date": "2026-12-18",
     "form": "S-1/A",
@@ -56174,7 +56187,7 @@
    "prior_attempts": 0,
    "sector": "Consumer and retail",
    "sic": 8200,
-   "stage": "amended",
+   "stage": "effective",
    "stalled": false,
    "tickers": [],
    "unpriced": false,

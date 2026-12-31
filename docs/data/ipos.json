@@ -2,13 +2,170 @@
  "source": "SEC EDGAR",
  "data_changed": "2026-12-31",
  "counts": {
-  "effective": 167,
-  "amended": 240,
+  "amended": 238,
+  "effective": 169,
   "filed": 134,
   "withdrawn": 56,
   "priced": 314
  },
  "ipos": [
+  {
+   "cik": 1977251,
+   "name": "Skubbs Holdings Ltd",
+   "tickers": [],
+   "exchanges": [],
+   "sic": 7371,
+   "industry": "Services-Computer Programming Services",
+   "sector": "Software and internet",
+   "kind": "company",
+   "location": "Singapore",
+   "foreign": true,
+   "form": "F-1",
+   "stage": "amended",
+   "stalled": false,
+   "unpriced": false,
+   "first_filed": "2024-03-04",
+   "draft_date": "2023-06-09",
+   "amendments": 2,
+   "marketing": false,
+   "effective_date": null,
+   "listing_date": null,
+   "priced_date": null,
+   "withdrawn_date": null,
+   "last_activity": "2026-12-31",
+   "prior_attempts": 0,
+   "latest": {
+    "form": "F-1/A",
+    "date": "2026-12-31",
+    "url": "https://www.sec.gov/Archives/edgar/data/1977251/000149315226058939/formf-1a.htm"
+   },
+   "filings": [
+    {
+     "form": "F-1",
+     "date": "2024-03-04",
+     "url": "https://www.sec.gov/Archives/edgar/data/1977251/000149315224008621/formf-1.htm"
+    },
+    {
+     "form": "F-1",
+     "date": "2025-02-24",
+     "url": "https://www.sec.gov/Archives/edgar/data/1977251/000149315225008057/formf-1.htm"
+    },
+    {
+     "form": "F-1",
+     "date": "2026-08-28",
+     "url": "https://www.sec.gov/Archives/edgar/data/1977251/000149315226040568/formf-1.htm"
+    },
+    {
+     "form": "F-1/A",
+     "date": "2026-09-18",
+     "url": "https://www.sec.gov/Archives/edgar/data/1977251/000149315226043327/formf-1a.htm"
+    },
+    {
+     "form": "F-1/A",
+     "date": "2026-12-31",
+     "url": "https://www.sec.gov/Archives/edgar/data/1977251/000149315226058939/formf-1a.htm"
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=1977251"
+  },
+  {
+   "cik": 1795851,
+   "name": "Stewards, Inc.",
+   "tickers": [
+    "SWRD"
+   ],
+   "exchanges": [
+    "Nasdaq"
+   ],
+   "sic": 6153,
+   "industry": "Short-Term Business Credit Institutions",
+   "sector": "Finance",
+   "kind": "company",
+   "location": "FL",
+   "foreign": false,
+   "form": "S-1",
+   "stage": "effective",
+   "stalled": false,
+   "unpriced": false,
+   "first_filed": "2025-11-17",
+   "draft_date": "2025-02-13",
+   "amendments": 6,
+   "marketing": false,
+   "effective_date": "2026-12-30",
+   "listing_date": "2026-09-09",
+   "priced_date": null,
+   "withdrawn_date": null,
+   "last_activity": "2026-12-30",
+   "prior_attempts": 0,
+   "latest": {
+    "form": "S-1",
+    "date": "2026-12-21",
+    "url": "https://www.sec.gov/Archives/edgar/data/1795851/000166357726000423/swrd_s1envy.htm"
+   },
+   "filings": [
+    {
+     "form": "S-1/A",
+     "date": "2026-04-28",
+     "url": "https://www.sec.gov/Archives/edgar/data/1795851/000166357726000119/favo_s1a2.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-06-01",
+     "url": "https://www.sec.gov/Archives/edgar/data/1795851/000166357726000181/favo_s1a3.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-06-12",
+     "url": "https://www.sec.gov/Archives/edgar/data/1795851/000166357726000189/swrd_s1a4.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-07-01",
+     "url": "https://www.sec.gov/Archives/edgar/data/1795851/000166357726000199/swrd_s1a5.htm"
+    },
+    {
+     "form": "EFFECT",
+     "date": "2026-07-14",
+     "url": "https://www.sec.gov/Archives/edgar/data/1795851/999999999526002287/xslEFFECTX01/primary_doc.xml"
+    },
+    {
+     "form": "8-A12B",
+     "date": "2026-09-09",
+     "url": "https://www.sec.gov/Archives/edgar/data/1795851/000166357726000264/swrd_8a.htm"
+    },
+    {
+     "form": "CERT",
+     "date": "2026-09-09",
+     "url": "https://www.sec.gov/Archives/edgar/data/1795851/000135445726000865/SWRD_8A_Cert_0001795851.pdf"
+    },
+    {
+     "form": "S-1",
+     "date": "2026-11-27",
+     "url": "https://www.sec.gov/Archives/edgar/data/1795851/000166357726000370/swrd_s1.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-12-09",
+     "url": "https://www.sec.gov/Archives/edgar/data/1795851/000166357726000387/swrd_s1a1.htm"
+    },
+    {
+     "form": "EFFECT",
+     "date": "2026-12-11",
+     "url": "https://www.sec.gov/Archives/edgar/data/1795851/999999999526003810/xslEFFECTX01/primary_doc.xml"
+    },
+    {
+     "form": "S-1",
+     "date": "2026-12-21",
+     "url": "https://www.sec.gov/Archives/edgar/data/1795851/000166357726000423/swrd_s1envy.htm"
+    },
+    {
+     "form": "EFFECT",
+     "date": "2026-12-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/1795851/999999999526003994/xslEFFECTX01/primary_doc.xml"
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=1795851"
+  },
   {
    "cik": 1876431,
    "name": "Prenetics Global Ltd",
@@ -169,6 +326,119 @@
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2133022"
   },
   {
+   "cik": 2146369,
+   "name": "Londonla Inc.",
+   "tickers": [],
+   "exchanges": [],
+   "sic": 8200,
+   "industry": "Services-Educational Services",
+   "sector": "Consumer and retail",
+   "kind": "company",
+   "location": "WY",
+   "foreign": false,
+   "form": "S-1",
+   "stage": "effective",
+   "stalled": false,
+   "unpriced": false,
+   "first_filed": "2026-07-20",
+   "draft_date": null,
+   "amendments": 4,
+   "marketing": false,
+   "effective_date": "2026-12-30",
+   "listing_date": null,
+   "priced_date": null,
+   "withdrawn_date": null,
+   "last_activity": "2026-12-30",
+   "prior_attempts": 0,
+   "latest": {
+    "form": "S-1/A",
+    "date": "2026-12-18",
+    "url": "https://www.sec.gov/Archives/edgar/data/2146369/000147793226007620/londonla_s1a.htm"
+   },
+   "filings": [
+    {
+     "form": "S-1",
+     "date": "2026-07-20",
+     "url": "https://www.sec.gov/Archives/edgar/data/2146369/000209757026000028/londonla-20260714_s1.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-09-28",
+     "url": "https://www.sec.gov/Archives/edgar/data/2146369/000209757026000030/londonla-20260911_s1a1.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-10-26",
+     "url": "https://www.sec.gov/Archives/edgar/data/2146369/000147793226006459/londonla_s1a.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-12-02",
+     "url": "https://www.sec.gov/Archives/edgar/data/2146369/000147793226007372/londonla_s1a.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-12-18",
+     "url": "https://www.sec.gov/Archives/edgar/data/2146369/000147793226007620/londonla_s1a.htm"
+    },
+    {
+     "form": "EFFECT",
+     "date": "2026-12-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/2146369/999999999526003973/xslEFFECTX01/primary_doc.xml"
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2146369"
+  },
+  {
+   "cik": 2057930,
+   "name": "CITYLIFE CREATOR Ltd",
+   "tickers": [],
+   "exchanges": [],
+   "sic": 5080,
+   "industry": "Wholesale-Machinery, Equipment & Supplies",
+   "sector": "Industrials",
+   "kind": "company",
+   "location": "China",
+   "foreign": true,
+   "form": "F-1",
+   "stage": "effective",
+   "stalled": false,
+   "unpriced": false,
+   "first_filed": "2026-12-10",
+   "draft_date": "2025-03-07",
+   "amendments": 1,
+   "marketing": false,
+   "effective_date": "2026-12-30",
+   "listing_date": null,
+   "priced_date": null,
+   "withdrawn_date": null,
+   "last_activity": "2026-12-30",
+   "prior_attempts": 0,
+   "latest": {
+    "form": "F-1/A",
+    "date": "2026-12-28",
+    "url": "https://www.sec.gov/Archives/edgar/data/2057930/000168316826009788/citylife_f1a1.htm"
+   },
+   "filings": [
+    {
+     "form": "F-1",
+     "date": "2026-12-10",
+     "url": "https://www.sec.gov/Archives/edgar/data/2057930/000168316826009399/citylife_f1.htm"
+    },
+    {
+     "form": "F-1/A",
+     "date": "2026-12-28",
+     "url": "https://www.sec.gov/Archives/edgar/data/2057930/000168316826009788/citylife_f1a1.htm"
+    },
+    {
+     "form": "EFFECT",
+     "date": "2026-12-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/2057930/999999999526003985/xslEFFECTX01/primary_doc.xml"
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2057930"
+  },
+  {
    "cik": 2169250,
    "name": "BAIGU YAN INC.",
    "tickers": [],
@@ -277,7 +547,7 @@
    "stalled": false,
    "unpriced": false,
    "first_filed": "2026-12-29",
-   "draft_date": null,
+   "draft_date": "2026-10-16",
    "amendments": 0,
    "marketing": false,
    "effective_date": null,
@@ -964,50 +1234,6 @@
     }
    ],
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2164352"
-  },
-  {
-   "cik": 2057930,
-   "name": "CITYLIFE CREATOR Ltd",
-   "tickers": [],
-   "exchanges": [],
-   "sic": 5080,
-   "industry": "Wholesale-Machinery, Equipment & Supplies",
-   "sector": "Industrials",
-   "kind": "company",
-   "location": "China",
-   "foreign": true,
-   "form": "F-1",
-   "stage": "amended",
-   "stalled": false,
-   "unpriced": false,
-   "first_filed": "2026-12-10",
-   "draft_date": "2025-03-07",
-   "amendments": 1,
-   "marketing": false,
-   "effective_date": null,
-   "listing_date": null,
-   "priced_date": null,
-   "withdrawn_date": null,
-   "last_activity": "2026-12-28",
-   "prior_attempts": 0,
-   "latest": {
-    "form": "F-1/A",
-    "date": "2026-12-28",
-    "url": "https://www.sec.gov/Archives/edgar/data/2057930/000168316826009788/citylife_f1a1.htm"
-   },
-   "filings": [
-    {
-     "form": "F-1",
-     "date": "2026-12-10",
-     "url": "https://www.sec.gov/Archives/edgar/data/2057930/000168316826009399/citylife_f1.htm"
-    },
-    {
-     "form": "F-1/A",
-     "date": "2026-12-28",
-     "url": "https://www.sec.gov/Archives/edgar/data/2057930/000168316826009788/citylife_f1a1.htm"
-    }
-   ],
-   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2057930"
   },
   {
    "cik": 2158471,
@@ -2131,104 +2357,6 @@
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2150122"
   },
   {
-   "cik": 1795851,
-   "name": "Stewards, Inc.",
-   "tickers": [
-    "SWRD"
-   ],
-   "exchanges": [
-    "Nasdaq"
-   ],
-   "sic": 6153,
-   "industry": "Short-Term Business Credit Institutions",
-   "sector": "Finance",
-   "kind": "company",
-   "location": "FL",
-   "foreign": false,
-   "form": "S-1",
-   "stage": "effective",
-   "stalled": false,
-   "unpriced": false,
-   "first_filed": "2025-11-17",
-   "draft_date": "2025-02-13",
-   "amendments": 6,
-   "marketing": false,
-   "effective_date": "2026-12-11",
-   "listing_date": "2026-09-09",
-   "priced_date": null,
-   "withdrawn_date": null,
-   "last_activity": "2026-12-21",
-   "prior_attempts": 0,
-   "latest": {
-    "form": "S-1",
-    "date": "2026-12-21",
-    "url": "https://www.sec.gov/Archives/edgar/data/1795851/000166357726000423/swrd_s1envy.htm"
-   },
-   "filings": [
-    {
-     "form": "S-1/A",
-     "date": "2026-01-29",
-     "url": "https://www.sec.gov/Archives/edgar/data/1795851/000166357726000027/favo_s1a1.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2026-04-28",
-     "url": "https://www.sec.gov/Archives/edgar/data/1795851/000166357726000119/favo_s1a2.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2026-06-01",
-     "url": "https://www.sec.gov/Archives/edgar/data/1795851/000166357726000181/favo_s1a3.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2026-06-12",
-     "url": "https://www.sec.gov/Archives/edgar/data/1795851/000166357726000189/swrd_s1a4.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2026-07-01",
-     "url": "https://www.sec.gov/Archives/edgar/data/1795851/000166357726000199/swrd_s1a5.htm"
-    },
-    {
-     "form": "EFFECT",
-     "date": "2026-07-14",
-     "url": "https://www.sec.gov/Archives/edgar/data/1795851/999999999526002287/xslEFFECTX01/primary_doc.xml"
-    },
-    {
-     "form": "8-A12B",
-     "date": "2026-09-09",
-     "url": "https://www.sec.gov/Archives/edgar/data/1795851/000166357726000264/swrd_8a.htm"
-    },
-    {
-     "form": "CERT",
-     "date": "2026-09-09",
-     "url": "https://www.sec.gov/Archives/edgar/data/1795851/000135445726000865/SWRD_8A_Cert_0001795851.pdf"
-    },
-    {
-     "form": "S-1",
-     "date": "2026-11-27",
-     "url": "https://www.sec.gov/Archives/edgar/data/1795851/000166357726000370/swrd_s1.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2026-12-09",
-     "url": "https://www.sec.gov/Archives/edgar/data/1795851/000166357726000387/swrd_s1a1.htm"
-    },
-    {
-     "form": "EFFECT",
-     "date": "2026-12-11",
-     "url": "https://www.sec.gov/Archives/edgar/data/1795851/999999999526003810/xslEFFECTX01/primary_doc.xml"
-    },
-    {
-     "form": "S-1",
-     "date": "2026-12-21",
-     "url": "https://www.sec.gov/Archives/edgar/data/1795851/000166357726000423/swrd_s1envy.htm"
-    }
-   ],
-   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=1795851"
-  },
-  {
    "cik": 2140589,
    "name": "Laris Growth Acquisition Corp.",
    "tickers": [
@@ -2652,65 +2780,6 @@
     }
    ],
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2134106"
-  },
-  {
-   "cik": 2146369,
-   "name": "Londonla Inc.",
-   "tickers": [],
-   "exchanges": [],
-   "sic": 8200,
-   "industry": "Services-Educational Services",
-   "sector": "Consumer and retail",
-   "kind": "company",
-   "location": "WY",
-   "foreign": false,
-   "form": "S-1",
-   "stage": "amended",
-   "stalled": false,
-   "unpriced": false,
-   "first_filed": "2026-07-20",
-   "draft_date": null,
-   "amendments": 4,
-   "marketing": false,
-   "effective_date": null,
-   "listing_date": null,
-   "priced_date": null,
-   "withdrawn_date": null,
-   "last_activity": "2026-12-18",
-   "prior_attempts": 0,
-   "latest": {
-    "form": "S-1/A",
-    "date": "2026-12-18",
-    "url": "https://www.sec.gov/Archives/edgar/data/2146369/000147793226007620/londonla_s1a.htm"
-   },
-   "filings": [
-    {
-     "form": "S-1",
-     "date": "2026-07-20",
-     "url": "https://www.sec.gov/Archives/edgar/data/2146369/000209757026000028/londonla-20260714_s1.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2026-09-28",
-     "url": "https://www.sec.gov/Archives/edgar/data/2146369/000209757026000030/londonla-20260911_s1a1.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2026-10-26",
-     "url": "https://www.sec.gov/Archives/edgar/data/2146369/000147793226006459/londonla_s1a.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2026-12-02",
-     "url": "https://www.sec.gov/Archives/edgar/data/2146369/000147793226007372/londonla_s1a.htm"
-    },
-    {
-     "form": "S-1/A",
-     "date": "2026-12-18",
-     "url": "https://www.sec.gov/Archives/edgar/data/2146369/000147793226007620/londonla_s1a.htm"
-    }
-   ],
-   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2146369"
   },
   {
    "cik": 2095509,
@@ -17123,62 +17192,6 @@
     }
    ],
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2018836"
-  },
-  {
-   "cik": 1977251,
-   "name": "Skubbs Holdings Ltd",
-   "tickers": [
-    "SKUB"
-   ],
-   "exchanges": [],
-   "sic": 7371,
-   "industry": "Services-Computer Programming Services",
-   "sector": "Software and internet",
-   "kind": "company",
-   "location": "Singapore",
-   "foreign": true,
-   "form": "F-1",
-   "stage": "amended",
-   "stalled": false,
-   "unpriced": false,
-   "first_filed": "2024-03-04",
-   "draft_date": "2023-06-09",
-   "amendments": 1,
-   "marketing": false,
-   "effective_date": null,
-   "listing_date": null,
-   "priced_date": null,
-   "withdrawn_date": null,
-   "last_activity": "2026-09-18",
-   "prior_attempts": 0,
-   "latest": {
-    "form": "F-1/A",
-    "date": "2026-09-18",
-    "url": "https://www.sec.gov/Archives/edgar/data/1977251/000149315226043327/formf-1a.htm"
-   },
-   "filings": [
-    {
-     "form": "F-1",
-     "date": "2024-03-04",
-     "url": "https://www.sec.gov/Archives/edgar/data/1977251/000149315224008621/formf-1.htm"
-    },
-    {
-     "form": "F-1",
-     "date": "2025-02-24",
-     "url": "https://www.sec.gov/Archives/edgar/data/1977251/000149315225008057/formf-1.htm"
-    },
-    {
-     "form": "F-1",
-     "date": "2026-08-28",
-     "url": "https://www.sec.gov/Archives/edgar/data/1977251/000149315226040568/formf-1.htm"
-    },
-    {
-     "form": "F-1/A",
-     "date": "2026-09-18",
-     "url": "https://www.sec.gov/Archives/edgar/data/1977251/000149315226043327/formf-1a.htm"
-    }
-   ],
-   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=1977251"
   },
   {
    "cik": 2089160,
