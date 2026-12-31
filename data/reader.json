@@ -3540,13 +3540,14 @@
    ]
   },
   "2057930": {
-   "form": "F-1/A",
-   "date": "2026-12-28",
-   "url": "https://www.sec.gov/Archives/edgar/data/2057930/000168316826009788/citylife_f1a1.htm",
-   "read": "2026-12-28",
+   "form": "424B4",
+   "date": "2026-12-31",
+   "url": "https://www.sec.gov/Archives/edgar/data/2057930/000168316826009849/citylife_424b4.htm",
+   "read": "2026-12-31",
    "result": "not confirmed",
    "notes": [
-    "no price range in this filing yet"
+    "the final price is not confirmed by a total on the cover or by an earlier price range",
+    "near: uidity of our ordinary shares will be materially and adversely affected. 40 the public offering price for our ordinary shares may not be indicative of prices that will prevail in the trading market and such market prices may be volatile. we cannot assure you that the market price"
    ]
   },
   "2168935": {
@@ -3590,10 +3591,10 @@
    ]
   },
   "1569744": {
-   "form": "S-1",
-   "date": "2026-12-17",
-   "url": "https://www.sec.gov/Archives/edgar/data/1569744/000149315226057132/forms-1.htm",
-   "read": "2026-12-18",
+   "form": "S-1/A",
+   "date": "2026-12-31",
+   "url": "https://www.sec.gov/Archives/edgar/data/1569744/000149315226059021/forms-1a.htm",
+   "read": "2026-12-31",
    "result": "not confirmed",
    "notes": [
     "no price range in this filing yet"

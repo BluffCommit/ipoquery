@@ -1937,7 +1937,7 @@
    "withdrawn_date": null
   },
   "1569744": {
-   "amendments": 0,
+   "amendments": 1,
    "cik": 1569744,
    "draft_date": "2026-04-10",
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=1569744",
@@ -1948,6 +1948,11 @@
      "date": "2026-12-17",
      "form": "S-1",
      "url": "https://www.sec.gov/Archives/edgar/data/1569744/000149315226057132/forms-1.htm"
+    },
+    {
+     "date": "2026-12-31",
+     "form": "S-1/A",
+     "url": "https://www.sec.gov/Archives/edgar/data/1569744/000149315226059021/forms-1a.htm"
     }
    ],
    "first_filed": "2026-12-17",
@@ -1955,11 +1960,11 @@
    "form": "S-1",
    "industry": "Services-Computer Processing & Data Preparation",
    "kind": "company",
-   "last_activity": "2026-12-17",
+   "last_activity": "2026-12-31",
    "latest": {
-    "date": "2026-12-17",
-    "form": "S-1",
-    "url": "https://www.sec.gov/Archives/edgar/data/1569744/000149315226057132/forms-1.htm"
+    "date": "2026-12-31",
+    "form": "S-1/A",
+    "url": "https://www.sec.gov/Archives/edgar/data/1569744/000149315226059021/forms-1a.htm"
    },
    "listing_date": null,
    "location": "CA",
@@ -1969,9 +1974,11 @@
    "prior_attempts": 0,
    "sector": "Software and internet",
    "sic": 7374,
-   "stage": "filed",
+   "stage": "amended",
    "stalled": false,
-   "tickers": [],
+   "tickers": [
+    "CNDR"
+   ],
    "unpriced": false,
    "withdrawn_date": null
   },
@@ -21071,6 +21078,11 @@
      "date": "2026-12-30",
      "form": "EFFECT",
      "url": "https://www.sec.gov/Archives/edgar/data/2057930/999999999526003985/xslEFFECTX01/primary_doc.xml"
+    },
+    {
+     "date": "2026-12-31",
+     "form": "424B4",
+     "url": "https://www.sec.gov/Archives/edgar/data/2057930/000168316826009849/citylife_424b4.htm"
     }
    ],
    "first_filed": "2026-12-10",
@@ -21078,21 +21090,21 @@
    "form": "F-1",
    "industry": "Wholesale-Machinery, Equipment & Supplies",
    "kind": "company",
-   "last_activity": "2026-12-30",
+   "last_activity": "2026-12-31",
    "latest": {
-    "date": "2026-12-28",
-    "form": "F-1/A",
-    "url": "https://www.sec.gov/Archives/edgar/data/2057930/000168316826009788/citylife_f1a1.htm"
+    "date": "2026-12-31",
+    "form": "424B4",
+    "url": "https://www.sec.gov/Archives/edgar/data/2057930/000168316826009849/citylife_424b4.htm"
    },
    "listing_date": null,
    "location": "China",
    "marketing": false,
    "name": "CITYLIFE CREATOR Ltd",
-   "priced_date": null,
+   "priced_date": "2026-12-31",
    "prior_attempts": 0,
    "sector": "Industrials",
    "sic": 5080,
-   "stage": "effective",
+   "stage": "priced",
    "stalled": false,
    "tickers": [],
    "unpriced": false,

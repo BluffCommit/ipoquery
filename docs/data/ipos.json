@@ -2,11 +2,11 @@
  "source": "SEC EDGAR",
  "data_changed": "2026-12-31",
  "counts": {
-  "amended": 238,
-  "effective": 169,
-  "filed": 134,
-  "withdrawn": 56,
-  "priced": 314
+  "amended": 239,
+  "priced": 315,
+  "effective": 168,
+  "filed": 133,
+  "withdrawn": 56
  },
  "ipos": [
   {
@@ -67,6 +67,106 @@
     }
    ],
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=1977251"
+  },
+  {
+   "cik": 1569744,
+   "name": "ConsumerDirect, Inc",
+   "tickers": [
+    "CNDR"
+   ],
+   "exchanges": [],
+   "sic": 7374,
+   "industry": "Services-Computer Processing & Data Preparation",
+   "sector": "Software and internet",
+   "kind": "company",
+   "location": "CA",
+   "foreign": false,
+   "form": "S-1",
+   "stage": "amended",
+   "stalled": false,
+   "unpriced": false,
+   "first_filed": "2026-12-17",
+   "draft_date": "2026-04-10",
+   "amendments": 1,
+   "marketing": false,
+   "effective_date": null,
+   "listing_date": null,
+   "priced_date": null,
+   "withdrawn_date": null,
+   "last_activity": "2026-12-31",
+   "prior_attempts": 0,
+   "latest": {
+    "form": "S-1/A",
+    "date": "2026-12-31",
+    "url": "https://www.sec.gov/Archives/edgar/data/1569744/000149315226059021/forms-1a.htm"
+   },
+   "filings": [
+    {
+     "form": "S-1",
+     "date": "2026-12-17",
+     "url": "https://www.sec.gov/Archives/edgar/data/1569744/000149315226057132/forms-1.htm"
+    },
+    {
+     "form": "S-1/A",
+     "date": "2026-12-31",
+     "url": "https://www.sec.gov/Archives/edgar/data/1569744/000149315226059021/forms-1a.htm"
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=1569744"
+  },
+  {
+   "cik": 2057930,
+   "name": "CITYLIFE CREATOR Ltd",
+   "tickers": [],
+   "exchanges": [],
+   "sic": 5080,
+   "industry": "Wholesale-Machinery, Equipment & Supplies",
+   "sector": "Industrials",
+   "kind": "company",
+   "location": "China",
+   "foreign": true,
+   "form": "F-1",
+   "stage": "priced",
+   "stalled": false,
+   "unpriced": false,
+   "first_filed": "2026-12-10",
+   "draft_date": "2025-03-07",
+   "amendments": 1,
+   "marketing": false,
+   "effective_date": "2026-12-30",
+   "listing_date": null,
+   "priced_date": "2026-12-31",
+   "withdrawn_date": null,
+   "last_activity": "2026-12-31",
+   "prior_attempts": 0,
+   "latest": {
+    "form": "424B4",
+    "date": "2026-12-31",
+    "url": "https://www.sec.gov/Archives/edgar/data/2057930/000168316826009849/citylife_424b4.htm"
+   },
+   "filings": [
+    {
+     "form": "F-1",
+     "date": "2026-12-10",
+     "url": "https://www.sec.gov/Archives/edgar/data/2057930/000168316826009399/citylife_f1.htm"
+    },
+    {
+     "form": "F-1/A",
+     "date": "2026-12-28",
+     "url": "https://www.sec.gov/Archives/edgar/data/2057930/000168316826009788/citylife_f1a1.htm"
+    },
+    {
+     "form": "EFFECT",
+     "date": "2026-12-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/2057930/999999999526003985/xslEFFECTX01/primary_doc.xml"
+    },
+    {
+     "form": "424B4",
+     "date": "2026-12-31",
+     "url": "https://www.sec.gov/Archives/edgar/data/2057930/000168316826009849/citylife_424b4.htm"
+    }
+   ],
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2057930"
   },
   {
    "cik": 1795851,
@@ -388,55 +488,6 @@
     }
    ],
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2146369"
-  },
-  {
-   "cik": 2057930,
-   "name": "CITYLIFE CREATOR Ltd",
-   "tickers": [],
-   "exchanges": [],
-   "sic": 5080,
-   "industry": "Wholesale-Machinery, Equipment & Supplies",
-   "sector": "Industrials",
-   "kind": "company",
-   "location": "China",
-   "foreign": true,
-   "form": "F-1",
-   "stage": "effective",
-   "stalled": false,
-   "unpriced": false,
-   "first_filed": "2026-12-10",
-   "draft_date": "2025-03-07",
-   "amendments": 1,
-   "marketing": false,
-   "effective_date": "2026-12-30",
-   "listing_date": null,
-   "priced_date": null,
-   "withdrawn_date": null,
-   "last_activity": "2026-12-30",
-   "prior_attempts": 0,
-   "latest": {
-    "form": "F-1/A",
-    "date": "2026-12-28",
-    "url": "https://www.sec.gov/Archives/edgar/data/2057930/000168316826009788/citylife_f1a1.htm"
-   },
-   "filings": [
-    {
-     "form": "F-1",
-     "date": "2026-12-10",
-     "url": "https://www.sec.gov/Archives/edgar/data/2057930/000168316826009399/citylife_f1.htm"
-    },
-    {
-     "form": "F-1/A",
-     "date": "2026-12-28",
-     "url": "https://www.sec.gov/Archives/edgar/data/2057930/000168316826009788/citylife_f1a1.htm"
-    },
-    {
-     "form": "EFFECT",
-     "date": "2026-12-30",
-     "url": "https://www.sec.gov/Archives/edgar/data/2057930/999999999526003985/xslEFFECTX01/primary_doc.xml"
-    }
-   ],
-   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2057930"
   },
   {
    "cik": 2169250,
@@ -3139,45 +3190,6 @@
     }
    ],
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=1973276"
-  },
-  {
-   "cik": 1569744,
-   "name": "ConsumerDirect, Inc",
-   "tickers": [],
-   "exchanges": [],
-   "sic": 7374,
-   "industry": "Services-Computer Processing & Data Preparation",
-   "sector": "Software and internet",
-   "kind": "company",
-   "location": "CA",
-   "foreign": false,
-   "form": "S-1",
-   "stage": "filed",
-   "stalled": false,
-   "unpriced": false,
-   "first_filed": "2026-12-17",
-   "draft_date": "2026-04-10",
-   "amendments": 0,
-   "marketing": false,
-   "effective_date": null,
-   "listing_date": null,
-   "priced_date": null,
-   "withdrawn_date": null,
-   "last_activity": "2026-12-17",
-   "prior_attempts": 0,
-   "latest": {
-    "form": "S-1",
-    "date": "2026-12-17",
-    "url": "https://www.sec.gov/Archives/edgar/data/1569744/000149315226057132/forms-1.htm"
-   },
-   "filings": [
-    {
-     "form": "S-1",
-     "date": "2026-12-17",
-     "url": "https://www.sec.gov/Archives/edgar/data/1569744/000149315226057132/forms-1.htm"
-    }
-   ],
-   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=1569744"
   },
   {
    "cik": 2032341,
