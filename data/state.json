@@ -2795,7 +2795,7 @@
     {
      "date": "2026-03-30",
      "form": "F-1",
-     "url": "https://www.sec.gov/Archives/edgar/data/1631487/000121390026036445/ea028383801ex-fee.htm"
+     "url": "https://www.sec.gov/Archives/edgar/data/1631487/000121390026036445/ea0283838-f1_collplant.htm"
     },
     {
      "date": "2026-04-15",
@@ -14032,7 +14032,6 @@
    "stage": "amended",
    "stalled": false,
    "tickers": [
-    "DHGR",
     "DVHGF"
    ],
    "unpriced": false,
@@ -32738,7 +32737,9 @@
    "draft_date": "2026-10-13",
    "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2086584",
    "effective_date": null,
-   "exchanges": [],
+   "exchanges": [
+    "OTC"
+   ],
    "filings": [
     {
      "date": "2026-12-28",
@@ -32767,7 +32768,10 @@
    "sic": 7372,
    "stage": "filed",
    "stalled": false,
-   "tickers": [],
+   "tickers": [
+    "ELOS",
+    "UNFYF"
+   ],
    "unpriced": false,
    "withdrawn_date": null
   },
@@ -57749,6 +57753,45 @@
    "unpriced": false,
    "withdrawn_date": null
   },
+  "2155936": {
+   "amendments": 0,
+   "cik": 2155936,
+   "draft_date": "2026-09-18",
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2155936",
+   "effective_date": null,
+   "exchanges": [],
+   "filings": [
+    {
+     "date": "2026-12-31",
+     "form": "S-1",
+     "url": "https://www.sec.gov/Archives/edgar/data/2155936/000121390026134653/ea0316575-s1_jattacqu4.htm"
+    }
+   ],
+   "first_filed": "2026-12-31",
+   "foreign": false,
+   "form": "S-1",
+   "industry": "Blank Checks",
+   "kind": "spac",
+   "last_activity": "2026-12-31",
+   "latest": {
+    "date": "2026-12-31",
+    "form": "S-1",
+    "url": "https://www.sec.gov/Archives/edgar/data/2155936/000121390026134653/ea0316575-s1_jattacqu4.htm"
+   },
+   "listing_date": null,
+   "location": "NJ",
+   "marketing": false,
+   "name": "JATT IV Acquisition Corp",
+   "priced_date": null,
+   "prior_attempts": 0,
+   "sector": "Finance",
+   "sic": 6770,
+   "stage": "filed",
+   "stalled": false,
+   "tickers": [],
+   "unpriced": false,
+   "withdrawn_date": null
+  },
   "2156248": {
    "amendments": 1,
    "cik": 2156248,
@@ -58661,6 +58704,45 @@
    "unpriced": false,
    "withdrawn_date": null
   },
+  "2163666": {
+   "amendments": 0,
+   "cik": 2163666,
+   "draft_date": "2026-11-12",
+   "edgar_url": "https://www.sec.gov/edgar/browse/?CIK=2163666",
+   "effective_date": null,
+   "exchanges": [],
+   "filings": [
+    {
+     "date": "2026-12-31",
+     "form": "S-1",
+     "url": "https://www.sec.gov/Archives/edgar/data/2163666/000149315226059135/forms-1.htm"
+    }
+   ],
+   "first_filed": "2026-12-31",
+   "foreign": false,
+   "form": "S-1",
+   "industry": "Blank Checks",
+   "kind": "spac",
+   "last_activity": "2026-12-31",
+   "latest": {
+    "date": "2026-12-31",
+    "form": "S-1",
+    "url": "https://www.sec.gov/Archives/edgar/data/2163666/000149315226059135/forms-1.htm"
+   },
+   "listing_date": null,
+   "location": "NC",
+   "marketing": false,
+   "name": "Cortex Acquisition Corp",
+   "priced_date": null,
+   "prior_attempts": 0,
+   "sector": "Finance",
+   "sic": 6770,
+   "stage": "filed",
+   "stalled": false,
+   "tickers": [],
+   "unpriced": false,
+   "withdrawn_date": null
+  },
   "2164352": {
    "amendments": 0,
    "cik": 2164352,
@@ -59268,12 +59350,13 @@
    "withdrawn_date": "2026-09-16"
   }
  },
- "index_day": "2026-12-31",
+ "index_day": "2027-01-02",
  "quarters_done": [
   "2025Q4",
   "2026Q1",
   "2026Q2",
-  "2026Q3"
+  "2026Q3",
+  "2026Q4"
  ],
  "skip": {
   "1009759": {
@@ -59290,6 +59373,10 @@
   },
   "102109": {
    "name": "DeFi Capital Markets, Inc.",
+   "reason": "already_public"
+  },
+  "1022899": {
+   "name": "Protagenic Therapeutics, Inc.\\new",
    "reason": "already_public"
   },
   "1023994": {
@@ -60388,6 +60475,10 @@
    "name": "Solidion Technology Inc.",
    "reason": "outside_window"
   },
+  "1882198": {
+   "name": "ACE GREEN HOLDINGS, INC.",
+   "reason": "outside_window"
+  },
   "1883984": {
    "name": "Aedis Energy Inc.",
    "reason": "outside_window"
@@ -60446,6 +60537,10 @@
   },
   "1893899": {
    "name": "Alaska Silver Corp.",
+   "reason": "outside_window"
+  },
+  "1894525": {
+   "name": "Apimeds Pharmaceuticals US, Inc.",
    "reason": "outside_window"
   },
   "1894693": {
@@ -60527,6 +60622,10 @@
   "1932737": {
    "name": "ROBO.AI INC.",
    "reason": "already_public"
+  },
+  "1934245": {
+   "name": "Newton Golf Company, Inc.",
+   "reason": "outside_window"
   },
   "1936756": {
    "name": "Next Bridge Hydrocarbons, Inc.",

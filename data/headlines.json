@@ -639,6 +639,12 @@
    "name": "ConsumerDirect",
    "items": [],
    "problem": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  "2086584": {
+   "checked": "",
+   "name": "Edge Total Intelligence",
+   "items": [],
+   "problem": "HTTPError: HTTP Error 429: Too Many Requests"
   }
  }
 }
